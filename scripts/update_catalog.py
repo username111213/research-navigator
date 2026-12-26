@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import URLError, HTTPError
+from time import sleep
 from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
 
@@ -23,21 +24,34 @@ DISCOVERY_PAGES = [
     ('https://www.ksu.edu.kz/en/conferences/', 'Костанай'),
     ('https://www.ksu.edu.kz/ru/conferences/', 'Костанай'),
     ('https://farabi.university/', 'Алматы'),
+    ('https://astanait.edu.kz/', 'Астана'),
+    ('https://enu.kz/', 'Астана'),
+    ('https://nu.edu.kz/', 'Астана'),
+    ('https://almau.edu.kz/', 'Алматы'),
+    ('https://iitu.edu.kz/', 'Алматы'),
+    ('https://satbayev.university/', 'Алматы'),
 ]
 ALLOWED_HOSTS = ('ksu.edu.kz', 'farabi.university', 'almau.edu.kz',
-                 'astanait.edu.kz', 'nu.edu.kz', 'sdu.edu.kz', 'satbayev.university')
+                 'astanait.edu.kz', 'nu.edu.kz', 'sdu.edu.kz', 'satbayev.university',
+                 'enu.kz', 'iitu.edu.kz')
 CONFERENCE_WORDS = re.compile(r'conference|congress|symposium|конференц|симпозиум|форум|conf[/-]', re.I)
 MAX_NEW_PER_RUN = 15
 
 
 def fetch(url):
-    req = Request(url, headers={'User-Agent': 'ResearchNavigator/1.0 (academic conference monitoring)'})
-    with urlopen(req, timeout=18) as response:
-        content_type = response.headers.get('Content-Type', '')
-        if not any(t in content_type.lower() for t in ('html', 'text/plain', 'xml')):
-            raise ValueError('Unsupported content type: ' + content_type)
-        data = response.read(1_500_000)
-        return data.decode(response.headers.get_content_charset() or 'utf-8', errors='replace')
+    """Two attempts for transient errors; failed sites do not stop updating."""
+    req = Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; ResearchNavigator/3.0; academic monitoring)'})
+    for attempt in range(2):
+        try:
+            with urlopen(req, timeout=10) as response:
+                content_type = response.headers.get('Content-Type', '')
+                if not any(t in content_type.lower() for t in ('html', 'text/plain', 'xml')):
+                    raise ValueError('Unsupported content type: ' + content_type)
+                data = response.read(1_500_000)
+                return data.decode(response.headers.get_content_charset() or 'utf-8', errors='replace')
+        except (HTTPError, URLError, TimeoutError, OSError) as exc:
+            if attempt: raise
+            sleep(1)
 
 
 class Anchors(HTMLParser):
@@ -71,6 +85,7 @@ def main():
     known_urls = {x['url'].split('#')[0].rstrip('/') for x in entries}
     now = datetime.now(timezone.utc).isoformat(timespec='seconds')
     ok = 0
+    failures = 0
     for c in entries:
         if c.get('discovery') == 'automatic':
             continue
@@ -85,6 +100,7 @@ def main():
             ok += 1
         except (HTTPError, URLError, TimeoutError, ValueError, OSError) as exc:
             c['source_error'] = type(exc).__name__
+            failures += 1
             print('Недоступен источник:', c['name'], exc)
 
     added = 0
@@ -111,17 +127,22 @@ def main():
                     'url': target, 'indexing': [], 'indexing_status': 'unknown',
                     'indexing_note': 'Индексация не проверена.',
                     'discovery': 'automatic', 'source_checked_at': now,
+                    'fee_status': 'unknown', 'fee_amount': None, 'fee_currency': None,
+                    'publication_fee_status': 'unknown', 'publication_fee_amount': None,
+                    'publication_fee_currency': None, 'participation_format': 'unknown',
+                    'end_date': None, 'categories': [],
                 })
                 known_urls.add(key)
                 added += 1
         except (HTTPError, URLError, TimeoutError, ValueError, OSError) as exc:
+            failures += 1
             print('Не удалось прочитать страницу объявлений:', source_url, exc)
 
     entries.sort(key=lambda c: (c.get('start_date') is None, c.get('start_date') or '9999', c['name']))
     if ok or added:
         content['updated_at'] = now
         DATA.write_text(json.dumps(content, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print(f'Проверено официальных страниц: {ok}; обнаружено новых объявлений: {added}; всего записей: {len(entries)}')
+    print(f'Успешно проверено исходных карточек: {ok}; ошибок подключения: {failures}; новых объявлений: {added}; всего записей: {len(entries)}')
 
 
 if __name__ == '__main__':
