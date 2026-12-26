@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:29:21+00:00",
+  "updated_at": "2026-12-26T12:49:43+00:00",
   "conferences": [
     {
       "id": "q-university-economics-2027",
@@ -22,12 +22,16 @@
       "publication_fee_status": "unknown",
       "publication_fee_amount": null,
       "publication_fee_currency": null,
-      "participation_format": "unknown",
+      "participation_format": "hybrid",
       "categories": [
         "social"
       ],
       "review_status": "pending",
-      "event_languages": [],
+      "event_languages": [
+        "Русский",
+        "Казахский",
+        "Английский"
+      ],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [
@@ -50,14 +54,317 @@
         "completeness": 0.667,
         "requires_manual_review": true
       },
-      "tracks": []
+      "tracks": [],
+      "verified_field_sources": {
+        "participation_format": {
+          "url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+          "checked_at": "2026-12-26",
+          "basis": "Формат и три рабочих языка указаны организатором",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "event_languages": {
+          "url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+          "checked_at": "2026-12-26",
+          "basis": "Формат и три рабочих языка указаны организатором",
+          "verification": "source_observed_not_editor_approved"
+        }
+      },
+      "last_source_http_check_at": "2026-12-26T12:49:43+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "auto_field_evidence": {
+        "event_languages": {
+          "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+          "excerpt": "Рабочие языки конференции: казахский, русский, английский.",
+          "checked_at": "2026-12-26T12:49:43+00:00",
+          "status": "extracted_from_explicit_label"
+        }
+      },
+      "automatic_completeness": 0.833
+    },
+    {
+      "id": "innova-2027",
+      "name": "INNOVA–2027 — International Conference on Research and Teaching Methodology",
+      "city": "Костанай",
+      "start_date": "2027-01-13",
+      "deadline": "2027-01-10",
+      "topic": "Методология исследований, преподавание, ИИ в образовании, обновление учебных программ",
+      "description": "Конференция Костанайского регионального университета; прием статей до 10 января 2027.",
+      "url": "https://www.ksu.edu.kz/en/conferences/innova-2027/",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Заявлены электронные материалы конференции; индексация не подтверждена.",
+      "discovery": "manual",
+      "source_checked_at": null,
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "participation_format": "hybrid",
+      "end_date": "2027-01-14",
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [
+        "Русский",
+        "Казахский",
+        "Английский"
+      ],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": true,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.333,
+        "requires_manual_review": true
+      },
+      "tracks": [],
+      "alternate_urls": [
+        "https://ksu.edu.kz/kz/conferences/innova-2027",
+        "https://ksu.edu.kz/conferences/innova-2027"
+      ],
+      "verified_field_sources": {
+        "start_date": {
+          "url": "https://www.ksu.edu.kz/ru/conferences/innova-2027/",
+          "checked_at": "2026-12-26",
+          "basis": "Даты и рабочие языки с официальной страницы",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "end_date": {
+          "url": "https://www.ksu.edu.kz/ru/conferences/innova-2027/",
+          "checked_at": "2026-12-26",
+          "basis": "Даты и рабочие языки с официальной страницы",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "deadline": {
+          "url": "https://www.ksu.edu.kz/ru/conferences/innova-2027/",
+          "checked_at": "2026-12-26",
+          "basis": "Даты и рабочие языки с официальной страницы",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "participation_format": {
+          "url": "https://www.ksu.edu.kz/ru/conferences/innova-2027/",
+          "checked_at": "2026-12-26",
+          "basis": "Даты и рабочие языки с официальной страницы",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "event_languages": {
+          "url": "https://www.ksu.edu.kz/ru/conferences/innova-2027/",
+          "checked_at": "2026-12-26",
+          "basis": "Даты и рабочие языки с официальной страницы",
+          "verification": "source_observed_not_editor_approved"
+        }
+      },
+      "last_source_http_check_at": "2026-12-26T12:49:43+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "auto_field_evidence": {
+        "event_languages": {
+          "source_url": "https://www.ksu.edu.kz/en/conferences/innova-2027/",
+          "excerpt": "Working languages: Kazakh, Russian and English.",
+          "checked_at": "2026-12-26T12:49:43+00:00",
+          "status": "extracted_from_explicit_label"
+        }
+      },
+      "automatic_completeness": 0.833
+    },
+    {
+      "id": "altynsarin-2027",
+      "name": "Алтынсаринские чтения — 2027: Педагог и цифровая среда",
+      "city": "Костанай",
+      "start_date": "2027-02-19",
+      "end_date": null,
+      "deadline": null,
+      "topic": "Педагогика, цифровое образование, ИИ в образовании",
+      "description": "Международная научно-практическая конференция КРУ имени Ахмет Байтұрсынұлы. Даты и условия необходимо уточнять у организатора.",
+      "url": "https://www.ksu.edu.kz/ru/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027/",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Индексация материалов не подтверждена.",
+      "discovery": "manual",
+      "source_checked_at": null,
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "participation_format": "unknown",
+      "categories": [
+        "education"
+      ],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      },
+      "tracks": [],
+      "alternate_urls": [
+        "https://ksu.edu.kz/en/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027",
+        "https://ksu.edu.kz/kz/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027",
+        "https://ksu.edu.kz/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027"
+      ],
+      "verified_field_sources": {
+        "start_date": {
+          "url": "https://www.ksu.edu.kz/ru/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027/",
+          "checked_at": "2026-12-26",
+          "basis": "Место и дата 19 февраля 2027",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "city": {
+          "url": "https://www.ksu.edu.kz/ru/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027/",
+          "checked_at": "2026-12-26",
+          "basis": "Место и дата 19 февраля 2027",
+          "verification": "source_observed_not_editor_approved"
+        }
+      },
+      "last_source_http_check_at": "2026-12-26T12:49:43+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "automatic_completeness": 0.5
+    },
+    {
+      "id": "dtesi-2027",
+      "name": "DTESI 2027 — 11th International Conference on Digital Technologies in Education, Science and Industry",
+      "city": "Алматы",
+      "start_date": "2027-02-24",
+      "end_date": "2027-02-25",
+      "deadline": "2026-11-30",
+      "topic": "Компьютерные науки, объяснимый и надежный ИИ, робототехника, обработка сигналов, инженерный менеджмент, цифровые технологии",
+      "description": "Международная конференция МУИТ (IITU), формат гибридный. Даты и крайний срок подачи следует сверять с официальной страницей.",
+      "url": "https://dtesi.iitu.edu.kz/new2027/",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Индексация материалов DTESI 2027 не подтверждена этим каталогом.",
+      "discovery": "manual",
+      "source_checked_at": null,
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "participation_format": "hybrid",
+      "categories": [
+        "it",
+        "ai",
+        "engineering"
+      ],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      },
+      "tracks": [
+        {
+          "title": "Computational Intelligence",
+          "topics": [
+            "Machine Learning, Deep Learning",
+            "Natural Language Processing, Large Language Models"
+          ]
+        },
+        {
+          "title": "Computer Science and Communications",
+          "topics": [
+            "Operating Systems, Software Systems, and Cloud Computing",
+            "Wireless and Wired Communications"
+          ]
+        },
+        {
+          "title": "Robotics and Automation",
+          "topics": [
+            "Autonomous Robots and Intelligent Systems",
+            "Embedded and Edge AI for Robotics"
+          ]
+        },
+        {
+          "title": "Educational Technology",
+          "topics": [
+            "Learning Technologies and Digital Education",
+            "Assessment and Learning Analytics"
+          ]
+        }
+      ],
+      "verified_field_sources": {
+        "start_date": {
+          "url": "https://dtesi.iitu.edu.kz/new2027/author",
+          "checked_at": "2026-12-26",
+          "basis": "Условия для авторов и даты на сайте МУИТ",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "end_date": {
+          "url": "https://dtesi.iitu.edu.kz/new2027/author",
+          "checked_at": "2026-12-26",
+          "basis": "Условия для авторов и даты на сайте МУИТ",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "deadline": {
+          "url": "https://dtesi.iitu.edu.kz/new2027/author",
+          "checked_at": "2026-12-26",
+          "basis": "Условия для авторов и даты на сайте МУИТ",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "participation_format": {
+          "url": "https://dtesi.iitu.edu.kz/new2027/author",
+          "checked_at": "2026-12-26",
+          "basis": "Условия для авторов и даты на сайте МУИТ",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "submission_languages": {
+          "url": "https://dtesi.iitu.edu.kz/new2027/author",
+          "checked_at": "2026-12-26",
+          "basis": "Язык рукописей: English only; язык заседаний не выводится из этого требования",
+          "verification": "source_observed_not_editor_approved"
+        }
+      },
+      "submission_languages": [
+        "Английский"
+      ],
+      "tracks_partial": true,
+      "tracks_source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "tracks_extraction_status": "source_excerpt_2027",
+      "last_source_http_check_at": "2026-12-26T12:49:43+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "automatic_completeness": 0.667
     },
     {
       "id": "decai-2027",
       "name": "Цифровизация образования в эпоху искусственного интеллекта — 2027",
       "city": "Алматы",
       "start_date": "2027-03-18",
-      "deadline": null,
+      "deadline": "2027-02-15",
       "topic": "ИИ в образовании, EdTech, цифровая трансформация университетов, качество обучения",
       "description": "II Международная научно-практическая конференция AlmaU, 18 марта 2027.",
       "url": "https://decai.almau.edu.kz/",
@@ -72,7 +379,7 @@
       "publication_fee_status": "unknown",
       "publication_fee_amount": null,
       "publication_fee_currency": null,
-      "participation_format": "unknown",
+      "participation_format": "online",
       "end_date": null,
       "categories": [],
       "review_status": "pending",
@@ -80,17 +387,18 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [
-        "Искусственный интеллект в образовании",
-        "Предиктивная аналитика и машинное обучение в педагогике",
-        "Системы поддержки принятия решений в управлении образованием",
-        "Технологии виртуальной и дополненной реальности в образовании",
-        "Трансформация дистанционного и гибридного обучения",
-        "Кибербезопасность и защита данных в образовательных технологиях",
-        "Обучение программированию и вычислительному мышлению",
-        "Доступность и инклюзия в цифровом образовании"
+        "Интеллектуальные образовательные экосистемы и технологии будущего",
+        "Трансформация образовательных программ и новые модели университетского образования",
+        "Системы поддержки принятия решений на основе данных в образовании",
+        "Искусственный интеллект в преподавании",
+        "Обучение программированию и развитие вычислительного мышления",
+        "Оценивание образовательных результатов и обеспечение качества",
+        "ИИ-компетенции, академическое лидерство и ответственная цифровая трансформация",
+        "Будущее дистанционного и гибридного обучения",
+        "Кибербезопасность и защита данных в образовательных технологиях"
       ],
       "sections_source_url": "https://decai.almau.edu.kz/",
-      "sections_review_status": "extracted_unverified",
+      "sections_review_status": "source_observed_2027",
       "fee_source_url": "https://decai.almau.edu.kz/",
       "fee_verification_status": "extracted_unverified",
       "fee_evidence": {
@@ -108,7 +416,56 @@
         "completeness": 0.667,
         "requires_manual_review": true
       },
-      "tracks": []
+      "tracks": [],
+      "verified_field_sources": {
+        "deadline": {
+          "url": "https://decai.almau.edu.kz/",
+          "checked_at": "2026-12-26",
+          "basis": "Дедлайн материалов и регистрационный взнос на странице организатора",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "fee_status": {
+          "url": "https://decai.almau.edu.kz/",
+          "checked_at": "2026-12-26",
+          "basis": "Дедлайн материалов и регистрационный взнос на странице организатора",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "fee_amount": {
+          "url": "https://decai.almau.edu.kz/",
+          "checked_at": "2026-12-26",
+          "basis": "Дедлайн материалов и регистрационный взнос на странице организатора",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "fee_currency": {
+          "url": "https://decai.almau.edu.kz/",
+          "checked_at": "2026-12-26",
+          "basis": "Дедлайн материалов и регистрационный взнос на странице организатора",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "fee_source_url": {
+          "url": "https://decai.almau.edu.kz/",
+          "checked_at": "2026-12-26",
+          "basis": "Дедлайн материалов и регистрационный взнос на странице организатора",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "participation_format": {
+          "url": "https://decai.almau.edu.kz/",
+          "checked_at": "2026-12-26",
+          "basis": "Дедлайн материалов и регистрационный взнос на странице организатора",
+          "verification": "source_observed_not_editor_approved"
+        }
+      },
+      "last_source_http_check_at": "2026-12-26T12:49:43+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "auto_field_evidence": {
+        "fee_status": {
+          "source_url": "https://decai.almau.edu.kz/",
+          "excerpt": "По вопросам публикаций, приема заявок и докладов обращаться в Оргкомитет конференции. Регистрационный взнос в размере 10 000 тенге (20USD) может быть перечислен на расчетный счет Алматы Менеджмент университета:",
+          "checked_at": "2026-12-26T12:49:43+00:00",
+          "status": "extracted_from_explicit_fee_label"
+        }
+      },
+      "automatic_completeness": 0.833
     },
     {
       "id": "kaznu-tourism-2027",
@@ -131,7 +488,7 @@
       "publication_fee_amount": null,
       "publication_fee_currency": null,
       "participation_format": "unknown",
-      "end_date": null,
+      "end_date": "2027-04-24",
       "categories": [],
       "review_status": "pending",
       "event_languages": [],
@@ -182,34 +539,41 @@
         }
       ],
       "tracks_source_url": "https://farabi.university/pages/880?lang=en",
-      "tracks_extraction_status": "extracted_unverified"
+      "tracks_extraction_status": "extracted_unverified",
+      "verified_field_sources": {
+        "end_date": {
+          "url": "https://farabi.university/pages/880?lang=en",
+          "checked_at": "2026-12-26",
+          "basis": "Срок проведения 22–24 апреля 2027",
+          "verification": "source_observed_not_editor_approved"
+        }
+      },
+      "last_source_http_check_at": "2026-12-26T12:49:43+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "automatic_completeness": 0.667
     },
     {
       "id": "accee-2027",
       "name": "ACCEE 2027 — Asian Conference on Computer and Electrical Engineering",
       "city": "Алматы",
-      "start_date": "2027-05-03",
+      "start_date": "2027-05-04",
       "deadline": "2027-02-12",
       "topic": "Компьютерные науки, электротехника, искусственный интеллект, инженерия",
       "description": "3–4 мая 2027. Организатор предлагает публикацию материалов и приглашение отдельных расширенных статей в партнерские журналы.",
       "url": "https://www.asianccee.org/",
-      "indexing": [
-        "scopus",
-        "wos",
-        "kkson"
-      ],
-      "indexing_status": "claimed",
-      "indexing_note": "Индексация относится к отдельным партнерским журналам и отобранным расширенным статьям, а не автоматически ко всем материалам конференции.",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Индексируемые партнерские журналы: приглашение для отдельных расширенных статей; индексация сборника конференции не подтверждена.",
       "discovery": "manual",
       "source_checked_at": null,
-      "fee_status": "unknown",
+      "fee_status": "paid",
       "fee_amount": null,
-      "fee_currency": null,
+      "fee_currency": "USD",
       "publication_fee_status": "unknown",
       "publication_fee_amount": null,
       "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "end_date": null,
+      "participation_format": "hybrid",
+      "end_date": "2027-05-04",
       "categories": [],
       "review_status": "pending",
       "event_languages": [],
@@ -229,14 +593,152 @@
         "completeness": 0.333,
         "requires_manual_review": true
       },
-      "tracks": []
+      "tracks": [],
+      "fee_options": [
+        {
+          "category": "Автор, очно",
+          "early": 550,
+          "late": 600,
+          "currency": "USD"
+        },
+        {
+          "category": "Студент/член, очно",
+          "early": 400,
+          "late": 435,
+          "currency": "USD"
+        },
+        {
+          "category": "Доклад онлайн",
+          "early": 350,
+          "late": 400,
+          "currency": "USD"
+        },
+        {
+          "category": "Слушатель, очно",
+          "early": 500,
+          "late": 550,
+          "currency": "USD"
+        },
+        {
+          "category": "Слушатель онлайн",
+          "early": 250,
+          "late": 300,
+          "currency": "USD"
+        }
+      ],
+      "fee_early_deadline": "2027-03-12",
+      "fee_late_deadline": "2027-04-02",
+      "fee_source_url": "https://www.asianccee.org/registration.html",
+      "verified_field_sources": {
+        "deadline": {
+          "url": "https://www.asianccee.org/deadlines.html",
+          "checked_at": "2026-12-26",
+          "basis": "Официальная таблица ключевых дат",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "start_date": {
+          "url": "https://www.asianccee.org/deadlines.html",
+          "checked_at": "2026-12-26",
+          "basis": "Официальная таблица ключевых дат",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "end_date": {
+          "url": "https://www.asianccee.org/deadlines.html",
+          "checked_at": "2026-12-26",
+          "basis": "Официальная таблица ключевых дат",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "participation_format": {
+          "url": "https://www.asianccee.org/registration.html",
+          "checked_at": "2026-12-26",
+          "basis": "Раздельные тарифы; индексация партнерских журналов не равна индексации сборника",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "fee_status": {
+          "url": "https://www.asianccee.org/registration.html",
+          "checked_at": "2026-12-26",
+          "basis": "Раздельные тарифы; индексация партнерских журналов не равна индексации сборника",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "fee_amount": {
+          "url": "https://www.asianccee.org/registration.html",
+          "checked_at": "2026-12-26",
+          "basis": "Раздельные тарифы; индексация партнерских журналов не равна индексации сборника",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "fee_currency": {
+          "url": "https://www.asianccee.org/registration.html",
+          "checked_at": "2026-12-26",
+          "basis": "Раздельные тарифы; индексация партнерских журналов не равна индексации сборника",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "fee_options": {
+          "url": "https://www.asianccee.org/registration.html",
+          "checked_at": "2026-12-26",
+          "basis": "Раздельные тарифы; индексация партнерских журналов не равна индексации сборника",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "fee_early_deadline": {
+          "url": "https://www.asianccee.org/registration.html",
+          "checked_at": "2026-12-26",
+          "basis": "Раздельные тарифы; индексация партнерских журналов не равна индексации сборника",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "fee_late_deadline": {
+          "url": "https://www.asianccee.org/registration.html",
+          "checked_at": "2026-12-26",
+          "basis": "Раздельные тарифы; индексация партнерских журналов не равна индексации сборника",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "fee_source_url": {
+          "url": "https://www.asianccee.org/registration.html",
+          "checked_at": "2026-12-26",
+          "basis": "Раздельные тарифы; индексация партнерских журналов не равна индексации сборника",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "indexing_status": {
+          "url": "https://www.asianccee.org/cfp.html",
+          "checked_at": "2026-12-26",
+          "basis": "Описание публикационного маршрута",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "indexing": {
+          "url": "https://www.asianccee.org/cfp.html",
+          "checked_at": "2026-12-26",
+          "basis": "Описание публикационного маршрута",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "indexing_note": {
+          "url": "https://www.asianccee.org/registration.html",
+          "checked_at": "2026-12-26",
+          "basis": "Раздельные тарифы; индексация партнерских журналов не равна индексации сборника",
+          "verification": "source_observed_not_editor_approved"
+        }
+      },
+      "last_source_http_check_at": "2026-12-26T12:49:43+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "auto_field_evidence": {
+        "deadline": {
+          "source_url": "https://www.asianccee.org/",
+          "excerpt": "Full-Text Paper Submission 12 February 2027 All important dates",
+          "checked_at": "2026-12-26T12:49:43+00:00",
+          "status": "extracted_from_explicit_label"
+        },
+        "start_date": {
+          "source_url": "https://www.asianccee.org/",
+          "excerpt": "Conference Dates3–4 May 2027",
+          "checked_at": "2026-12-26T12:49:43+00:00",
+          "status": "extracted_from_explicit_label"
+        }
+      },
+      "automatic_completeness": 0.833
     },
     {
       "id": "air-2027",
       "name": "AIR 2027 — International Conference on AI and Robotics",
       "city": "Астана",
       "start_date": "2027-05-14",
-      "deadline": null,
+      "deadline": "2027-03-05",
       "topic": "Искусственный интеллект, робототехника, интеллектуальные системы",
       "description": "14–15 мая 2027. Организатор указывает план публикации в Springer LNNS (Approval Pending).",
       "url": "https://theioes.org/conference/AIR2027/page/call-for-papers",
@@ -254,7 +756,7 @@
       "publication_fee_amount": null,
       "publication_fee_currency": null,
       "participation_format": "unknown",
-      "end_date": null,
+      "end_date": "2027-05-15",
       "categories": [],
       "review_status": "pending",
       "event_languages": [],
@@ -302,7 +804,30 @@
       "tracks_source_url": "https://air-conf.org/",
       "tracks_extraction_status": "reference_excerpt_unverified",
       "tracks_partial": true,
-      "tracks_source_note": "Скриншот раздела Topics официальной страницы, предоставленный пользователем 26.12.2026"
+      "tracks_source_note": "Скриншот раздела Topics официальной страницы, предоставленный пользователем 26.12.2026",
+      "verified_field_sources": {
+        "deadline": {
+          "url": "https://theioes.org/conference/AIR2027/page/important-dates",
+          "checked_at": "2026-12-26",
+          "basis": "Официальная страница Important Dates; подача полной статьи",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "start_date": {
+          "url": "https://theioes.org/conference/AIR2027/page/important-dates",
+          "checked_at": "2026-12-26",
+          "basis": "Официальная страница Important Dates; подача полной статьи",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "end_date": {
+          "url": "https://theioes.org/conference/AIR2027/page/important-dates",
+          "checked_at": "2026-12-26",
+          "basis": "Официальная страница Important Dates; подача полной статьи",
+          "verification": "source_observed_not_editor_approved"
+        }
+      },
+      "last_source_http_check_at": "2026-12-26T12:49:43+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "automatic_completeness": 0.667
     },
     {
       "id": "iness-2027",
@@ -324,15 +849,26 @@
       "publication_fee_status": "unknown",
       "publication_fee_amount": null,
       "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "end_date": null,
+      "participation_format": "offline",
+      "end_date": "2027-08-06",
       "categories": [],
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
-      "sections": [],
-      "sections_review_status": "not_extracted",
+      "sections": [
+        "High-Performance Materials and Technologies for Next-Generation Energy Systems",
+        "Modern Trends in Energy Storage and Battery Engineering",
+        "Advanced Electrochemical Systems and Functional Energy Applications",
+        "Sustainable Technologies for Efficient Energy Conversion",
+        "Artificial Intelligence and Computational Materials Engineering for Energy Systems",
+        "Smart Sensing Technologies and Integrated Sensor Platforms",
+        "Novel Catalytic Systems for Clean Energy Conversion",
+        "Advanced Materials for Nuclear and Extreme Energy Environments",
+        "Special Strategic Session — From Raw Materials to High-Value Technologies",
+        "AIChE-Led Student Track"
+      ],
+      "sections_review_status": "source_observed_2027",
       "automatic_evidence": {
         "signals": {
           "official_source": false,
@@ -345,183 +881,37 @@
         "completeness": 0.333,
         "requires_manual_review": true
       },
-      "tracks": []
-    },
-    {
-      "id": "auto-d237e809a78d",
-      "name": "24.12.2026 Хабарландырулар ЯСАУИ ТҮРКОЛОГТАРЫ - 2027 ХАЛЫҚАРАЛЫҚ ҒЫЛЫМИ-ТЕОРИЯЛЫҚ КОНФЕРЕНЦИЯСЫ",
-      "city": "Туркестан",
-      "start_date": null,
-      "end_date": null,
-      "deadline": null,
-      "topic": "Требует уточнения по первоисточнику",
-      "description": "Предварительно обнаружено на официальном сайте. Даты, прием работ и направления необходимо проверить по ссылке.",
-      "url": "https://ayu.edu.kz/kz/duyurular/1226",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация не проверена.",
-      "discovery": "automatic",
-      "source_checked_at": "2026-12-26T04:52:39+00:00",
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "categories": [],
-      "review_status": "pending",
-      "event_languages": [],
-      "pdf_source_url": null,
-      "pdf_extraction_status": null,
-      "sections": [],
-      "sections_review_status": "not_extracted",
-      "automatic_evidence": {
-        "signals": {
-          "official_source": true,
-          "event_date": false,
-          "submission_deadline": false,
-          "thematic_sections": false,
-          "event_languages": false,
-          "fee_documented": false
+      "tracks": [],
+      "verified_field_sources": {
+        "start_date": {
+          "url": "https://iness.kz/about-us/",
+          "checked_at": "2026-12-26",
+          "basis": "Объявлены даты и очный формат (in-person only)",
+          "verification": "source_observed_not_editor_approved"
         },
-        "completeness": 0.167,
-        "requires_manual_review": true
-      },
-      "tracks": []
-    },
-    {
-      "id": "dtesi-2027",
-      "name": "DTESI 2027 — 11th International Conference on Digital Technologies in Education, Science and Industry",
-      "city": "Алматы",
-      "start_date": null,
-      "end_date": null,
-      "deadline": null,
-      "topic": "Компьютерные науки, объяснимый и надежный ИИ, робототехника, обработка сигналов, инженерный менеджмент, цифровые технологии",
-      "description": "Международная конференция МУИТ (IITU), формат гибридный. Даты и крайний срок подачи следует сверять с официальной страницей.",
-      "url": "https://dtesi.iitu.edu.kz/new2027/",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация материалов DTESI 2027 не подтверждена этим каталогом.",
-      "discovery": "manual",
-      "source_checked_at": null,
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "hybrid",
-      "categories": [
-        "it",
-        "ai",
-        "engineering"
-      ],
-      "review_status": "pending",
-      "event_languages": [],
-      "pdf_source_url": null,
-      "pdf_extraction_status": null,
-      "sections": [],
-      "sections_review_status": "not_extracted",
-      "automatic_evidence": {
-        "signals": {
-          "official_source": true,
-          "event_date": false,
-          "submission_deadline": false,
-          "thematic_sections": false,
-          "event_languages": false,
-          "fee_documented": false
+        "end_date": {
+          "url": "https://iness.kz/about-us/",
+          "checked_at": "2026-12-26",
+          "basis": "Объявлены даты и очный формат (in-person only)",
+          "verification": "source_observed_not_editor_approved"
         },
-        "completeness": 0.167,
-        "requires_manual_review": true
-      },
-      "tracks": []
-    },
-    {
-      "id": "innova-2027",
-      "name": "INNOVA–2027 — International Conference on Research and Teaching Methodology",
-      "city": "Костанай",
-      "start_date": null,
-      "deadline": "2027-01-10",
-      "topic": "Методология исследований, преподавание, ИИ в образовании, обновление учебных программ",
-      "description": "Конференция Костанайского регионального университета; прием статей до 10 января 2027.",
-      "url": "https://www.ksu.edu.kz/en/conferences/innova-2027/",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Заявлены электронные материалы конференции; индексация не подтверждена.",
-      "discovery": "manual",
-      "source_checked_at": null,
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "end_date": null,
-      "categories": [],
-      "review_status": "pending",
-      "event_languages": [],
-      "pdf_source_url": null,
-      "pdf_extraction_status": null,
-      "sections": [],
-      "sections_review_status": "not_extracted",
-      "automatic_evidence": {
-        "signals": {
-          "official_source": true,
-          "event_date": false,
-          "submission_deadline": true,
-          "thematic_sections": false,
-          "event_languages": false,
-          "fee_documented": false
+        "deadline": {
+          "url": "https://iness.kz/about-us/",
+          "checked_at": "2026-12-26",
+          "basis": "Объявлены даты и очный формат (in-person only)",
+          "verification": "source_observed_not_editor_approved"
         },
-        "completeness": 0.333,
-        "requires_manual_review": true
+        "participation_format": {
+          "url": "https://iness.kz/about-us/",
+          "checked_at": "2026-12-26",
+          "basis": "Объявлены даты и очный формат (in-person only)",
+          "verification": "source_observed_not_editor_approved"
+        }
       },
-      "tracks": []
-    },
-    {
-      "id": "auto-574420964487",
-      "name": "International Scientific and Practical Conference Altynsarin Readings – 2027: “Educators and the Digital Environment: Research, Practice and Educational Values”",
-      "city": "Костанай",
-      "start_date": null,
-      "end_date": null,
-      "deadline": null,
-      "topic": "Требует уточнения по первоисточнику",
-      "description": "Предварительно обнаружено на официальном сайте. Даты, прием работ и направления необходимо проверить по ссылке.",
-      "url": "https://ksu.edu.kz/en/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация не проверена.",
-      "discovery": "automatic",
-      "source_checked_at": "2026-12-26T04:52:39+00:00",
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "categories": [],
-      "review_status": "pending",
-      "event_languages": [],
-      "pdf_source_url": null,
-      "pdf_extraction_status": null,
-      "sections": [],
-      "sections_review_status": "not_extracted",
-      "automatic_evidence": {
-        "signals": {
-          "official_source": true,
-          "event_date": false,
-          "submission_deadline": false,
-          "thematic_sections": false,
-          "event_languages": false,
-          "fee_documented": false
-        },
-        "completeness": 0.167,
-        "requires_manual_review": true
-      },
-      "tracks": []
+      "sections_source_url": "https://iness.kz/about-us/",
+      "last_source_http_check_at": "2026-12-26T12:49:43+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "automatic_completeness": 0.667
     },
     {
       "id": "sist-2027",
@@ -532,11 +922,9 @@
       "topic": "Информационные системы, искусственный интеллект, обработка сигналов, интеллектуальные технологии",
       "description": "Конференция по интеллектуальным информационным системам и технологиям.",
       "url": "https://sist.astanait.edu.kz/?page_id=28",
-      "indexing": [
-        "scopus"
-      ],
-      "indexing_status": "claimed",
-      "indexing_note": "Сведения об индексации серии или предыдущих выпусков не подтверждают индексацию материалов 2027 года.",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Call for Papers SIST 2027 не найден в сохраненном первоисточнике; прежний URL вел на регистрацию SIST 2026.",
       "discovery": "manual",
       "source_checked_at": null,
       "fee_status": "unknown",
@@ -548,7 +936,7 @@
       "participation_format": "unknown",
       "end_date": null,
       "categories": [],
-      "review_status": "pending",
+      "review_status": "year_unconfirmed",
       "event_languages": [],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
@@ -566,18 +954,23 @@
         "completeness": 0.0,
         "requires_manual_review": true
       },
-      "tracks": []
+      "tracks": [],
+      "exclude_from_recommendations": true,
+      "date_status": "year_unconfirmed",
+      "last_source_http_check_at": "2026-12-26T12:49:43+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "automatic_completeness": 0.333
     },
     {
-      "id": "auto-0979d57aeb4a",
-      "name": "«ИННОВА–2027» халықаралық ғылыми-әдістемелік конференциясы",
-      "city": "Костанай",
+      "id": "auto-d237e809a78d",
+      "name": "Международная научная конференция тюркологов — 2027 (предварительно)",
+      "city": "Туркестан",
       "start_date": null,
       "end_date": null,
       "deadline": null,
-      "topic": "Требует уточнения по первоисточнику",
+      "topic": "Тюркология; точные секции и сроки не подтверждены",
       "description": "Предварительно обнаружено на официальном сайте. Даты, прием работ и направления необходимо проверить по ссылке.",
-      "url": "https://ksu.edu.kz/kz/conferences/innova-2027",
+      "url": "https://ayu.edu.kz/kz/duyurular/1226",
       "indexing": [],
       "indexing_status": "unknown",
       "indexing_note": "Индексация не проверена.",
@@ -591,7 +984,7 @@
       "publication_fee_currency": null,
       "participation_format": "unknown",
       "categories": [],
-      "review_status": "pending",
+      "review_status": "source_unavailable",
       "event_languages": [],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
@@ -609,191 +1002,22 @@
         "completeness": 0.167,
         "requires_manual_review": true
       },
-      "tracks": []
-    },
-    {
-      "id": "auto-13a5acbabcc6",
-      "name": "«Педагог және цифрлық орта: ғылым, практика және білім беру құндылықтары» атты жыл сайын өтетін Алтынсарин оқулары – 2027 Халықаралық ғылыми – тәжірибелік конфе",
-      "city": "Костанай",
-      "start_date": null,
-      "end_date": null,
-      "deadline": null,
-      "topic": "Требует уточнения по первоисточнику",
-      "description": "Предварительно обнаружено на официальном сайте. Даты, прием работ и направления необходимо проверить по ссылке.",
-      "url": "https://ksu.edu.kz/kz/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация не проверена.",
-      "discovery": "automatic",
-      "source_checked_at": "2026-12-26T04:52:39+00:00",
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "categories": [],
-      "review_status": "pending",
-      "event_languages": [],
-      "pdf_source_url": null,
-      "pdf_extraction_status": null,
-      "sections": [],
-      "sections_review_status": "not_extracted",
-      "automatic_evidence": {
-        "signals": {
-          "official_source": true,
-          "event_date": false,
-          "submission_deadline": false,
-          "thematic_sections": false,
-          "event_languages": false,
-          "fee_documented": false
-        },
-        "completeness": 0.167,
-        "requires_manual_review": true
-      },
-      "tracks": []
-    },
-    {
-      "id": "altynsarin-2027",
-      "name": "Алтынсаринские чтения — 2027: Педагог и цифровая среда",
-      "city": "Костанай",
-      "start_date": null,
-      "end_date": null,
-      "deadline": null,
-      "topic": "Педагогика, цифровое образование, ИИ в образовании",
-      "description": "Международная научно-практическая конференция КРУ имени Ахмет Байтұрсынұлы. Даты и условия необходимо уточнять у организатора.",
-      "url": "https://www.ksu.edu.kz/ru/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027/",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация материалов не подтверждена.",
-      "discovery": "manual",
-      "source_checked_at": null,
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "categories": [
-        "education"
-      ],
-      "review_status": "pending",
-      "event_languages": [],
-      "pdf_source_url": null,
-      "pdf_extraction_status": null,
-      "sections": [],
-      "sections_review_status": "not_extracted",
-      "automatic_evidence": {
-        "signals": {
-          "official_source": true,
-          "event_date": false,
-          "submission_deadline": false,
-          "thematic_sections": false,
-          "event_languages": false,
-          "fee_documented": false
-        },
-        "completeness": 0.167,
-        "requires_manual_review": true
-      },
-      "tracks": []
-    },
-    {
-      "id": "auto-5db218538eda",
-      "name": "Международная научно – практическая конференция Алтынсаринские чтения – 2027 по теме: «Педагог и цифровая среда: наука, практика и ценности образования»",
-      "city": "Костанай",
-      "start_date": null,
-      "end_date": null,
-      "deadline": null,
-      "topic": "Требует уточнения по первоисточнику",
-      "description": "Предварительно обнаружено на официальном сайте. Даты, прием работ и направления необходимо проверить по ссылке.",
-      "url": "https://ksu.edu.kz/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация не проверена.",
-      "discovery": "automatic",
-      "source_checked_at": "2026-12-26T04:52:39+00:00",
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "categories": [],
-      "review_status": "pending",
-      "event_languages": [],
-      "pdf_source_url": null,
-      "pdf_extraction_status": null,
-      "sections": [],
-      "sections_review_status": "not_extracted",
-      "automatic_evidence": {
-        "signals": {
-          "official_source": true,
-          "event_date": false,
-          "submission_deadline": false,
-          "thematic_sections": false,
-          "event_languages": false,
-          "fee_documented": false
-        },
-        "completeness": 0.167,
-        "requires_manual_review": true
-      },
-      "tracks": []
-    },
-    {
-      "id": "auto-540dd1f927d9",
-      "name": "Международная научно-методическая конференция «ИННОВА–2027»",
-      "city": "Костанай",
-      "start_date": null,
-      "end_date": null,
-      "deadline": null,
-      "topic": "Требует уточнения по первоисточнику",
-      "description": "Предварительно обнаружено на официальном сайте. Даты, прием работ и направления необходимо проверить по ссылке.",
-      "url": "https://ksu.edu.kz/conferences/innova-2027",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация не проверена.",
-      "discovery": "automatic",
-      "source_checked_at": "2026-12-26T04:52:39+00:00",
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "categories": [],
-      "review_status": "pending",
-      "event_languages": [],
-      "pdf_source_url": null,
-      "pdf_extraction_status": null,
-      "sections": [],
-      "sections_review_status": "not_extracted",
-      "automatic_evidence": {
-        "signals": {
-          "official_source": true,
-          "event_date": false,
-          "submission_deadline": false,
-          "thematic_sections": false,
-          "event_languages": false,
-          "fee_documented": false
-        },
-        "completeness": 0.167,
-        "requires_manual_review": true
-      },
-      "tracks": []
+      "tracks": [],
+      "original_discovered_title": "24.12.2026 Хабарландырулар ЯСАУИ ТҮРКОЛОГТАРЫ - 2027 ХАЛЫҚАРАЛЫҚ ҒЫЛЫМИ-ТЕОРИЯЛЫҚ КОНФЕРЕНЦИЯСЫ",
+      "source_status": "requires_recheck",
+      "last_source_http_check_at": "2026-12-26T12:49:43+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "automatic_completeness": 0.333
     }
   ],
   "last_run_summary": {
     "seed_sources": 36,
-    "pages_checked_successfully": 58,
-    "pages_failed": 10,
+    "pages_checked_successfully": 59,
+    "pages_failed": 9,
     "candidate_links": 0,
     "validated_candidate_pages": 0,
     "new_candidates_added": 0,
-    "total_entries": 16,
+    "total_entries": 11,
     "pdf_files_read": 3,
     "pdf_files_without_text": 1,
     "pdf_files_failed": 1,
@@ -804,5 +1028,13 @@
     "tracks_conferences": 2,
     "topics_total": 36,
     "fees_with_source": 1
+  },
+  "audit_updated_at": "2026-12-26T12:49:43+00:00",
+  "duplicate_aliases": {
+    "auto-574420964487": "altynsarin-2027",
+    "auto-0979d57aeb4a": "innova-2027",
+    "auto-13a5acbabcc6": "altynsarin-2027",
+    "auto-5db218538eda": "altynsarin-2027",
+    "auto-540dd1f927d9": "innova-2027"
   }
 }
