@@ -29,13 +29,13 @@ CONF_RE = re.compile(r'конференц|ғылыми.{0,30}конференц|
 INDEX_RE = re.compile(r'конференц|ғылым|наук|мероприят|событи|event|conference|science|news|research|хабарлан|анонс|conference', re.I)
 IGNORE_RE = re.compile(r'\.(?:docx?|xlsx?|pptx?|zip|jpg|png|gif)(?:$|\?)', re.I)
 PDF_RE = re.compile(r'\.pdf(?:$|\?)', re.I)
-MAX_PDFS = 18
+MAX_PDFS = 24
 PDF_LIMIT = 5_000_000
 TIMEOUT = 7
-MAX_INDEX = 32
-MAX_CANDIDATES = 70
-MAX_ADDED = 20
-MAX_EXISTING_TO_ENRICH = 35
+MAX_INDEX = 58
+MAX_CANDIDATES = 100
+MAX_ADDED = 25
+MAX_EXISTING_TO_ENRICH = 45
 WORKERS = 6
 # Category-balanced and official sources. A root is a discovery source, NOT a validated CFP.
 SOURCES = [
@@ -76,7 +76,49 @@ SOURCES = [
  ('https://sci-conf.tou.edu.kz/','Павлодар'),
  ('https://air-conf.org/','Астана'),
 ]
+
+# v12: geographical discovery sources are official organizations, not verified CFPs.
+# They do not automatically create conference records.
+COUNTRY_SOURCE_FILE = ROOT / 'scripts' / 'country_sources.json'
+FOREIGN_SOURCES = json.loads(COUNTRY_SOURCE_FILE.read_text(encoding='utf-8')).get('sources', []) if COUNTRY_SOURCE_FILE.exists() else []
+SOURCES += [(entry['url'], entry['city']) for entry in FOREIGN_SOURCES]
 HOSTS = set((urlsplit(u).hostname or '').removeprefix('www.') for u, _ in SOURCES)
+SOURCE_COUNTRY = {}
+SOURCE_CITY = {}
+for entry in FOREIGN_SOURCES:
+ h = (urlsplit(entry['url']).hostname or '').removeprefix('www.')
+ SOURCE_COUNTRY[h] = entry['country']
+ SOURCE_CITY[h] = entry['city']
+
+CITY_COUNTRY = {
+ 'алматы':'Казахстан','астана':'Казахстан','шымкент':'Казахстан','туркестан':'Казахстан','костанай':'Казахстан',
+ 'павлодар':'Казахстан','караганда':'Казахстан','семей':'Казахстан','атырау':'Казахстан','тараз':'Казахстан',
+ 'каскелен':'Казахстан','талдыкорган':'Казахстан','уральск':'Казахстан','петропавловск':'Казахстан',
+ 'ташкент':'Узбекистан','самарканд':'Узбекистан','бухара':'Узбекистан',
+ 'бишкек':'Кыргызстан','ош':'Кыргызстан','баку':'Азербайджан','гянджа':'Азербайджан',
+ 'ереван':'Армения','гюмри':'Армения','душанбе':'Таджикистан','худжанд':'Таджикистан',
+ 'ашхабад':'Туркменистан','мары':'Туркменистан',
+ 'tashkent':'Узбекистан','samarkand':'Узбекистан','bishkek':'Кыргызстан','baku':'Азербайджан',
+ 'yerevan':'Армения','dushanbe':'Таджикистан','ashgabat':'Туркменистан'
+}
+COUNTRY_ALIASES = {'kazakhstan':'Казахстан','uzbekistan':'Узбекистан','kyrgyzstan':'Кыргызстан',
+ 'azerbaijan':'Азербайджан','armenia':'Армения','tajikistan':'Таджикистан','turkmenistan':'Туркменистан',
+ 'russia':'Россия','россия':'Россия'}
+def country_of(record):
+ country=str(record.get('country') or '').strip()
+ if country in ('Казахстан','Узбекистан','Кыргызстан','Азербайджан','Армения','Таджикистан','Туркменистан','Россия'):return country
+ if country.casefold() in COUNTRY_ALIASES:return COUNTRY_ALIASES[country.casefold()]
+ city=str(record.get('city') or '').casefold().strip()
+ return CITY_COUNTRY.get(city, 'Не указана')
+
+def country_for_url(url):
+ host=(urlsplit(url).hostname or '').removeprefix('www.')
+ return SOURCE_COUNTRY.get(host, 'Казахстан')
+
+def russia_event(text):
+ # Reject explicitly Russian venue; a Russia-related scientific topic is not a venue.
+ return bool(re.search(r'(?:venue|location|место проведения|проводится|will be held|город)\s*[:–-]?\s*(?:[^\n.]{0,45}\b(?:москва|moscow|санкт-петербург|saint petersburg|российская федерация|russian federation)\b)',text[:12000],re.I))
+
 
 class Parser(HTMLParser):
  def __init__(self):
@@ -424,18 +466,25 @@ def save_sections(records,now):
 def main():
  d=json.loads(CATALOG.read_text(encoding='utf-8'));records=d['conferences'];known={canonical(e['url']) for e in records if e.get('url')}
  now=datetime.now(timezone.utc).isoformat(timespec='seconds')
+ for rec in records:
+  resolved=country_of(rec)
+  if resolved!='Не указана':rec['country']=resolved
  checked=failed=0;indexes={};candidate_links={};validated=[];pdf_links={};pdf_read=pdf_no_text=pdf_failed=0
+ from collections import Counter
+ index_by_country=Counter(); candidate_by_country=Counter(); pdf_by_country=Counter()
  def accept_link(origin,city,href,title):
   full=canonical(urljoin(origin,href))
   if full in known or full==canonical(origin) or not trusted(full):return
   if PDF_RE.search(urlsplit(full).path):
-   if CONF_RE.search(title+' '+unquote(urlsplit(full).path)) and len(pdf_links)<MAX_PDFS*4:pdf_links.setdefault(full,(title,city,origin))
+   if CONF_RE.search(title+' '+unquote(urlsplit(full).path)) and len(pdf_links)<MAX_PDFS*4 and pdf_by_country[country_for_url(origin)]<7:
+    if full not in pdf_links:pdf_links[full]=(title,city,origin);pdf_by_country[country_for_url(origin)]+=1
    return
   test=(title+' '+urlsplit(full).path)
   if CONF_RE.search(test) and YEAR_RE.search(test):
-   candidate_links.setdefault(full,(title,city,origin))
-  elif INDEX_RE.search(test) and len(indexes)<MAX_INDEX and full not in indexes:
-   indexes[full]=city
+   if candidate_by_country[country_for_url(origin)]<22 and len(candidate_links)<MAX_CANDIDATES:
+    if full not in candidate_links:candidate_links[full]=(title,city,origin);candidate_by_country[country_for_url(origin)]+=1
+  elif INDEX_RE.search(test) and len(indexes)<MAX_INDEX and full not in indexes and index_by_country[country_for_url(origin)]<12:
+   indexes[full]=city;index_by_country[country_for_url(origin)]+=1
  def run(pages,consume):
   nonlocal checked,failed
   with ThreadPoolExecutor(max_workers=WORKERS) as pool:
@@ -453,7 +502,7 @@ def main():
  def validate(url,city,links,title,body):
   # Validate on the landing page itself: year + conference wording, reasonably detailed.
   if not (YEAR_RE.search(title+' '+body[:12000]) and CONF_RE.search(title+' '+body[:12000])):return
-  if len(body)<180:return
+  if len(body)<180 or russia_event(body):return
   validated.append((url,city,title,body,'html',[]))
  run([(url,meta[1]) for url,meta in candidates],validate)
  # PDF bulletin collection is deliberately limited to prevent excessive requests.
@@ -468,7 +517,7 @@ def main():
    pdf_failed+=1;print('Не удалось прочитать PDF:',url,type(exc).__name__)
  added=0
  for url,city,page_title,body,source_type,languages in sorted(validated):
-  if url in known or added>=MAX_ADDED:continue
+  if url in known or added>=MAX_ADDED or russia_event(body):continue
   link_label=pdf_links[url][0] if source_type=='pdf' else candidate_links[url][0]
   title=re.sub(r'\s+',' ',link_label).strip()[:160]
   if len(title)<12 or not (CONF_RE.search(title) and YEAR_RE.search(title)):
@@ -480,7 +529,7 @@ def main():
    else:continue
   records.append({
    'id':'auto-'+hashlib.sha256(url.encode()).hexdigest()[:12],
-   'name':title,'city':city,'start_date':None,'end_date':None,'deadline':None,
+   'name':title,'city':city,'country':country_for_url(url),'location_status':'inferred_from_organizer_needs_verification','start_date':None,'end_date':None,'deadline':None,
    'topic':'Требует уточнения по первоисточнику',
    'description':'Предварительно обнаружено на официальном сайте или в PDF. Даты, прием работ и направления необходимо проверить по первоисточнику.',
    'url':url,'indexing':[],'indexing_status':'unknown','indexing_note':'Индексация не проверена.',
@@ -629,6 +678,7 @@ def main():
  records.sort(key=lambda e:(e.get('start_date') is None,e.get('start_date') or '9999',e.get('name') or ''))
  d['updated_at']=now
  d['last_run_summary']={'seed_sources':len(SOURCES),'pages_checked_successfully':checked,'pages_failed':failed,'candidate_links':len(candidates),'validated_candidate_pages':len(validated),'new_candidates_added':added,'total_entries':len(records),'pdf_files_read':pdf_read,'pdf_files_without_text':pdf_no_text,'pdf_files_failed':pdf_failed,'sections_enriched':enriched,'sections_total':sum(bool(r.get('sections')) for r in records),'invalid_sections_removed':cleaned,'separate_sections':section_count,'tracks_conferences':sum(bool(r.get('tracks')) for r in records),'topics_total':sum(sum(len(t.get('topics',[])) for t in r.get('tracks',[])) for r in records),'fees_with_source':sum(bool(r.get('fee_source_url')) for r in records)}
+ d['last_run_summary']['sources_by_country']={k:sum(1 for u,c in SOURCES if country_for_url(u)==k) for k in ['Казахстан','Узбекистан','Кыргызстан','Азербайджан','Армения','Таджикистан','Туркменистан']}
  CATALOG.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(f'Источников: {len(SOURCES)}; HTML-страниц доступно: {checked}; ошибок: {failed}')
  print(f'Ссылок-кандидатов: {len(candidates)}; проверено страниц кандидатов: {len(validated)}; добавлено: {added}; записей: {len(records)}')

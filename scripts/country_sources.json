@@ -1,0 +1,113 @@
+{
+  "sources": [
+    {
+      "url": "https://conference.wiut.uz/index.php",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://www.tsul.uz/en",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://www.wiut.uz/",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://www.samdu.uz/en",
+      "city": "Самарканд",
+      "country": "Узбекистан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://www.auca.kg/en/research/",
+      "city": "Бишкек",
+      "country": "Кыргызстан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://www.auca.kg/en/casi_events/266/",
+      "city": "Бишкек",
+      "country": "Кыргызстан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://www.kgma.kg/en",
+      "city": "Бишкек",
+      "country": "Кыргызстан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://www.krsu.edu.kg/",
+      "city": "Бишкек",
+      "country": "Кыргызстан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://edcon.ada.edu.az/en",
+      "city": "Баку",
+      "country": "Азербайджан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://bsu.edu.az/",
+      "city": "Баку",
+      "country": "Азербайджан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://www.ada.edu.az/",
+      "city": "Баку",
+      "country": "Азербайджан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://etica.aua.am/event-category/conferences/",
+      "city": "Ереван",
+      "country": "Армения",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://ace.aua.am/projects/streacs/conference/",
+      "city": "Ереван",
+      "country": "Армения",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://tiss.aua.am/conferences-2/",
+      "city": "Ереван",
+      "country": "Армения",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://economic.tnu.tj/en/conferences/",
+      "city": "Душанбе",
+      "country": "Таджикистан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://www.tnu.tj/",
+      "city": "Душанбе",
+      "country": "Таджикистан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://turkmenistan.gov.tm/en",
+      "city": "Ашхабад",
+      "country": "Туркменистан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://turkmenistan.gov.tm/en/category/science",
+      "city": "Ашхабад",
+      "country": "Туркменистан",
+      "kind": "official_organization"
+    }
+  ],
+  "notes": "Источник только для обнаружения; конкретное мероприятие не подтверждено, пока не проверена его страница."
+}
