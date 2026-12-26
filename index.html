@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Research Navigator — каталог научных конференций Казахстана">
+  <title>Research Navigator — Научные конференции Казахстана</title>
+  <style>
+    :root { font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; color: #172339; background: #f4f7fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { background: linear-gradient(120deg, #13284f, #145b83); color: white; padding: 54px 20px 48px; }
+    .wrap { max-width: 1080px; margin: auto; }
+    .eyebrow { color: #afdbff; text-transform: uppercase; letter-spacing: .12em; font-size: 12px; font-weight: 750; }
+    h1 { margin: 10px 0; font-size: clamp(32px, 5vw, 52px); letter-spacing: -.04em; }
+    .intro { font-size: 17px; color: #e0eaf6; max-width: 670px; line-height: 1.55; }
+    main { padding: 34px 20px 50px; }
+    .toolbar { background: white; border: 1px solid #e4eaf2; border-radius: 16px; padding: 18px; display: grid; grid-template-columns: minmax(200px, 1fr) 180px 220px; gap: 12px; box-shadow: 0 8px 26px #213f6510; }
+    input, select { width: 100%; border: 1px solid #ccd7e4; border-radius: 10px; padding: 13px 14px; font: inherit; background: white; color: #172339; }
+    input:focus, select:focus { outline: 2px solid #348bd6; outline-offset: 1px; }
+    .toggle-row { margin-top: 12px; display: flex; align-items: center; gap: 12px; font-size: 14px; color: #40536d; }
+    .toggle-row input { width: 19px; height: 19px; accent-color: #1767a1; cursor: pointer; }
+    .toggle-row label { cursor: pointer; }
+    .section-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 28px 0 16px; }
+    h2 { margin: 0; font-size: 22px; }
+    .count { color: #586b83; font-size: 14px; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    article { background: white; border: 1px solid #e0e7f0; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag { font-size: 12px; border-radius: 30px; padding: 5px 10px; color: #1d5478; background: #eaf4fc; }
+    h3 { margin: 0; font-size: 21px; }
+    .description { color: #586b83; line-height: 1.5; margin: 0; flex: 1; }
+    .details { border-top: 1px solid #edf0f5; padding-top: 13px; display: grid; gap: 7px; font-size: 14px; }
+    .details strong { color: #34445d; }
+    a.link { color: #1767a1; font-weight: 700; text-decoration: none; }
+    a.link:hover { text-decoration: underline; }
+    .notice { padding: 15px 18px; margin-top: 22px; border-radius: 12px; background: #eaf1f8; line-height: 1.5; color: #3e536e; font-size: 14px; }
+    footer { text-align: center; color: #6a7a91; font-size: 13px; padding: 24px 16px 40px; }
+    #empty { display: none; text-align: center; padding: 32px; color: #64748b; }
+    @media (max-width: 700px) { .cards { grid-template-columns: 1fr; } .toolbar { grid-template-columns: 1fr; } header { padding: 38px 20px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Научно-информационный портал</div>
+      <h1>Research Navigator</h1>
+      <p class="intro">Мониторинг научных конференций Казахстана. Находите подходящие мероприятия, изучайте направления исследований и переходите к первоисточникам.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Поиск по названию или тематике..." aria-label="Поиск конференций">
+      <select id="city" aria-label="Фильтр по городу">
+        <option value="">Все города</option>
+        <option value="Астана">Астана</option>
+      </select>
+      <select id="indexing" aria-label="Фильтр по индексации и типу публикации">
+        <option value="">Все конференции</option>
+        <option value="scopus">Scopus</option>
+        <option value="wos">Web of Science</option>
+        <option value="kkson">ККСОН / КОКНВО</option>
+        <option value="other">Другие конференции</option>
+        <option value="unknown">Статус не проверен</option>
+      </select>
+    </div>
+    <div class="toggle-row">
+      <input id="verifiedOnly" type="checkbox">
+      <label for="verifiedOnly">Только конференции с подтвержденной индексацией</label>
+    </div>
+    <div class="section-head">
+      <h2>Каталог конференций</h2>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="cards" id="cards"></div>
+    <div id="empty">По вашему запросу конференций не найдено.</div>
+    <div class="notice"><strong>Важно:</strong> это первая демонстрационная версия каталога. Даты, дедлайны, условия участия и индексацию необходимо проверять на официальных сайтах организаторов. Статус индексации у добавленных мероприятий пока не проверен. Фильтр Scopus, Web of Science и ККСОН начнет показывать результаты после внесения подтвержденных сведений. Конференции без индексации тоже могут входить в каталог.</div>
+  </main>
+  <footer>Research Navigator · Первый прототип · 2026</footer>
+  <script>
+    const conferences = [
+      {
+        name: 'SIST 2027',
+        city: 'Астана',
+        indexing: [],
+        indexingChecked: false,
+        topic: 'Информационные технологии, интеллектуальные системы, искусственный интеллект',
+        description: 'Конференция по интеллектуальным системам и технологиям. Актуальные сроки и направления уточняйте в Call for Papers.',
+        url: 'https://sist.astanait.edu.kz/?page_id=28'
+      },
+      {
+        name: 'AIR 2027',
+        city: 'Астана',
+        indexing: [],
+        indexingChecked: false,
+        topic: 'Искусственный интеллект, робототехника, интеллектуальные технологии',
+        description: 'Мероприятие по искусственному интеллекту и робототехнике. Условия публикации и участия необходимо сверять с сайтом организатора.',
+        url: 'https://air-conf.org/'
+      }
+    ];
+    const cards = document.getElementById('cards');
+    const search = document.getElementById('search');
+    const city = document.getElementById('city');
+    const count = document.getElementById('count');
+    const indexing = document.getElementById('indexing');
+    const verifiedOnly = document.getElementById('verifiedOnly');
+    function render() {
+      const query = search.value.trim().toLocaleLowerCase('ru');
+      const filtered = conferences.filter(c =>
+        (!city.value || c.city === city.value) &&
+        (!indexing.value || (indexing.value === 'unknown' ? !c.indexingChecked : c.indexing.includes(indexing.value))) &&
+        (!verifiedOnly.checked || c.indexing.some(x => ['scopus', 'wos', 'kkson'].includes(x))) &&
+        [c.name, c.city, c.topic, c.description].join(' ').toLocaleLowerCase('ru').includes(query)
+      );
+      cards.innerHTML = '';
+      for (const c of filtered) {
+        const article = document.createElement('article');
+        const tags = document.createElement('div'); tags.className = 'tags';
+        const tag = document.createElement('span'); tag.className = 'tag'; tag.textContent = c.city; tags.append(tag);
+        const statusTag = document.createElement('span'); statusTag.className = 'tag';
+        statusTag.textContent = !c.indexingChecked ? 'Индексация: не проверена' : (c.indexing.length ? 'Тип: ' + c.indexing.join(', ') : 'Другие конференции');
+        tags.append(statusTag);
+        const title = document.createElement('h3'); title.textContent = c.name;
+        const desc = document.createElement('p'); desc.className = 'description'; desc.textContent = c.description;
+        const details = document.createElement('div'); details.className = 'details';
+        const topic = document.createElement('div');
+        const strong = document.createElement('strong'); strong.textContent = 'Тематика: ';
+        topic.append(strong, document.createTextNode(c.topic));
+        const link = document.createElement('a'); link.className = 'link'; link.href = c.url;
+        link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = 'Официальный сайт ↗';
+        details.append(topic, link);
+        article.append(tags, title, desc, details);
+        cards.append(article);
+      }
+      count.textContent = 'Найдено: ' + filtered.length;
+      document.getElementById('empty').style.display = filtered.length ? 'none' : 'block';
+    }
+    search.addEventListener('input', render);
+    city.addEventListener('change', render);
+    indexing.addEventListener('change', render);
+    verifiedOnly.addEventListener('change', render);
+    render();
+  </script>
+</body>
+</html>
