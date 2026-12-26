@@ -192,6 +192,66 @@ def extract_sections(text):
   if len(sections)>=16:break
  return sections
 
+# Strict CFP section validation: avoid page furniture, invitations and event logistics.
+NON_SECTION = re.compile(
+ r'(?:^|\b)(?:видео|фото|фотограф|участник|приглаша|докторант|магистрант|студент|'
+ r'программ[аы] конференц|встреч[иа]|выступлен|обсужден|регистрац|докладчик|'
+ r'организатор|партнер|спонсор|пленарн|контакт|приветствен|журнал|опубликов|'
+ r'прием заяв|заявк|сертификат|награжден|конференция состо|место провед|'
+ r'рекоменд|приглашенн|ответственн|зарубежн|отечественн|'
+ r'ссылк|присоедин|трансляц|вебинар|участи|срок подачи|'
+ r'video|photo|participant|welcome|speaker|registration|deadline|submission|'
+ r'contact|program committee|award|schedule|session chair|organizer|gallery)\w*',re.I)
+SCIENTIFIC = re.compile(
+ r'лингвист|филолог|языкозн|языков|language|linguist|philolog|nlp|'
+ r'образован|педагог|методик|обучен|education|teaching|learning|'
+ r'математ|статист|финанс|эконом|управлен|менеджмент|маркетинг|'
+ r'программирован|информацион|кибер|компьютер|вычислител|'
+ r'искусственн|интеллект|машинн|нейрон|исследован|технолог|'
+ r'инженер|энергетик|сейсм|геофиз|геолог|эколог|биолог|'
+ r'медицин|здоров|туризм|право|правов|истор|культур|'
+ r'психолог|robot|engineering|science|technology|digital|comput|'
+ r'analysis|data|business|research|security|physics|chemistry|'
+ r'materials|analytics|public policy|governance|health|innovation',re.I)
+
+def valid_section_title(raw):
+ title=' '.join(str(raw or '').split()).strip(' .;,:–—-')
+ if not (12 <= len(title) <= 125):return False
+ if re.search(r'https?://|www\.|@|\b\d{1,2}[./]\d{1,2}[./]20\d\d\b',title,re.I):return False
+ if NON_SECTION.search(title):return False
+ if not SCIENTIFIC.search(title):return False
+ if title.count('.')>=2 or len(title.split())>16:return False
+ return True
+
+# Replace broad extraction with finite topical lists. Text beyond the list is not a track.
+def extract_sections(text):
+ lines=[' '.join(x.split()).strip() for x in str(text).splitlines()]
+ collected=[]; seen=set(); active=False; misses=0; items=0
+ for raw in lines:
+  if SECTION_HEAD.match(raw):
+   active=True;misses=0;items=0
+   tail=SECTION_HEAD.match(raw).group(1).strip()
+   if not tail:continue
+   raw=tail
+  elif active and SECTION_END.match(raw):
+   active=False;continue
+  elif not active:continue
+  if not raw:
+   misses+=1
+   if misses>=2:active=False
+   continue
+  listed=bool(SECTION_BULLET.match(raw))
+  title=SECTION_BULLET.sub('',raw).strip(' .;,:–—-')
+  if valid_section_title(title) and (listed or (items<10 and len(title)<=90)):
+   key=title.casefold()
+   if key not in seen:collected.append(title);seen.add(key)
+   misses=0;items+=1
+  else:
+   misses+=1
+   if misses>=2:active=False
+  if len(collected)>=20:break
+ return collected
+
 # First-class thematic sections and conservative fee extraction.
 # Preserve manual verification when regenerating section snapshots.
 def section_identifier(conf_id,title):
@@ -237,7 +297,7 @@ def save_sections(records,now):
  for rec in records:
   for item in rec.get('sections') or []:
    title=(item if isinstance(item,str) else item.get('title','')).strip()
-   if not title:continue
+   if not valid_section_title(title):continue
    sid=section_identifier(rec['id'],title)
    prior=old.get(sid,{})
    status='verified' if prior.get('review_status')=='verified' else 'extracted_unverified'
@@ -373,16 +433,36 @@ def main():
  print(f'Секции: извлечены для {enriched} существующих записей; требуется ручная проверка.')
  for rec in records:
   rec.setdefault('review_status','pending')
+  # Machine-estimated evidence completeness is not human approval.
+  signals={
+   'official_source':bool(rec.get('url') and trusted(rec['url'])),
+   'event_date':bool(rec.get('start_date')),
+   'submission_deadline':bool(rec.get('deadline')),
+   'thematic_sections':bool(rec.get('sections')),
+   'event_languages':bool(rec.get('event_languages')),
+   'fee_documented':bool(rec.get('fee_source_url')),
+  }
+  rec['automatic_evidence']={'signals':signals,'completeness':round(sum(signals.values())/len(signals),3),'requires_manual_review':rec.get('review_status')!='verified'}
   rec.setdefault('event_languages',[])
   rec.setdefault('pdf_source_url',None)
   rec.setdefault('pdf_extraction_status',None)
   rec.setdefault('sections',[])
   rec.setdefault('sections_review_status','not_extracted')
+ # Remove earlier false-positive section names from BOTH catalog and section index.
+ cleaned=0
+ for rec in records:
+  oldsections=rec.get('sections') or []
+  good=[x for x in oldsections if valid_section_title(x if isinstance(x,str) else x.get('title',''))]
+  cleaned += len(oldsections)-len(good)
+  rec['sections']=good
+  if not good and rec.get('sections_review_status')!='verified':
+   rec['sections_review_status']='not_extracted'
+ print(f'Удалено ложных названий секций: {cleaned}.')
  section_count=save_sections(records,now)
  print(f'Отдельных тематических секций: {section_count}; файл data/sections.json обновлен.')
  records.sort(key=lambda e:(e.get('start_date') is None,e.get('start_date') or '9999',e.get('name') or ''))
  d['updated_at']=now
- d['last_run_summary']={'seed_sources':len(SOURCES),'pages_checked_successfully':checked,'pages_failed':failed,'candidate_links':len(candidates),'validated_candidate_pages':len(validated),'new_candidates_added':added,'total_entries':len(records),'pdf_files_read':pdf_read,'pdf_files_without_text':pdf_no_text,'pdf_files_failed':pdf_failed,'sections_enriched':enriched,'sections_total':sum(bool(r.get('sections')) for r in records),'separate_sections':section_count,'fees_with_source':sum(bool(r.get('fee_source_url')) for r in records)}
+ d['last_run_summary']={'seed_sources':len(SOURCES),'pages_checked_successfully':checked,'pages_failed':failed,'candidate_links':len(candidates),'validated_candidate_pages':len(validated),'new_candidates_added':added,'total_entries':len(records),'pdf_files_read':pdf_read,'pdf_files_without_text':pdf_no_text,'pdf_files_failed':pdf_failed,'sections_enriched':enriched,'sections_total':sum(bool(r.get('sections')) for r in records),'invalid_sections_removed':cleaned,'separate_sections':section_count,'fees_with_source':sum(bool(r.get('fee_source_url')) for r in records)}
  CATALOG.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(f'Источников: {len(SOURCES)}; HTML-страниц доступно: {checked}; ошибок: {failed}')
  print(f'Ссылок-кандидатов: {len(candidates)}; проверено страниц кандидатов: {len(validated)}; добавлено: {added}; записей: {len(records)}')
