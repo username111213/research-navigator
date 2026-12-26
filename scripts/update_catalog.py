@@ -576,7 +576,13 @@ def main():
     if normalize_tracks(rec.get('tracks') or []):continue
     host=(urlsplit(rec.get('url') or '').hostname or '').lower().removeprefix('www.')
     for entry in reference_entries:
-     if host!=entry.get('url_host') or entry.get('event_name_contains','').lower() not in str(rec.get('name','')).lower():continue
+     # Match known events by stable conference ID; domain is only a fallback
+     # because one conference can have several official CFP hostnames.
+     entry_id=str(entry.get('conference_id') or '').strip()
+     if entry_id:
+      if str(rec.get('id') or '')!=entry_id:continue
+     elif host!=entry.get('url_host') or entry.get('event_name_contains','').lower() not in str(rec.get('name','')).lower():
+      continue
      candidate=normalize_tracks(entry.get('tracks') or [])
      if not candidate:continue
      rec['tracks']=candidate
