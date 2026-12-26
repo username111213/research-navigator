@@ -18,7 +18,7 @@
 <h2>Подобрать конференцию для статьи · междисциплинарный поиск</h2>
 <p>Для любой кафедры: введите название, ключевые слова или аннотацию на русском или английском языке. Система учитывает связанные термины, например «лингвистика», «language teaching», «NLP», «экономика», «финансы», «математика», «медицина», а затем объясняет рекомендации.</p>
 <div class="matchgrid">
-<div class="full"><label class="field" for="paperField">Область исследований (необязательно)</label><select id="paperField"><option value="">Определить по тексту · любая кафедра</option><option value="linguistics">Языки, лингвистика, филология</option><option value="language_ed">Методика преподавания языков</option><option value="nlp">Компьютерная лингвистика и NLP</option><option value="education">Образование, педагогика, психология обучения</option><option value="ai">Искусственный интеллект и анализ данных</option><option value="it">Информационные системы и кибербезопасность</option><option value="math">Математика и статистика</option><option value="economics">Экономика, финансы и бизнес</option><option value="law">Право и государственное управление</option><option value="social">Социальные и гуманитарные науки</option><option value="engineering">Инженерия, IoT и энергетика</option><option value="geoscience">Геофизика и науки о Земле</option><option value="medicine">Медицина и науки о здоровье</option><option value="biology">Биология, экология и аграрные науки</option><option value="tourism">Туризм и сервис</option></select></div>
+<div class="full"><label class="field" for="paperField">Научное направление (необязательно)</label><select id="paperField"><option value="">Определить по тексту · любое направление</option><option value="linguistics">Языки, лингвистика, филология</option><option value="language_ed">Методика преподавания языков</option><option value="nlp">Компьютерная лингвистика и NLP</option><option value="education">Образование, педагогика, психология обучения</option><option value="ai">Искусственный интеллект и анализ данных</option><option value="it">Информационные системы и кибербезопасность</option><option value="math">Математика и статистика</option><option value="economics">Экономика, финансы и бизнес</option><option value="law">Право и государственное управление</option><option value="social">Социальные и гуманитарные науки</option><option value="engineering">Инженерия, IoT и энергетика</option><option value="geoscience">Геофизика и науки о Земле</option><option value="medicine">Медицина и науки о здоровье</option><option value="biology">Биология, экология и аграрные науки</option><option value="tourism">Туризм и сервис</option></select></div>
 <div><label class="field" for="paperTitle">Название статьи</label><input id="paperTitle" maxlength="400" placeholder="Например: Обнаружение аномалий в сейсмических сигналах с помощью нейросетей"></div>
 <div><label class="field" for="paperKeywords">Ключевые слова</label><input id="paperKeywords" maxlength="500" placeholder="сейсмика, машинное обучение, аномалии, CNN"></div>
 <div class="full"><label class="field" for="paperAbstract">Аннотация статьи</label><textarea id="paperAbstract" maxlength="7000" placeholder="Вставьте аннотацию на русском или английском языке..."></textarea></div>
@@ -38,17 +38,18 @@
 </section>
 <div class="checks"><label><input type="checkbox" id="verified">Только подтвержденная индексация</label><label><input type="checkbox" id="openDeadline">Только с открытым приемом статей (с известным дедлайном)</label><button class="btn outline" id="clear">Сбросить фильтры</button></div>
 <div class="small" id="freshness" aria-live="polite">Загрузка каталога...</div>
+<section id="qualityPanel" class="notice" aria-label="Качество каталога" style="margin-top:14px"><strong>Качество данных:</strong> <span id="qualityStats">Загрузка...</span><div style="margin-top:10px"><label class="field" for="reviewFilter">Статус проверки объявления</label><select id="reviewFilter" style="max-width:320px"><option value="">Все статусы</option><option value="verified">Проверено редактором</option><option value="pending">Требует проверки</option><option value="source_checked">Источник проверен автоматически</option></select></div><div id="runStats" class="small" style="margin-top:8px"></div></section>
 <div class="stats"><div class="stat"><b id="total">—</b><span>Всего в базе</span></div><div class="stat"><b id="upcoming">—</b><span>Предстоящих</span></div><div class="stat"><b id="deadlineCount">—</b><span>С известным будущим дедлайном</span></div><div class="stat"><b id="archiveCount">—</b><span>Прошедших конференций</span></div></div>
 <div class="heading"><h2>Актуальные конференции</h2><span class="small" id="count"></span></div>
 <div id="cards" class="cards"></div><div class="empty hidden" id="empty">По выбранным фильтрам конференций нет. Попробуйте сбросить ограничения.</div>
 <section id="archiveSection" class="hidden"><div class="heading archiveTitle"><h2>Архив прошедших конференций</h2><button class="btn outline" id="archiveToggle" aria-expanded="false">Показать архив</button></div><p class="sub">Архив определяется только по указанной дате начала мероприятия. Отсутствие даты не означает, что конференция прошла.</p><div id="archiveCards" class="cards hidden"></div></section>
 <div class="notice"><strong>О качестве данных.</strong> «Заявлено Scopus/WoS» не означает, что сборник конкретного года уже индексируется. Сроки, стоимость, формат и публикационные условия показываются только при наличии подтвержденных сведений. Автоматически найденные объявления требуют проверки. Мониторинг источников запускается еженедельно, но охват пока ограничен.</div>
-</main><footer><div class="credit">Research Navigator v6.0 · Разработчик: <strong>Артем Быков</strong> · Кафедра «Цифровые и интеллектуальные системы» · Международный университет информационных технологий (МУИТ), Алматы, Казахстан</div></footer>
+</main><footer><div class="credit">Research Navigator v7.0 · Разработчик: <strong>Артем Быков</strong> · Кафедра «Цифровые и интеллектуальные системы» · Международный университет информационных технологий (МУИТ), Алматы, Казахстан</div></footer>
 <script>
 'use strict';
 let conferences=[];let archiveOpen=false;
 const $=id=>document.getElementById(id);
-const filters=['search','city','indexing','topic','format','sort','fee','verified','openDeadline'];
+const filters=['search','city','indexing','topic','format','sort','fee','verified','openDeadline','reviewFilter'];
 const today=()=>{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Almaty',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()); const o=Object.fromEntries(p.map(x=>[x.type,x.value]));return `${o.year}-${o.month}-${o.day}`};
 function validDate(s){if(typeof s!=='string'||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(s))return false;const d=new Date(s+'T12:00:00Z');return !isNaN(d)&&d.toISOString().slice(0,10)===s;}
 function fmt(s){return validDate(s)?s.slice(8,10)+'.'+s.slice(5,7)+'.'+s.slice(0,4):'Не указан';}
@@ -62,21 +63,22 @@ if(/туризм|эконом|социал|tourism|business|устойчивое
 function isPast(c,now){return validDate(c.end_date||c.start_date)&&((c.end_date&&validDate(c.end_date)?c.end_date:c.start_date)<now)}
 function add(parent,tag,text,cls){const e=document.createElement(tag);if(cls)e.className=cls;e.textContent=text;parent.append(e);return e}
 function line(parent,label,value){const div=add(parent,'div','', 'row');add(div,'strong',label+': ');div.append(document.createTextNode(value));}
+function reviewState(c){if(c.review_status==='verified')return 'verified';if(c.review_status==='source_checked')return 'source_checked';return 'pending';}
 function card(c,now){const el=document.createElement('article');el.className='card';const tags=add(el,'div','', 'tags');add(tags,'span',c.city||'Казахстан','tag');
 const index=Array.isArray(c.indexing)?c.indexing:[];let msg=c.indexing_status==='confirmed'?'Индексация подтверждена: '+index.join(', '):c.indexing_status==='claimed'?'Заявлено: '+index.join(', '):'Индексация не проверена';add(tags,'span',msg,'tag '+(c.indexing_status==='claimed'?'warn':c.indexing_status==='confirmed'?'good':''));
-if(c.discovery==='automatic')add(tags,'span','Новая находка — требует проверки','tag warn');
+const review=reviewState(c);add(tags,'span',review==='verified'?'Проверено редактором':review==='source_checked'?'Источник доступен · требует проверки':'Требует проверки','tag '+(review==='verified'?'good':'warn'));if(c.pdf_source_url)add(tags,'span','PDF-информационное письмо','tag');
 if(c.participation_format&&c.participation_format!=='unknown')add(tags,'span',({offline:'Очно',online:'Онлайн',hybrid:'Гибридно'})[c.participation_format]||'Формат уточняется','tag');
 add(el,'h3',c.name||'Без названия');add(el,'p',c.description||'Описание отсутствует','desc');
 const dates=add(el,'div','', 'datebox');const deadline=add(dates,'div','');add(deadline,'span','Прием материалов до','label');add(deadline,'b',fmt(c.deadline));if(validDate(c.deadline)){const days=dayDifference(c.deadline,now);add(deadline,'div',days<0?'Прием завершен':days===0?'Последний день подачи':`Осталось ${days} дн.`,'due');}
 const when=add(dates,'div','');add(when,'span','Дата конференции','label');add(when,'b',fmt(c.start_date));
-const details=add(el,'div','', 'details');line(details,'Тематика',c.topic||'Не указана');
+const details=add(el,'div','', 'details');line(details,'Тематика',c.topic||'Не указана');line(details,'Язык проведения',Array.isArray(c.event_languages)&&c.event_languages.length?c.event_languages.join(', '):'Не указан');if(c.pdf_source_url){const pdf=add(details,'a','Информационное письмо (PDF) ↗');pdf.href=c.pdf_source_url;pdf.target='_blank';pdf.rel='noopener noreferrer';}if(c.pdf_extraction_status==='no_text')line(details,'PDF','Текст не извлечен: возможен скан, требуется ручная проверка');
 const cost=typeof c.fee_amount==='number'&&Number.isFinite(c.fee_amount)?new Intl.NumberFormat('ru-RU').format(c.fee_amount)+' '+(c.fee_currency||''):c.fee_status==='free'?'Бесплатно':c.fee_status==='paid'?'Платное участие, сумма не указана':'Не указана';line(details,'Участие',cost);
 line(details,'Стоимость публикации',typeof c.publication_fee_amount==='number'?new Intl.NumberFormat('ru-RU').format(c.publication_fee_amount)+' '+(c.publication_fee_currency||''):c.publication_fee_status==='free'?'Бесплатно':'Не указана');
 line(details,'Формат',({offline:'Очно',online:'Онлайн',hybrid:'Гибридно',unknown:'Не указан'})[c.participation_format]||'Не указан');
 if(c.indexing_note)line(details,'Публикация',c.indexing_note);
 if(c.source_checked_at&&Number.isFinite(Date.parse(c.source_checked_at)))line(details,'Источник проверен',new Date(c.source_checked_at).toLocaleDateString('ru-RU',{timeZone:'Asia/Almaty'}));
 if(c.source_error)line(details,'Проверка источника','Не удалось подключиться при последней попытке');
-if(c.source_changed)line(details,'Изменение условий','На странице обнаружено изменение — требуется сверка');
+if(c.source_changed)line(details,'Изменение условий','На странице обнаружено изменение — требуется сверка');if(c.review_status!=='verified')line(details,'Статус объявления','Требует проверки редактором. Автоматическое обнаружение не является подтверждением условий.');
 if(/^https:\/\//i.test(c.url||'')){const a=add(details,'a','Перейти к официальному источнику ↗');a.href=c.url;a.target='_blank';a.rel='noopener noreferrer';}
 return el;}
 // Подбор v5: объяснимое лексико-тематическое ранжирование для разных дисциплин.
@@ -103,30 +105,42 @@ const DOMAINS={
  vision:{name:'компьютерное зрение и изображения',patterns:[/computer vision|компьютерн.{0,12}зрен|распознаван.{0,12}изображен|image recognition|object detection|video analysis|видеоаналит|изображен|image processing/i]},
  data:{name:'анализ данных',patterns:[/анализ.{0,8}данн|data analy|data mining|data science|big data|интеллектуальн.{0,12}анализ/i]}
 };
-const FIELD_MAP={linguistics:['linguistics'],language_ed:['language_ed','linguistics','education'],nlp:['nlp','linguistics','ai'],education:['education'],ai:['ai'],it:['it'],math:['mathematics'],economics:['economics','management'],law:['law'],social:['social','psychology'],engineering:['engineering'],geoscience:['geoscience'],medicine:['medicine'],biology:['biology'],tourism:['tourism']};
+const FIELD_MAP={linguistics:['linguistics'],language_ed:['language_ed'],nlp:['nlp'],education:['education'],ai:['ai'],it:['it'],math:['mathematics'],economics:['economics','management'],law:['law'],social:['social','psychology'],engineering:['engineering'],geoscience:['geoscience'],medicine:['medicine'],biology:['biology'],tourism:['tourism']};
 function normalize(s){return String(s||'').toLowerCase().replace(/ё/g,'е').replace(/[^a-zа-я0-9]+/g,' ').trim();}
 function tokens(s){return [...new Set(normalize(s).match(/[a-zа-я0-9]{3,}/g)||[])].filter(w=>!STOP.has(w));}
 function detected(s){const raw=String(s||'').toLowerCase().replace(/ё/g,'е');return Object.keys(DOMAINS).filter(k=>DOMAINS[k].patterns.some(p=>p.test(raw)));}
 // Морфологическое совпадение без выдуманной семантической близости.
 function tokenEqual(a,b){return a===b||(a.length>=6&&b.length>=6&&a.slice(0,5)===b.slice(0,5));}
 function conferenceText(c){return [c.name,c.topic,c.description,Array.isArray(c.categories)?c.categories.join(' '):''].filter(Boolean).join(' ');}
+function conferenceDomains(c){
+ // Labels and supported scope must come from the verified conference TOPIC, not from generic marketing descriptions.
+ const main=[c.topic||'', c.name||''].join(' ');
+ if(c.review_status!=='verified' && (c.topic||'').toLowerCase().includes('требует уточнения'))return [];
+ const inferred=detected(main);
+ const explicit=Array.isArray(c.categories)?c.categories:[];
+ const mapped={linguistics:'linguistics',language_ed:'language_ed',nlp:'nlp',education:'education',ai:'ai',it:'it',math:'mathematics',economics:'economics',law:'law',social:'social',engineering:'engineering',geoscience:'geoscience',medicine:'medicine',biology:'biology',tourism:'tourism'};
+ return [...new Set([...inferred,...explicit.map(x=>mapped[x]).filter(Boolean)])];
+}
 function matchConference(fields,c){
- const doc=conferenceText(c);const dc=detected(doc);
- const parts=[{text:fields.title,weight:3},{text:fields.keywords,weight:3},{text:fields.abstract,weight:1}];
- const qconcept=[...new Set(parts.flatMap(p=>detected(p.text)))];
- const selected=FIELD_MAP[fields.field]||[];
- // Ручная категория усиливает релевантные совпадения, но не создает их, если тема конференции не подтверждена.
- const exact=[...new Set([...qconcept,...selected])].filter(k=>dc.includes(k));
- const specific=exact.filter(k=>!['education','social','it','ai','data'].includes(k));
- let pts=specific.length*9+exact.filter(k=>!specific.includes(k)).length*4;
- const hits=[];const dt=tokens(doc);
- for(const part of parts){for(const w of tokens(part.text)){if(dt.some(x=>tokenEqual(w,x))){pts+=part.weight;hits.push(w);}}}
- const uniqueHits=[...new Set(hits)].slice(0,10);
- // Не показываем конференцию только потому, что она относится к широкому направлению обучения.
- const narrowInterest=[...new Set([...qconcept,...selected])].some(k=>['linguistics','language_ed','nlp','geoscience','medicine','law','tourism','biology','mathematics','psychology','vision'].includes(k));
- const narrowEvidence=specific.length>0||uniqueHits.some(x=>x.length>=5);
- if(narrowInterest&&!narrowEvidence)pts=0;
- return {c,points:pts,shared:exact,hits:uniqueHits};
+ const dc=conferenceDomains(c), selected=FIELD_MAP[fields.field]||[];
+ const qtext=[fields.title,fields.keywords,fields.abstract].filter(Boolean).join(' ');
+ const qdomains=detected(qtext);
+ const specific=new Set(['linguistics','language_ed','nlp','geoscience','medicine','law','tourism','biology','mathematics','psychology','vision','economics','engineering']);
+ // Hard gate: when a scientific field is selected, generic broad keywords do not override it.
+ if(fields.field && !selected.some(d=>dc.includes(d))){return {c,points:0,shared:[],hits:[]};}
+ // Without a selected field, an explicit narrow discipline still requires domain evidence.
+ const querySpecific=qdomains.filter(d=>specific.has(d));
+ if(!fields.field && querySpecific.length && !querySpecific.some(d=>dc.includes(d)))return {c,points:0,shared:[],hits:[]};
+ const shared=[...new Set([...selected,...qdomains])].filter(d=>dc.includes(d));
+ const dt=tokens([c.name,c.topic].join(' '));const hits=[];
+ let pts=shared.length*9;
+ for(const part of [{text:fields.title,weight:3},{text:fields.keywords,weight:3},{text:fields.abstract,weight:1}]){
+   for(const w of tokens(part.text))if(dt.some(x=>tokenEqual(w,x))){pts+=part.weight;hits.push(w);}
+ }
+ // Selecting a field alone should work only with explicit domain evidence.
+ if(fields.field && shared.length===0)pts=0;
+ if(!fields.field && qdomains.length===0 && !hits.length)pts=0;
+ return {c,points:pts,shared,hits:[...new Set(hits)].slice(0,10)};
 }
 function runMatching(){
  const fields={title:$('paperTitle').value.trim(),keywords:$('paperKeywords').value.trim(),abstract:$('paperAbstract').value.trim(),field:$('paperField').value};
@@ -145,19 +159,19 @@ function runMatching(){
   const a=add(header,'a',r.c.name);if(/^https:\/\//.test(r.c.url||'')){a.href=r.c.url;a.target='_blank';a.rel='noopener noreferrer';}
   const explanation=[];if(r.shared.length)explanation.push('Общие направления: '+r.shared.map(k=>DOMAINS[k].name).join(', '));if(r.hits.length)explanation.push('Совпавшие термины: '+r.hits.join(', '));
   add(box,'p',explanation.join('. ')||'Совпадение тематики по выбранной области.');
-  if(r.c.discovery==='automatic')add(box,'p','Автоматически обнаруженное объявление: содержание Call for Papers еще не проверено.','small');
+  if(reviewState(r.c)!=='verified')add(box,'p','Требует проверки: сведения еще не подтверждены редактором.','small');
   add(box,'div',`Город: ${r.c.city||'не указан'} · Дедлайн: ${fmt(r.c.deadline)} · Индексация: ${r.c.indexing_status==='confirmed'?'подтверждена':r.c.indexing_status==='claimed'?'заявлена организатором':'не проверена'}`,'small');
  });
 }
 
 function matches(c,now){const q=$('search').value.trim().toLocaleLowerCase('ru');const index=Array.isArray(c.indexing)?c.indexing:[];const i=$('indexing').value;const status=c.indexing_status||'unknown';const format=c.participation_format||'unknown';const fee=c.fee_status||'unknown';
-return (!$('city').value||c.city===$('city').value)&&(!i||(i==='unknown'?status==='unknown':i==='other'?index.length===0:index.includes(i)))&&(!$('verified').checked||(status==='confirmed'&&index.length>0))&&(!$('topic').value||inferTopics(c).includes($('topic').value))&&(!$('format').value||format===$('format'))&&(!$('fee').value||fee===$('fee').replace('paid','paid'))&&(!$('openDeadline').checked||(validDate(c.deadline)&&c.deadline>=now))&&[c.name,c.topic,c.city,c.description].join(' ').toLocaleLowerCase('ru').includes(q);}
+return (!$('paperField').value||(FIELD_MAP[$('paperField').value]||[]).some(k=>conferenceDomains(c).includes(k)))&&(!$('city').value||c.city===$('city').value)&&(!i||(i==='unknown'?status==='unknown':i==='other'?index.length===0:index.includes(i)))&&(!$('verified').checked||(status==='confirmed'&&index.length>0))&&(!$('topic').value||inferTopics(c).includes($('topic').value))&&(!$('format').value||format===$('format'))&&(!$('fee').value||fee===$('fee').replace('paid','paid'))&&(!$('reviewFilter').value||reviewState(c)===$('reviewFilter').value)&&(!$('openDeadline').checked||(validDate(c.deadline)&&c.deadline>=now))&&[c.name,c.topic,c.city,c.description].join(' ').toLocaleLowerCase('ru').includes(q);}
 function sortBy(list){const v=$('sort').value;return list.sort((a,b)=>{if(v==='name')return (a.name||'').localeCompare(b.name||'','ru');if(v==='cost'){const x=typeof a.fee_amount==='number'?a.fee_amount:a.fee_status==='free'?0:Infinity,y=typeof b.fee_amount==='number'?b.fee_amount:b.fee_status==='free'?0:Infinity;return x-y||(a.name||'').localeCompare(b.name||'','ru')};const key=v==='event'?'start_date':'deadline';const x=validDate(a[key])?a[key]:'9999-12-31',y=validDate(b[key])?b[key]:'9999-12-31';return x.localeCompare(y)||(a.name||'').localeCompare(b.name||'','ru')})}
-function render(){const now=today();const future=conferences.filter(c=>!isPast(c,now));const past=conferences.filter(c=>isPast(c,now));const visible=sortBy(future.filter(c=>matches(c,now)));const archived=sortBy(past.filter(c=>matches(c,now)));$('cards').replaceChildren(...visible.map(c=>card(c,now)));$('archiveCards').replaceChildren(...archived.map(c=>card(c,now)));$('empty').classList.toggle('hidden',visible.length>0);$('count').textContent=`Найдено: ${visible.length}`;
+function render(){const now=today();const future=conferences.filter(c=>!isPast(c,now));const past=conferences.filter(c=>isPast(c,now));const visible=sortBy(future.filter(c=>matches(c,now)));const archived=sortBy(past.filter(c=>matches(c,now)));$('cards').replaceChildren(...visible.map(c=>card(c,now)));$('archiveCards').replaceChildren(...archived.map(c=>card(c,now)));$('empty').classList.toggle('hidden',visible.length>0);$('count').textContent=`Найдено: ${visible.length}`+($('paperField').value?' · фильтр по научному направлению':'');
 $('total').textContent=conferences.length;$('upcoming').textContent=future.length;$('archiveCount').textContent=past.length;$('deadlineCount').textContent=future.filter(c=>validDate(c.deadline)&&c.deadline>=now).length;
 $('archiveSection').classList.toggle('hidden',archived.length===0);$('archiveCards').classList.toggle('hidden',!archiveOpen);$('archiveToggle').textContent=archiveOpen?'Скрыть архив':`Показать архив (${archived.length})`;$('archiveToggle').setAttribute('aria-expanded',String(archiveOpen));}
 function populateCities(){const v=$('city').value;$('city').replaceChildren(new Option('Все города',''));[...new Set(conferences.map(c=>c.city).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru')).forEach(x=>$('city').add(new Option(x,x)));$('city').value=v;}
-async function load(){try{const r=await fetch('data/conferences.json',{cache:'no-store'});if(!r.ok)throw Error(`HTTP ${r.status}`);const d=await r.json();if(!Array.isArray(d.conferences))throw Error('Неверный формат каталога');conferences=d.conferences;populateCities();render();const stamp=d.updated_at&&Number.isFinite(Date.parse(d.updated_at))?new Date(d.updated_at).toLocaleString('ru-RU',{timeZone:'Asia/Almaty'}):'Дата проверки неизвестна';$('freshness').textContent=`Последняя проверка источников: ${stamp} (время Алматы) · Записей: ${conferences.length}`;}catch(e){$('freshness').textContent='Не удалось открыть data/conferences.json: '+e.message;$('freshness').classList.add('error');}}
-filters.forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));$('clear').addEventListener('click',()=>{['search','city','indexing','topic','format','fee'].forEach(id=>$(id).value='');$('sort').value='deadline';$('verified').checked=false;$('openDeadline').checked=false;render();});$('archiveToggle').addEventListener('click',()=>{archiveOpen=!archiveOpen;render();});$('matchButton').addEventListener('click',runMatching);$('matchReset').addEventListener('click',()=>{['paperTitle','paperKeywords','paperAbstract','paperField'].forEach(id=>$(id).value='');$('matchResults').replaceChildren();$('matchStatus').textContent='';});['paperTitle','paperKeywords','paperAbstract','paperField'].forEach(id=>$(id).addEventListener(id==='paperField'?'change':'input',()=>{if($('matchResults').childElementCount){$('matchStatus').textContent='Текст изменен — нажмите «Найти подходящие конференции», чтобы обновить результаты.';}}));load();
+async function load(){try{const r=await fetch('data/conferences.json',{cache:'no-store'});if(!r.ok)throw Error(`HTTP ${r.status}`);const d=await r.json();if(!Array.isArray(d.conferences))throw Error('Неверный формат каталога');conferences=d.conferences;populateCities();render();const counts={verified:0,pending:0,source_checked:0};conferences.forEach(c=>counts[reviewState(c)]++);$('qualityStats').textContent=`Проверено редактором: ${counts.verified}; требует проверки: ${counts.pending+counts.source_checked} (из них доступность источника подтверждена автоматически: ${counts.source_checked}).`;const st=d.last_run_summary||{};$('runStats').textContent=st.seed_sources?`Последний автоматический запуск: источников ${st.seed_sources}, прочитано HTML ${st.pages_checked_successfully||0}, ошибок ${st.pages_failed||0}, PDF прочитано ${st.pdf_files_read||0}, PDF без текста ${st.pdf_files_without_text||0}, новых предварительных объявлений ${st.new_candidates_added||0}.`:'Отчет об автоматической проверке появится после запуска обновленного скрипта.';const stamp=d.updated_at&&Number.isFinite(Date.parse(d.updated_at))?new Date(d.updated_at).toLocaleString('ru-RU',{timeZone:'Asia/Almaty'}):'Дата проверки неизвестна';$('freshness').textContent=`Последняя проверка источников: ${stamp} (время Алматы) · Записей: ${conferences.length}`;}catch(e){$('freshness').textContent='Не удалось открыть data/conferences.json: '+e.message;$('freshness').classList.add('error');}}
+filters.forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));$('clear').addEventListener('click',()=>{['search','city','indexing','topic','format','fee','reviewFilter'].forEach(id=>$(id).value='');$('sort').value='deadline';$('verified').checked=false;$('openDeadline').checked=false;render();});$('archiveToggle').addEventListener('click',()=>{archiveOpen=!archiveOpen;render();});$('matchButton').addEventListener('click',runMatching);$('matchReset').addEventListener('click',()=>{['paperTitle','paperKeywords','paperAbstract','paperField'].forEach(id=>$(id).value='');$('matchResults').replaceChildren();$('matchStatus').textContent='';render();});['paperTitle','paperKeywords','paperAbstract','paperField'].forEach(id=>$(id).addEventListener(id==='paperField'?'change':'input',()=>{if(id==='paperField')render();if($('matchResults').childElementCount){$('matchStatus').textContent='Текст изменен — нажмите «Найти подходящие конференции», чтобы обновить результаты.';}}));load();
 </script>
 </body></html>
