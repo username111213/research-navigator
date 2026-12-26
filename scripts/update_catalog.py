@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Research Navigator 7.0: conservative, source-linked discovery of conferences.
+"""Research Navigator 8.0: conservative, source-linked discovery of conferences.
 
 Official university/organizer HTML and text-based PDF notices are scanned. A new entry must have
 conference language AND a target-year marker on its OWN landing page, not just
@@ -34,6 +34,7 @@ TIMEOUT = 7
 MAX_INDEX = 32
 MAX_CANDIDATES = 70
 MAX_ADDED = 20
+MAX_EXISTING_TO_ENRICH = 35
 WORKERS = 6
 # Category-balanced and official sources. A root is a discovery source, NOT a validated CFP.
 SOURCES = [
@@ -81,6 +82,7 @@ class Parser(HTMLParser):
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
   if tag in ('script','style','noscript'):self.skip+=1
+  if tag in ('h1','h2','h3','h4','h5','p','li','br','tr','section','div'):self.text.append('\n')
   if tag=='title':self.in_title=True
   if tag=='a':self.in_anchor=True;self.href=a.get('href','');self.anchor=[]
  def handle_endtag(self,tag):
@@ -105,7 +107,7 @@ def trusted(url):
  return s.scheme=='https' and host in HOSTS and not IGNORE_RE.search(s.path) and len(url)<450
 
 def fetch(url):
- req=Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; ResearchNavigator/6.0; public academic notices)','Accept':'text/html,application/xhtml+xml'})
+ req=Request(canonical(url),headers={'User-Agent':'Mozilla/5.0 (compatible; ResearchNavigator/8.0; public academic notices)','Accept':'text/html,application/xhtml+xml'})
  last=None
  for attempt in range(2):
   try:
@@ -121,7 +123,7 @@ def fetch(url):
 def scan(url,city):
  try:
   html=fetch(url);p=Parser();p.feed(html)
-  txt=' '.join(' '.join(p.text).split())[:70000]
+  txt='\n'.join(' '.join(line.split()) for block in p.text for line in block.split('\n') if line.strip())[:70000]
   return (url,city,p.links,p.title.strip(),txt,None)
  except Exception as e:
   return (url,city,[],'','',type(e).__name__)
@@ -148,6 +150,46 @@ def explicit_languages(text):
  for pattern,name in [(r'русск|russian','Русский'),(r'казах|қазақ|kazakh','Казахский'),(r'английск|english','Английский')]:
   if re.search(pattern,line,re.I):found.append(name)
  return found
+
+SECTION_HEAD = re.compile(r'^(?:тематическ(?:ие|ая) секц(?:ии|ия)|направлени(?:я|е) (?:работы|конференции|исследований)|секции конференции|основные (?:направления|темы)|тематика (?:конференции|секций)|conference tracks?|thematic (?:sections?|tracks?)|topics? of (?:the )?conference|conference themes?|scientific tracks?|sections? and topics?|секциялар|бағыттары)\s*[:：–-]?\s*(.*)$',re.I)
+SECTION_END = re.compile(r'^(?:организационн|требовани|условия участ|сроки|даты проведения|контакт|регистрац|оплат|стоимост|публикац|научный комитет|program committee|registration|deadline|submission|publication|contact|important dates|fees?|references|литература)',re.I)
+SECTION_BULLET = re.compile(r'^(?:[•●▪◦*–-]\s*|\d{1,2}[.)]\s*|[a-zа-я]\)\s*)',re.I)
+def extract_sections(text):
+ """Conservative extraction of explicitly enumerated CFP thematic tracks.
+
+ Returns labels, never approval. A simple mention of 'language' outside a
+ section list is not evidence of a topical CFP section.
+ """
+ lines=[' '.join(x.split()).strip() for x in str(text).splitlines()]
+ sections=[];active=False;seen=set();budget=0
+ for raw in lines:
+  if not raw:
+   if active:budget+=1
+   if budget>=2:active=False
+   continue
+  head=SECTION_HEAD.match(raw)
+  if head:
+   active=True;budget=0
+   inline=head.group(1).strip()
+   if inline and SECTION_BULLET.match(inline):
+    raw=inline
+   else:
+    continue
+  elif active and SECTION_END.match(raw):
+   active=False;continue
+  elif not active:continue
+  budget=0
+  item=SECTION_BULLET.sub('',raw).strip(' .;:–—-')
+  # Only bounded title-like lines, not whole paragraphs or contact details.
+  if not (8<=len(item)<=155) or re.search(r'https?://|@|\b(?:тел|phone|email|e-mail)\b',item,re.I):
+   if len(item)>200:active=False
+   continue
+  if not (SECTION_BULLET.match(raw) or (len(item)<95 and not item.endswith('.'))):continue
+  if SECTION_HEAD.match(item) or SECTION_END.match(item):continue
+  key=item.casefold()
+  if key not in seen:sections.append(item);seen.add(key)
+  if len(sections)>=16:break
+ return sections
 
 def main():
  d=json.loads(CATALOG.read_text(encoding='utf-8'));records=d['conferences'];known={canonical(e['url']) for e in records if e.get('url')}
@@ -215,16 +257,53 @@ def main():
    'discovery':'automatic','review_status':'pending','source_checked_at':now,'event_languages':languages if source_type=='pdf' else [],'pdf_source_url':url if source_type=='pdf' else None,'pdf_extraction_status':'text_extracted' if source_type=='pdf' else None,
    'fee_status':'unknown','fee_amount':None,'fee_currency':None,
    'publication_fee_status':'unknown','publication_fee_amount':None,'publication_fee_currency':None,
-   'participation_format':'unknown','categories':[]})
+   'participation_format':'unknown','categories':[],
+   'sections':extract_sections(body),'sections_source_url':url,
+   'sections_review_status':'extracted_unverified' if extract_sections(body) else 'not_extracted'})
   known.add(url);added+=1
+ # Enrich already collected records instead of replacing the existing public catalog.
+ # One official page is checked once per run, with a strict request budget.
+ enrichment_targets=[]
+ for rec in records:
+  if rec.get('sections'):continue
+  target=rec.get('pdf_source_url') or rec.get('url')
+  if not target or not trusted(target):continue
+  if target not in {x[0] for x in enrichment_targets}:
+   enrichment_targets.append((target,rec.get('city','Казахстан')))
+  if len(enrichment_targets)>=MAX_EXISTING_TO_ENRICH:break
+ extracted_sources={}
+ for target,city in enrichment_targets:
+  try:
+   if PDF_RE.search(urlsplit(target).path):
+    content=read_pdf(target);pdf_read+=1
+    if len(content.strip())<150:pdf_no_text+=1;continue
+   else:
+    html=fetch(target);par=Parser();par.feed(html)
+    content='\n'.join(' '.join(line.split()) for block in par.text for line in block.split('\n') if line.strip())
+   tracks=extract_sections(content)
+   if tracks:extracted_sources[canonical(target)]=tracks
+  except Exception as exc:
+   print('Не удалось проверить секции:',target,type(exc).__name__)
+ enriched=0
+ for rec in records:
+  if rec.get('sections'):continue
+  url=rec.get('pdf_source_url') or rec.get('url')
+  if not url:continue
+  sections=extracted_sources.get(canonical(url))
+  if sections:
+   rec['sections']=sections;rec['sections_source_url']=url
+   rec['sections_review_status']='extracted_unverified';enriched+=1
+ print(f'Секции: извлечены для {enriched} существующих записей; требуется ручная проверка.')
  for rec in records:
   rec.setdefault('review_status','pending')
   rec.setdefault('event_languages',[])
   rec.setdefault('pdf_source_url',None)
   rec.setdefault('pdf_extraction_status',None)
+  rec.setdefault('sections',[])
+  rec.setdefault('sections_review_status','not_extracted')
  records.sort(key=lambda e:(e.get('start_date') is None,e.get('start_date') or '9999',e.get('name') or ''))
  d['updated_at']=now
- d['last_run_summary']={'seed_sources':len(SOURCES),'pages_checked_successfully':checked,'pages_failed':failed,'candidate_links':len(candidates),'validated_candidate_pages':len(validated),'new_candidates_added':added,'total_entries':len(records),'pdf_files_read':pdf_read,'pdf_files_without_text':pdf_no_text,'pdf_files_failed':pdf_failed}
+ d['last_run_summary']={'seed_sources':len(SOURCES),'pages_checked_successfully':checked,'pages_failed':failed,'candidate_links':len(candidates),'validated_candidate_pages':len(validated),'new_candidates_added':added,'total_entries':len(records),'pdf_files_read':pdf_read,'pdf_files_without_text':pdf_no_text,'pdf_files_failed':pdf_failed,'sections_enriched':enriched,'sections_total':sum(bool(r.get('sections')) for r in records)}
  CATALOG.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(f'Источников: {len(SOURCES)}; HTML-страниц доступно: {checked}; ошибок: {failed}')
  print(f'Ссылок-кандидатов: {len(candidates)}; проверено страниц кандидатов: {len(validated)}; добавлено: {added}; записей: {len(records)}')
