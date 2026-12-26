@@ -228,6 +228,34 @@
       "categories": [
         "education"
       ]
+    },
+    {
+      "id": "dtesi-2027",
+      "name": "DTESI 2027 — 11th International Conference on Digital Technologies in Education, Science and Industry",
+      "city": "Алматы",
+      "start_date": null,
+      "end_date": null,
+      "deadline": null,
+      "topic": "Компьютерные науки, объяснимый и надежный ИИ, робототехника, обработка сигналов, инженерный менеджмент, цифровые технологии",
+      "description": "Международная конференция МУИТ (IITU), формат гибридный. Даты и крайний срок подачи следует сверять с официальной страницей.",
+      "url": "https://dtesi.iitu.edu.kz/new2027/",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Индексация материалов DTESI 2027 не подтверждена этим каталогом.",
+      "discovery": "manual",
+      "source_checked_at": null,
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "participation_format": "hybrid",
+      "categories": [
+        "it",
+        "ai",
+        "engineering"
+      ]
     }
   ]
 }
