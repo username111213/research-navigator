@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-26T19:03:32+00:00",
+  "items": [
+    {
+      "id": "track-579ab6784017ebfeca",
+      "conference_id": "dtesi-2027",
+      "title": "Computational Intelligence",
+      "position": 0,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/"
+    },
+    {
+      "id": "track-c01d66e9a533bed116",
+      "conference_id": "dtesi-2027",
+      "title": "Computer Science and Communications",
+      "position": 1,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/"
+    },
+    {
+      "id": "track-0322c9d577277db145",
+      "conference_id": "dtesi-2027",
+      "title": "Robotics and Automation",
+      "position": 2,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/"
+    },
+    {
+      "id": "track-467127bd1ab1192156",
+      "conference_id": "dtesi-2027",
+      "title": "Educational Technology",
+      "position": 3,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/"
+    },
+    {
+      "id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "General Topics",
+      "position": 0,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://farabi.university/pages/880?lang=en"
+    },
+    {
+      "id": "track-980785b0178085ddcf",
+      "conference_id": "air-2027",
+      "title": "Artificial Intelligence Theory",
+      "position": 0,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://air-conf.org/"
+    },
+    {
+      "id": "track-c0d4c25038d1bdbb08",
+      "conference_id": "air-2027",
+      "title": "AI Applications",
+      "position": 1,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://air-conf.org/"
+    }
+  ]
+}

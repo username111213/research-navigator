@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T18:51:00+00:00",
+  "updated_at": "2026-12-26T19:03:32+00:00",
   "sections": [
     {
       "id": "section-21000b294697b620",
@@ -10,8 +10,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "extracted_unverified",
       "deadline": "2026-12-28",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -23,8 +23,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "extracted_unverified",
       "deadline": "2026-12-28",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -36,8 +36,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "extracted_unverified",
       "deadline": "2026-12-28",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -49,8 +49,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "extracted_unverified",
       "deadline": "2026-12-28",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -65,8 +65,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "source_excerpt_2027",
       "deadline": "2026-11-30",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -81,8 +81,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "source_excerpt_2027",
       "deadline": "2026-11-30",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -97,8 +97,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "source_excerpt_2027",
       "deadline": "2026-11-30",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -114,7 +114,7 @@
       "extraction_method": "source_excerpt_2027",
       "deadline": "2026-11-30",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -130,7 +130,7 @@
       "extraction_method": "source_excerpt_2027",
       "deadline": "2026-11-30",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -146,7 +146,7 @@
       "extraction_method": "source_excerpt_2027",
       "deadline": "2026-11-30",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -162,7 +162,7 @@
       "extraction_method": "source_excerpt_2027",
       "deadline": "2026-11-30",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -178,7 +178,7 @@
       "extraction_method": "source_excerpt_2027",
       "deadline": "2026-11-30",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -191,7 +191,7 @@
       "extraction_method": "source_observed_2027",
       "deadline": "2027-02-15",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -204,7 +204,7 @@
       "extraction_method": "source_observed_2027",
       "deadline": "2027-02-15",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -217,7 +217,7 @@
       "extraction_method": "source_observed_2027",
       "deadline": "2027-02-15",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -230,7 +230,7 @@
       "extraction_method": "source_observed_2027",
       "deadline": "2027-02-15",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -243,7 +243,7 @@
       "extraction_method": "source_observed_2027",
       "deadline": "2027-02-15",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -256,7 +256,7 @@
       "extraction_method": "source_observed_2027",
       "deadline": "2027-02-15",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -269,7 +269,7 @@
       "extraction_method": "source_observed_2027",
       "deadline": "2027-02-15",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -285,7 +285,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -300,8 +300,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -317,7 +317,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -333,7 +333,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -349,7 +349,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -365,7 +365,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -380,8 +380,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -397,7 +397,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -413,7 +413,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -429,7 +429,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -445,7 +445,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -460,8 +460,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -476,8 +476,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -493,7 +493,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -509,7 +509,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -525,7 +525,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -541,7 +541,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -557,7 +557,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -573,7 +573,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -589,7 +589,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -605,7 +605,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -621,7 +621,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -636,8 +636,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -653,7 +653,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -669,7 +669,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -685,7 +685,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -701,7 +701,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -717,7 +717,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -733,7 +733,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -749,7 +749,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -765,7 +765,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -781,7 +781,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -797,7 +797,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -813,7 +813,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -829,7 +829,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -845,7 +845,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": "2027-03-05",
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -857,8 +857,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "source_observed_2027",
       "deadline": "2027-06-15",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -871,7 +871,7 @@
       "extraction_method": "source_observed_2027",
       "deadline": "2027-06-15",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -884,7 +884,7 @@
       "extraction_method": "source_observed_2027",
       "deadline": "2027-06-15",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -897,7 +897,7 @@
       "extraction_method": "source_observed_2027",
       "deadline": "2027-06-15",
       "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -909,8 +909,8 @@
       "review_status": "extracted_unverified",
       "extraction_method": "source_observed_2027",
       "deadline": "2027-06-15",
-      "first_seen_at": "2026-12-26T18:51:00+00:00",
-      "checked_at": "2026-12-26T18:51:00+00:00",
+      "first_seen_at": "2026-12-26T19:03:32+00:00",
+      "checked_at": "2026-12-26T19:03:32+00:00",
       "source_excerpt": "",
       "notes": ""
     }

@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-26T19:03:32+00:00",
+  "items": [
+    {
+      "id": "deadline-6f862b752222d3fb19",
+      "conference_id": "q-university-economics-2027",
+      "date": "2026-12-28",
+      "date_type": "submission",
+      "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027"
+    },
+    {
+      "id": "deadline-1b621debf07b270acc",
+      "conference_id": "q-university-economics-2027",
+      "date": "2027-01-11",
+      "date_type": "event_start",
+      "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027"
+    },
+    {
+      "id": "deadline-548da4ed7a206cf2a5",
+      "conference_id": "innova-2027",
+      "date": "2027-01-10",
+      "date_type": "submission",
+      "source_url": "https://www.ksu.edu.kz/en/conferences/innova-2027/"
+    },
+    {
+      "id": "deadline-62eff708b0fd0de014",
+      "conference_id": "innova-2027",
+      "date": "2027-01-13",
+      "date_type": "event_start",
+      "source_url": "https://www.ksu.edu.kz/en/conferences/innova-2027/"
+    },
+    {
+      "id": "deadline-b22c33dcbe4ce9d26c",
+      "conference_id": "innova-2027",
+      "date": "2027-01-14",
+      "date_type": "event_end",
+      "source_url": "https://www.ksu.edu.kz/en/conferences/innova-2027/"
+    },
+    {
+      "id": "deadline-9d6b7b5cd4b862303f",
+      "conference_id": "altynsarin-2027",
+      "date": "2027-02-19",
+      "date_type": "event_start",
+      "source_url": "https://www.ksu.edu.kz/ru/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027/"
+    },
+    {
+      "id": "deadline-01bea2be2628714c44",
+      "conference_id": "dtesi-2027",
+      "date": "2026-11-30",
+      "date_type": "submission",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/"
+    },
+    {
+      "id": "deadline-9905f7877c201bc940",
+      "conference_id": "dtesi-2027",
+      "date": "2027-02-24",
+      "date_type": "event_start",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/"
+    },
+    {
+      "id": "deadline-0ec1738e49c6d868c4",
+      "conference_id": "dtesi-2027",
+      "date": "2027-02-25",
+      "date_type": "event_end",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/"
+    },
+    {
+      "id": "deadline-2a09366e899849ed4c",
+      "conference_id": "decai-2027",
+      "date": "2027-02-15",
+      "date_type": "submission",
+      "source_url": "https://decai.almau.edu.kz/"
+    },
+    {
+      "id": "deadline-7478f67ec69b7a779c",
+      "conference_id": "decai-2027",
+      "date": "2027-03-18",
+      "date_type": "event_start",
+      "source_url": "https://decai.almau.edu.kz/"
+    },
+    {
+      "id": "deadline-d62c468fdd9fa199bf",
+      "conference_id": "kaznu-tourism-2027",
+      "date": "2027-01-31",
+      "date_type": "submission",
+      "source_url": "https://farabi.university/pages/880?lang=en"
+    },
+    {
+      "id": "deadline-8c0b3b1711c5987606",
+      "conference_id": "kaznu-tourism-2027",
+      "date": "2027-04-22",
+      "date_type": "event_start",
+      "source_url": "https://farabi.university/pages/880?lang=en"
+    },
+    {
+      "id": "deadline-9abe498ed5e06ae6f1",
+      "conference_id": "kaznu-tourism-2027",
+      "date": "2027-04-24",
+      "date_type": "event_end",
+      "source_url": "https://farabi.university/pages/880?lang=en"
+    },
+    {
+      "id": "deadline-6ec46aaadcf4d45409",
+      "conference_id": "accee-2027",
+      "date": "2027-02-12",
+      "date_type": "submission",
+      "source_url": "https://www.asianccee.org/"
+    },
+    {
+      "id": "deadline-80a87f5d2ae75fd2e8",
+      "conference_id": "accee-2027",
+      "date": "2027-05-04",
+      "date_type": "event_start",
+      "source_url": "https://www.asianccee.org/"
+    },
+    {
+      "id": "deadline-08b06ca8b03c9c8773",
+      "conference_id": "accee-2027",
+      "date": "2027-05-04",
+      "date_type": "event_end",
+      "source_url": "https://www.asianccee.org/"
+    },
+    {
+      "id": "deadline-796c9f67583deda9d4",
+      "conference_id": "air-2027",
+      "date": "2027-03-05",
+      "date_type": "submission",
+      "source_url": "https://theioes.org/conference/AIR2027/page/call-for-papers"
+    },
+    {
+      "id": "deadline-abb35fb1a9564524d8",
+      "conference_id": "air-2027",
+      "date": "2027-05-14",
+      "date_type": "event_start",
+      "source_url": "https://theioes.org/conference/AIR2027/page/call-for-papers"
+    },
+    {
+      "id": "deadline-13707b764cbd814054",
+      "conference_id": "air-2027",
+      "date": "2027-05-15",
+      "date_type": "event_end",
+      "source_url": "https://theioes.org/conference/AIR2027/page/call-for-papers"
+    },
+    {
+      "id": "deadline-fb0dbe7a86efede0b8",
+      "conference_id": "iness-2027",
+      "date": "2027-06-15",
+      "date_type": "submission",
+      "source_url": "https://iness.kz/about-us/"
+    },
+    {
+      "id": "deadline-8f4595d4eaf262bbc1",
+      "conference_id": "iness-2027",
+      "date": "2027-08-03",
+      "date_type": "event_start",
+      "source_url": "https://iness.kz/about-us/"
+    },
+    {
+      "id": "deadline-4eb52e2a6337beaf9a",
+      "conference_id": "iness-2027",
+      "date": "2027-08-06",
+      "date_type": "event_end",
+      "source_url": "https://iness.kz/about-us/"
+    }
+  ]
+}

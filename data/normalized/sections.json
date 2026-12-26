@@ -1,0 +1,546 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-26T19:03:32+00:00",
+  "items": [
+    {
+      "id": "section-21000b294697b620",
+      "conference_id": "q-university-economics-2027",
+      "title": "Секция 1. Современные тенденции развития экономической науки и национальной экономики",
+      "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-f4c78655bdb4f0b7",
+      "conference_id": "q-university-economics-2027",
+      "title": "Секция 2. Цифровая трансформация экономики и искусственный интеллект",
+      "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-e1528988ad236c7a",
+      "conference_id": "q-university-economics-2027",
+      "title": "Секция 3. Финансы, учет, аудит и управление устойчивым развитием бизнеса",
+      "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-488635fd16dd232a",
+      "conference_id": "q-university-economics-2027",
+      "title": "Секция 4. Современные проблемы экономического образования и подготовки кадров",
+      "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-52d74c0bf594e575",
+      "conference_id": "dtesi-2027",
+      "title": "Machine Learning, Deep Learning",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_excerpt_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-c9cceb72a264e16e",
+      "conference_id": "dtesi-2027",
+      "title": "Natural Language Processing, Large Language Models",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_excerpt_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-6e1f9110771cd52c",
+      "conference_id": "dtesi-2027",
+      "title": "Operating Systems, Software Systems, and Cloud Computing",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_excerpt_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-b6de7058c9fedfc1",
+      "conference_id": "dtesi-2027",
+      "title": "Wireless and Wired Communications",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_excerpt_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-2d4d735653f27b59",
+      "conference_id": "dtesi-2027",
+      "title": "Autonomous Robots and Intelligent Systems",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_excerpt_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-994134f67c050eac",
+      "conference_id": "dtesi-2027",
+      "title": "Embedded and Edge AI for Robotics",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_excerpt_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-718e35c938ee800c",
+      "conference_id": "dtesi-2027",
+      "title": "Learning Technologies and Digital Education",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_excerpt_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-0fa70d3135ca5064",
+      "conference_id": "dtesi-2027",
+      "title": "Assessment and Learning Analytics",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_excerpt_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-336570bf8204a0d9",
+      "conference_id": "decai-2027",
+      "title": "Интеллектуальные образовательные экосистемы и технологии будущего",
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-3ff16e56a6a1245f",
+      "conference_id": "decai-2027",
+      "title": "Трансформация образовательных программ и новые модели университетского образования",
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-3fff8bf7a9398bad",
+      "conference_id": "decai-2027",
+      "title": "Системы поддержки принятия решений на основе данных в образовании",
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-d6c45a5e705569e5",
+      "conference_id": "decai-2027",
+      "title": "Искусственный интеллект в преподавании",
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-bf41bb73f1e6fa3f",
+      "conference_id": "decai-2027",
+      "title": "Обучение программированию и развитие вычислительного мышления",
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-337cb8ea41eb6fa5",
+      "conference_id": "decai-2027",
+      "title": "Будущее дистанционного и гибридного обучения",
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-acdbe67f3bb671b1",
+      "conference_id": "decai-2027",
+      "title": "Кибербезопасность и защита данных в образовательных технологиях",
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-dbc7b43c11f6ddff",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Silk Road heritage and transboundary tourism routes",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-cd8ab8ccc5282e2e",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Mountain and nature-based tourism",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-359f8b658a7e2ca1",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Recreational geography and tourism carrying capacity",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-93d967bd52fe448d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "GIS and data analytics in tourism",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-9ce3786526535488",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourism sustainability",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-927e47f3f60ba731",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Ecotourism and biodiversity conservation",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-e045e2940262c6d1",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Community-based tourism",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-b0652d595d70da6a",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Cultural tourism",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-6b958b327718bb11",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Destination management",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-7664a6e6a1455beb",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourism planning and development",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-4a68e158db5eb8c9",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Smart tourism and digital transformation",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-cf41c3a6b27ec7dd",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Digital transformation, AI and robotics in hospitality and tourism",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-a8b0a7283132b7d6",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Data analytics and large language models (LLMs) in tourism",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-724f9e0cf37f56a8",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Machine learning in hospitality and tourism",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-ef090ed686560eec",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourism education and human capital development",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-dcfda53e53f486f8",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourism marketing",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-74f99b05bf6ed68d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Event management",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-a8fc1b3301daec7f",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Culinary tourism",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-8a22629e669dc9b5",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Wellness and health tourism",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-a26385c06dbc8a63",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Accessible and inclusive tourism",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-a71a417aa27f2c5e",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourist needs and motivations",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-b50d01382b4e5492",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourism and geopolitics",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-63ac1589c6d9ee68",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "And other topics related to tourism, hospitality and leisure industries",
+      "source_url": "https://farabi.university/pages/880?lang=en",
+      "review_status": "extracted_unverified",
+      "extraction_method": "extracted_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-ba313afd46fa53d6",
+      "conference_id": "air-2027",
+      "title": "Machine Learning and Deep Learning",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-b7d1ec235a4fe5a0",
+      "conference_id": "air-2027",
+      "title": "Natural Language Processing",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-2ebcf3b17d4a1d3e",
+      "conference_id": "air-2027",
+      "title": "Computer Vision",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-ba8e3eb14b8f7114",
+      "conference_id": "air-2027",
+      "title": "Knowledge Representation and Reasoning",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-43f5d593d6d67ef4",
+      "conference_id": "air-2027",
+      "title": "Neural Networks and Deep Architectures",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-095ed804da30fea4",
+      "conference_id": "air-2027",
+      "title": "Reinforcement Learning",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-587617b817a389b7",
+      "conference_id": "air-2027",
+      "title": "Explainable AI",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-0c5a4a911a07a5de",
+      "conference_id": "air-2027",
+      "title": "Ethical and Responsible AI",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-9552bf329d84f4e9",
+      "conference_id": "air-2027",
+      "title": "AI in Healthcare and Medical Diagnosis",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-c0120566ca654f7a",
+      "conference_id": "air-2027",
+      "title": "AI in Finance and Business",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-a8e5df291d476787",
+      "conference_id": "air-2027",
+      "title": "AI in Education",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-3b7e6b9401e0d2c0",
+      "conference_id": "air-2027",
+      "title": "AI for Smart Cities",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-d9a1b6f9b4cee6c5",
+      "conference_id": "air-2027",
+      "title": "AI in Cybersecurity",
+      "source_url": "https://air-conf.org/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "reference_excerpt_unverified",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-bcedbbb843b59837",
+      "conference_id": "iness-2027",
+      "title": "High-Performance Materials and Technologies for Next-Generation Energy Systems",
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-712eb724bdcc0115",
+      "conference_id": "iness-2027",
+      "title": "Modern Trends in Energy Storage and Battery Engineering",
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-cd6abf579fa5c304",
+      "conference_id": "iness-2027",
+      "title": "Artificial Intelligence and Computational Materials Engineering for Energy Systems",
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-2600330a1e959d2c",
+      "conference_id": "iness-2027",
+      "title": "Advanced Materials for Nuclear and Extreme Energy Environments",
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    },
+    {
+      "id": "section-9716c7accf504eb8",
+      "conference_id": "iness-2027",
+      "title": "Special Strategic Session — From Raw Materials to High-Value Technologies",
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "extracted_unverified",
+      "extraction_method": "source_observed_2027",
+      "checked_at": "2026-12-26T19:03:32+00:00"
+    }
+  ]
+}

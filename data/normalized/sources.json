@@ -1,0 +1,84 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-26T19:03:32+00:00",
+  "items": [
+    {
+      "id": "src-7c14803a802b0e6075",
+      "url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+      "host": "q-university.edu.kz",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-232a6d8a7317bc9fe5",
+      "url": "https://www.ksu.edu.kz/en/conferences/innova-2027",
+      "host": "www.ksu.edu.kz",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-5821ade1ff4483cf2f",
+      "url": "https://www.ksu.edu.kz/ru/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027",
+      "host": "www.ksu.edu.kz",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-7eca7bac82b4871cd2",
+      "url": "https://dtesi.iitu.edu.kz/new2027",
+      "host": "dtesi.iitu.edu.kz",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-cd0b052f9772ca0215",
+      "url": "https://decai.almau.edu.kz/",
+      "host": "decai.almau.edu.kz",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-dc6c82d8106db497e2",
+      "url": "https://farabi.university/pages/880?lang=en",
+      "host": "farabi.university",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-e07242f80124bf8061",
+      "url": "https://www.asianccee.org/",
+      "host": "www.asianccee.org",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-03fddf84532fc5e05b",
+      "url": "https://www.asianccee.org/registration.html",
+      "host": "www.asianccee.org",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-b3fdfca668b797423e",
+      "url": "https://theioes.org/conference/AIR2027/page/call-for-papers",
+      "host": "theioes.org",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-96bb0d5aad8b4a0c61",
+      "url": "https://iness.kz/about-us",
+      "host": "iness.kz",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-857be58538e8219d52",
+      "url": "https://etica.aua.am/events/call-for-abstracts-international-conference-on-the-theme-of-rethinking-successful-ai-june-14-16-2027",
+      "host": "etica.aua.am",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-b2e5bb0963f2a0fdea",
+      "url": "https://sist.astanait.edu.kz/?page_id=28",
+      "host": "sist.astanait.edu.kz",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-d237e809a78da83ad2",
+      "url": "https://ayu.edu.kz/kz/duyurular/1226",
+      "host": "ayu.edu.kz",
+      "kind": "webpage"
+    }
+  ]
+}

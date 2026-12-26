@@ -1,0 +1,96 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-26T19:03:32+00:00",
+  "items": [
+    {
+      "conference_id": "q-university-economics-2027",
+      "source_id": "src-7c14803a802b0e6075",
+      "role": "main"
+    },
+    {
+      "conference_id": "q-university-economics-2027",
+      "source_id": "src-7c14803a802b0e6075",
+      "role": "topics"
+    },
+    {
+      "conference_id": "innova-2027",
+      "source_id": "src-232a6d8a7317bc9fe5",
+      "role": "main"
+    },
+    {
+      "conference_id": "altynsarin-2027",
+      "source_id": "src-5821ade1ff4483cf2f",
+      "role": "main"
+    },
+    {
+      "conference_id": "dtesi-2027",
+      "source_id": "src-7eca7bac82b4871cd2",
+      "role": "main"
+    },
+    {
+      "conference_id": "decai-2027",
+      "source_id": "src-cd0b052f9772ca0215",
+      "role": "main"
+    },
+    {
+      "conference_id": "decai-2027",
+      "source_id": "src-cd0b052f9772ca0215",
+      "role": "topics"
+    },
+    {
+      "conference_id": "decai-2027",
+      "source_id": "src-cd0b052f9772ca0215",
+      "role": "fees"
+    },
+    {
+      "conference_id": "kaznu-tourism-2027",
+      "source_id": "src-dc6c82d8106db497e2",
+      "role": "main"
+    },
+    {
+      "conference_id": "accee-2027",
+      "source_id": "src-e07242f80124bf8061",
+      "role": "main"
+    },
+    {
+      "conference_id": "accee-2027",
+      "source_id": "src-03fddf84532fc5e05b",
+      "role": "fees"
+    },
+    {
+      "conference_id": "air-2027",
+      "source_id": "src-b3fdfca668b797423e",
+      "role": "main"
+    },
+    {
+      "conference_id": "iness-2027",
+      "source_id": "src-96bb0d5aad8b4a0c61",
+      "role": "main"
+    },
+    {
+      "conference_id": "iness-2027",
+      "source_id": "src-96bb0d5aad8b4a0c61",
+      "role": "topics"
+    },
+    {
+      "conference_id": "auto-857be58538e8",
+      "source_id": "src-857be58538e8219d52",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-857be58538e8",
+      "source_id": "src-857be58538e8219d52",
+      "role": "topics"
+    },
+    {
+      "conference_id": "sist-2027",
+      "source_id": "src-b2e5bb0963f2a0fdea",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-d237e809a78d",
+      "source_id": "src-d237e809a78da83ad2",
+      "role": "main"
+    }
+  ]
+}

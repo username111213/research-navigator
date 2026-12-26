@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-26T19:03:32+00:00",
+  "items": [
+    {
+      "id": "fee-514736f43bf6520852",
+      "conference_id": "decai-2027",
+      "fee_type": "participation",
+      "amount": 10000,
+      "currency": "KZT",
+      "status": "paid",
+      "source_url": "https://decai.almau.edu.kz/",
+      "tariff_note": null
+    },
+    {
+      "id": "fee-94e7a32a1522c80846",
+      "conference_id": "accee-2027",
+      "fee_type": "participation",
+      "amount": null,
+      "currency": "USD",
+      "status": "paid",
+      "source_url": "https://www.asianccee.org/registration.html",
+      "tariff_note": null
+    }
+  ]
+}
