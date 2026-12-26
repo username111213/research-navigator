@@ -1,0 +1,49 @@
+{
+  "checked_at_utc": "2026-12-26T12:49:43+00:00",
+  "before": 11,
+  "after": 11,
+  "duplicates_merged": [],
+  "source_pages_ok": 24,
+  "source_pages_failed": 0,
+  "automatic_corrections": [
+    {
+      "conference_id": "q-university-economics-2027",
+      "field": "event_languages",
+      "old": [
+        "Казахский",
+        "Русский",
+        "Английский"
+      ],
+      "new": [
+        "Русский",
+        "Казахский",
+        "Английский"
+      ],
+      "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027"
+    },
+    {
+      "conference_id": "innova-2027",
+      "field": "event_languages",
+      "old": [
+        "Казахский",
+        "Русский",
+        "Английский"
+      ],
+      "new": [
+        "Русский",
+        "Казахский",
+        "Английский"
+      ],
+      "source_url": "https://www.ksu.edu.kz/en/conferences/innova-2027/"
+    },
+    {
+      "conference_id": "accee-2027",
+      "field": "start_date",
+      "old": "2027-05-03",
+      "new": "2027-05-04",
+      "source_url": "https://www.asianccee.org/"
+    }
+  ],
+  "issues": [],
+  "note": "Source-linked extraction is automated; indexing and acceptance are never certified automatically."
+}

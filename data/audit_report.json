@@ -1,0 +1,53 @@
+{
+  "audit_date": "2026-12-26",
+  "applied_at": "2026-12-26T12:49:43+00:00",
+  "before": 16,
+  "after": 11,
+  "duplicates_merged": [
+    {
+      "id": "auto-574420964487",
+      "merged_into": "altynsarin-2027",
+      "url": "https://ksu.edu.kz/en/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027"
+    },
+    {
+      "id": "auto-0979d57aeb4a",
+      "merged_into": "innova-2027",
+      "url": "https://ksu.edu.kz/kz/conferences/innova-2027"
+    },
+    {
+      "id": "auto-13a5acbabcc6",
+      "merged_into": "altynsarin-2027",
+      "url": "https://ksu.edu.kz/kz/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027"
+    },
+    {
+      "id": "auto-5db218538eda",
+      "merged_into": "altynsarin-2027",
+      "url": "https://ksu.edu.kz/conferences/mezhdunarodnaya-nauchno-prakticheskaya-konferenciya-altynsarinskie-chteniya-2027"
+    },
+    {
+      "id": "auto-540dd1f927d9",
+      "merged_into": "innova-2027",
+      "url": "https://ksu.edu.kz/conferences/innova-2027"
+    }
+  ],
+  "section_ids_remapped": 0,
+  "section_duplicates_or_orphans_removed": 0,
+  "field_source_policy": "Source-observed does not mean editorially verified",
+  "source_unavailable_ids": [
+    "sist-2027",
+    "auto-d237e809a78d"
+  ],
+  "record_ids": [
+    "q-university-economics-2027",
+    "innova-2027",
+    "altynsarin-2027",
+    "dtesi-2027",
+    "decai-2027",
+    "kaznu-tourism-2027",
+    "accee-2027",
+    "air-2027",
+    "iness-2027",
+    "sist-2027",
+    "auto-d237e809a78d"
+  ]
+}

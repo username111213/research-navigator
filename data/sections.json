@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T12:29:21+00:00",
+  "updated_at": "2026-12-26T12:49:43+00:00",
   "sections": [
     {
-      "id": "section-eef994361ef69d0d",
+      "id": "section-21000b294697b620",
       "conference_id": "q-university-economics-2027",
       "title": "Секция 1. Современные тенденции развития экономической науки и национальной экономики",
       "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
@@ -11,12 +11,12 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2026-12-28",
       "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
     {
-      "id": "section-9f10a16df8d1587c",
+      "id": "section-f4c78655bdb4f0b7",
       "conference_id": "q-university-economics-2027",
       "title": "Секция 2. Цифровая трансформация экономики и искусственный интеллект",
       "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
@@ -24,12 +24,12 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2026-12-28",
       "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
     {
-      "id": "section-a4743684c0baa06c",
+      "id": "section-e1528988ad236c7a",
       "conference_id": "q-university-economics-2027",
       "title": "Секция 3. Финансы, учет, аудит и управление устойчивым развитием бизнеса",
       "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
@@ -37,12 +37,12 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2026-12-28",
       "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
     {
-      "id": "section-9b6b48036feffff5",
+      "id": "section-488635fd16dd232a",
       "conference_id": "q-university-economics-2027",
       "title": "Секция 4. Современные проблемы экономического образования и подготовки кадров",
       "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
@@ -50,111 +50,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2026-12-28",
       "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
-      "source_excerpt": "",
-      "notes": ""
-    },
-    {
-      "id": "section-caab0d41b1ea8397",
-      "conference_id": "decai-2027",
-      "title": "Искусственный интеллект в образовании",
-      "source_url": "https://decai.almau.edu.kz/",
-      "review_status": "extracted_unverified",
-      "extraction_method": "extracted_unverified",
-      "deadline": null,
-      "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
-      "source_excerpt": "",
-      "notes": ""
-    },
-    {
-      "id": "section-70633dcbed0e19fd",
-      "conference_id": "decai-2027",
-      "title": "Предиктивная аналитика и машинное обучение в педагогике",
-      "source_url": "https://decai.almau.edu.kz/",
-      "review_status": "extracted_unverified",
-      "extraction_method": "extracted_unverified",
-      "deadline": null,
-      "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
-      "source_excerpt": "",
-      "notes": ""
-    },
-    {
-      "id": "section-f12086a4510b392b",
-      "conference_id": "decai-2027",
-      "title": "Системы поддержки принятия решений в управлении образованием",
-      "source_url": "https://decai.almau.edu.kz/",
-      "review_status": "extracted_unverified",
-      "extraction_method": "extracted_unverified",
-      "deadline": null,
-      "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
-      "source_excerpt": "",
-      "notes": ""
-    },
-    {
-      "id": "section-178328f9e2762c24",
-      "conference_id": "decai-2027",
-      "title": "Технологии виртуальной и дополненной реальности в образовании",
-      "source_url": "https://decai.almau.edu.kz/",
-      "review_status": "extracted_unverified",
-      "extraction_method": "extracted_unverified",
-      "deadline": null,
-      "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
-      "source_excerpt": "",
-      "notes": ""
-    },
-    {
-      "id": "section-b47013d2a97b944a",
-      "conference_id": "decai-2027",
-      "title": "Трансформация дистанционного и гибридного обучения",
-      "source_url": "https://decai.almau.edu.kz/",
-      "review_status": "extracted_unverified",
-      "extraction_method": "extracted_unverified",
-      "deadline": null,
-      "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
-      "source_excerpt": "",
-      "notes": ""
-    },
-    {
-      "id": "section-acdbe67f3bb671b1",
-      "conference_id": "decai-2027",
-      "title": "Кибербезопасность и защита данных в образовательных технологиях",
-      "source_url": "https://decai.almau.edu.kz/",
-      "review_status": "extracted_unverified",
-      "extraction_method": "extracted_unverified",
-      "deadline": null,
-      "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
-      "source_excerpt": "",
-      "notes": ""
-    },
-    {
-      "id": "section-bb11692de9f8e3b1",
-      "conference_id": "decai-2027",
-      "title": "Обучение программированию и вычислительному мышлению",
-      "source_url": "https://decai.almau.edu.kz/",
-      "review_status": "extracted_unverified",
-      "extraction_method": "extracted_unverified",
-      "deadline": null,
-      "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
-      "source_excerpt": "",
-      "notes": ""
-    },
-    {
-      "id": "section-2b4d3bece6219aa3",
-      "conference_id": "decai-2027",
-      "title": "Доступность и инклюзия в цифровом образовании",
-      "source_url": "https://decai.almau.edu.kz/",
-      "review_status": "extracted_unverified",
-      "extraction_method": "extracted_unverified",
-      "deadline": null,
-      "first_seen_at": "2026-12-26T06:24:33+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -170,12 +66,12 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
     {
-      "id": "section-dfbb1025dfaa4684",
+      "id": "section-cd8ab8ccc5282e2e",
       "conference_id": "kaznu-tourism-2027",
       "title": "Mountain and nature-based tourism",
       "topic_title": "Mountain and nature-based tourism",
@@ -186,7 +82,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -202,7 +98,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -218,7 +114,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -234,7 +130,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -250,12 +146,12 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
     {
-      "id": "section-ec4ca3c13396a76c",
+      "id": "section-e045e2940262c6d1",
       "conference_id": "kaznu-tourism-2027",
       "title": "Community-based tourism",
       "topic_title": "Community-based tourism",
@@ -266,7 +162,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -282,7 +178,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -298,7 +194,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -314,7 +210,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -330,12 +226,12 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
     {
-      "id": "section-c6776d6afa5b1754",
+      "id": "section-cf41c3a6b27ec7dd",
       "conference_id": "kaznu-tourism-2027",
       "title": "Digital transformation, AI and robotics in hospitality and tourism",
       "topic_title": "Digital transformation, AI and robotics in hospitality and tourism",
@@ -346,12 +242,12 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
     {
-      "id": "section-339d5be7f83d03df",
+      "id": "section-a8b0a7283132b7d6",
       "conference_id": "kaznu-tourism-2027",
       "title": "Data analytics and large language models (LLMs) in tourism",
       "topic_title": "Data analytics and large language models (LLMs) in tourism",
@@ -362,7 +258,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -378,7 +274,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -394,7 +290,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -410,7 +306,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -426,7 +322,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -442,7 +338,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -458,7 +354,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -474,7 +370,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -490,7 +386,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -506,12 +402,12 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
     {
-      "id": "section-cdf6ee2d86ce297d",
+      "id": "section-63ac1589c6d9ee68",
       "conference_id": "kaznu-tourism-2027",
       "title": "And other topics related to tourism, hospitality and leisure industries",
       "topic_title": "And other topics related to tourism, hospitality and leisure industries",
@@ -522,7 +418,7 @@
       "extraction_method": "extracted_unverified",
       "deadline": "2027-01-31",
       "first_seen_at": "2026-12-26T12:07:48+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -538,7 +434,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -554,7 +450,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -570,7 +466,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -586,7 +482,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -602,7 +498,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -618,7 +514,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -634,7 +530,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -650,7 +546,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -666,7 +562,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -682,7 +578,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -698,7 +594,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -714,7 +610,7 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
     },
@@ -730,9 +626,306 @@
       "extraction_method": "reference_excerpt_unverified",
       "deadline": null,
       "first_seen_at": "2026-12-26T12:24:01+00:00",
-      "checked_at": "2026-12-26T12:29:21+00:00",
+      "checked_at": "2026-12-26T12:48:35+00:00",
       "source_excerpt": "",
       "notes": ""
+    },
+    {
+      "id": "section-52d74c0bf594e575",
+      "conference_id": "dtesi-2027",
+      "title": "Machine Learning, Deep Learning",
+      "track_title": "Computational Intelligence",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2026-11-30",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-c9cceb72a264e16e",
+      "conference_id": "dtesi-2027",
+      "title": "Natural Language Processing, Large Language Models",
+      "track_title": "Computational Intelligence",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2026-11-30",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-6e1f9110771cd52c",
+      "conference_id": "dtesi-2027",
+      "title": "Operating Systems, Software Systems, and Cloud Computing",
+      "track_title": "Computer Science and Communications",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2026-11-30",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-b6de7058c9fedfc1",
+      "conference_id": "dtesi-2027",
+      "title": "Wireless and Wired Communications",
+      "track_title": "Computer Science and Communications",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2026-11-30",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-2d4d735653f27b59",
+      "conference_id": "dtesi-2027",
+      "title": "Autonomous Robots and Intelligent Systems",
+      "track_title": "Robotics and Automation",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2026-11-30",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-994134f67c050eac",
+      "conference_id": "dtesi-2027",
+      "title": "Embedded and Edge AI for Robotics",
+      "track_title": "Robotics and Automation",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2026-11-30",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-718e35c938ee800c",
+      "conference_id": "dtesi-2027",
+      "title": "Learning Technologies and Digital Education",
+      "track_title": "Educational Technology",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2026-11-30",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-0fa70d3135ca5064",
+      "conference_id": "dtesi-2027",
+      "title": "Assessment and Learning Analytics",
+      "track_title": "Educational Technology",
+      "source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2026-11-30",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-336570bf8204a0d9",
+      "conference_id": "decai-2027",
+      "title": "Интеллектуальные образовательные экосистемы и технологии будущего",
+      "track_title": null,
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-02-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-3ff16e56a6a1245f",
+      "conference_id": "decai-2027",
+      "title": "Трансформация образовательных программ и новые модели университетского образования",
+      "track_title": null,
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-02-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-3fff8bf7a9398bad",
+      "conference_id": "decai-2027",
+      "title": "Системы поддержки принятия решений на основе данных в образовании",
+      "track_title": null,
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-02-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-d6c45a5e705569e5",
+      "conference_id": "decai-2027",
+      "title": "Искусственный интеллект в преподавании",
+      "track_title": null,
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-02-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-bf41bb73f1e6fa3f",
+      "conference_id": "decai-2027",
+      "title": "Обучение программированию и развитие вычислительного мышления",
+      "track_title": null,
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-02-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-91e71f1133d87bea",
+      "conference_id": "decai-2027",
+      "title": "Оценивание образовательных результатов и обеспечение качества",
+      "track_title": null,
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-02-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-19714eabdbfd7a2e",
+      "conference_id": "decai-2027",
+      "title": "ИИ-компетенции, академическое лидерство и ответственная цифровая трансформация",
+      "track_title": null,
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-02-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-337cb8ea41eb6fa5",
+      "conference_id": "decai-2027",
+      "title": "Будущее дистанционного и гибридного обучения",
+      "track_title": null,
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-02-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-acdbe67f3bb671b1",
+      "conference_id": "decai-2027",
+      "title": "Кибербезопасность и защита данных в образовательных технологиях",
+      "track_title": null,
+      "source_url": "https://decai.almau.edu.kz/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-02-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-bcedbbb843b59837",
+      "conference_id": "iness-2027",
+      "title": "High-Performance Materials and Technologies for Next-Generation Energy Systems",
+      "track_title": null,
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-06-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-712eb724bdcc0115",
+      "conference_id": "iness-2027",
+      "title": "Modern Trends in Energy Storage and Battery Engineering",
+      "track_title": null,
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-06-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-a3f2f49dcf2c5d78",
+      "conference_id": "iness-2027",
+      "title": "Advanced Electrochemical Systems and Functional Energy Applications",
+      "track_title": null,
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-06-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-872325bd4d54a817",
+      "conference_id": "iness-2027",
+      "title": "Sustainable Technologies for Efficient Energy Conversion",
+      "track_title": null,
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-06-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-cd6abf579fa5c304",
+      "conference_id": "iness-2027",
+      "title": "Artificial Intelligence and Computational Materials Engineering for Energy Systems",
+      "track_title": null,
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-06-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-d6740b6414ba579d",
+      "conference_id": "iness-2027",
+      "title": "Smart Sensing Technologies and Integrated Sensor Platforms",
+      "track_title": null,
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-06-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-729c719a8ed8f8cc",
+      "conference_id": "iness-2027",
+      "title": "Novel Catalytic Systems for Clean Energy Conversion",
+      "track_title": null,
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-06-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-2600330a1e959d2c",
+      "conference_id": "iness-2027",
+      "title": "Advanced Materials for Nuclear and Extreme Energy Environments",
+      "track_title": null,
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-06-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-9716c7accf504eb8",
+      "conference_id": "iness-2027",
+      "title": "Special Strategic Session — From Raw Materials to High-Value Technologies",
+      "track_title": null,
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-06-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
+    },
+    {
+      "id": "section-46acba1bf9cbe2b1",
+      "conference_id": "iness-2027",
+      "title": "AIChE-Led Student Track",
+      "track_title": null,
+      "source_url": "https://iness.kz/about-us/",
+      "review_status": "source_observed_unverified",
+      "extraction_method": "audit_2027_cfp",
+      "deadline": "2027-06-15",
+      "checked_at": "2026-12-26T12:49:43+00:00"
     }
   ]
 }
