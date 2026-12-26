@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:47:39+00:00",
+  "updated_at": "2026-12-26T06:24:33+00:00",
   "conferences": [
     {
       "id": "q-university-economics-2027",
@@ -63,9 +63,9 @@
       "indexing_note": "Подтвержденная индексация материалов не установлена.",
       "discovery": "manual",
       "source_checked_at": null,
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
+      "fee_status": "paid",
+      "fee_amount": 10000,
+      "fee_currency": "KZT",
       "publication_fee_status": "unknown",
       "publication_fee_amount": null,
       "publication_fee_currency": null,
@@ -95,7 +95,12 @@
         "Спикеры конференции — 2026"
       ],
       "sections_source_url": "https://decai.almau.edu.kz/",
-      "sections_review_status": "extracted_unverified"
+      "sections_review_status": "extracted_unverified",
+      "fee_source_url": "https://decai.almau.edu.kz/",
+      "fee_verification_status": "extracted_unverified",
+      "fee_evidence": {
+        "participation": "По вопросам публикаций, приема заявок и докладов обращаться в Оргкомитет конференции. Регистрационный взнос в размере 10 000 тенге (20USD) может быть перечислен на расчетный счет Алматы Менеджмент университета:"
+      }
     },
     {
       "id": "kaznu-tourism-2027",
@@ -534,8 +539,8 @@
   ],
   "last_run_summary": {
     "seed_sources": 35,
-    "pages_checked_successfully": 61,
-    "pages_failed": 6,
+    "pages_checked_successfully": 60,
+    "pages_failed": 7,
     "candidate_links": 0,
     "validated_candidate_pages": 0,
     "new_candidates_added": 0,
@@ -543,7 +548,9 @@
     "pdf_files_read": 3,
     "pdf_files_without_text": 1,
     "pdf_files_failed": 1,
-    "sections_enriched": 2,
-    "sections_total": 2
+    "sections_enriched": 0,
+    "sections_total": 2,
+    "separate_sections": 30,
+    "fees_with_source": 1
   }
 }
