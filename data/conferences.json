@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:07:48+00:00",
+  "updated_at": "2026-12-26T12:24:01+00:00",
   "conferences": [
     {
       "id": "q-university-economics-2027",
@@ -274,7 +274,35 @@
         "completeness": 0.167,
         "requires_manual_review": true
       },
-      "tracks": []
+      "tracks": [
+        {
+          "title": "Artificial Intelligence Theory",
+          "topics": [
+            "Machine Learning and Deep Learning",
+            "Natural Language Processing",
+            "Computer Vision",
+            "Knowledge Representation and Reasoning",
+            "Neural Networks and Deep Architectures",
+            "Reinforcement Learning",
+            "Explainable AI",
+            "Ethical and Responsible AI"
+          ]
+        },
+        {
+          "title": "AI Applications",
+          "topics": [
+            "AI in Healthcare and Medical Diagnosis",
+            "AI in Finance and Business",
+            "AI in Education",
+            "AI for Smart Cities",
+            "AI in Cybersecurity"
+          ]
+        }
+      ],
+      "tracks_source_url": "https://air-conf.org/",
+      "tracks_extraction_status": "reference_excerpt_unverified",
+      "tracks_partial": true,
+      "tracks_source_note": "Скриншот раздела Topics официальной страницы, предоставленный пользователем 26.12.2026"
     },
     {
       "id": "iness-2027",
@@ -769,12 +797,12 @@
     "pdf_files_read": 3,
     "pdf_files_without_text": 1,
     "pdf_files_failed": 1,
-    "sections_enriched": 1,
+    "sections_enriched": 0,
     "sections_total": 2,
     "invalid_sections_removed": 0,
-    "separate_sections": 35,
-    "tracks_conferences": 1,
-    "topics_total": 23,
+    "separate_sections": 48,
+    "tracks_conferences": 2,
+    "topics_total": 36,
     "fees_with_source": 1
   }
 }
