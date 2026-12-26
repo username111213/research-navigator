@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:11:22+00:00",
+  "updated_at": "2026-12-26T05:47:39+00:00",
   "conferences": [
     {
       "id": "q-university-economics-2027",
@@ -29,7 +29,25 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [
+        "Секция 1. Современные тенденции развития экономической науки и национальной экономики",
+        "Секция 2. Цифровая трансформация экономики и искусственный интеллект",
+        "Секция 3. Финансы, учет, аудит и управление устойчивым развитием бизнеса",
+        "Секция 4. Современные проблемы экономического образования и подготовки кадров",
+        "Участники конференции",
+        "К участию приглашаются",
+        "отечественные и зарубежные ученые",
+        "профессорско-преподавательский состав высших учебных заведений",
+        "представители научно-исследовательских организаций",
+        "докторанты, магистранты и студенты",
+        "представители государственных органов и бизнес-сообщества",
+        "Формы участия",
+        "Очное участие с докладом",
+        "Онлайн-участие с докладом"
+      ],
+      "sections_source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+      "sections_review_status": "extracted_unverified"
     },
     {
       "id": "decai-2027",
@@ -57,7 +75,27 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [
+        "Искусственный интеллект в образовании",
+        "Предиктивная аналитика и машинное обучение в педагогике",
+        "Системы поддержки принятия решений в управлении образованием",
+        "Технологии виртуальной и дополненной реальности в образовании",
+        "Трансформация дистанционного и гибридного обучения",
+        "Кибербезопасность и защита данных в образовательных технологиях",
+        "Обучение программированию и вычислительному мышлению",
+        "Этика и ответственное использование ИИ в образовании",
+        "Доступность и инклюзия в цифровом образовании",
+        "Общее фото участников",
+        "Выступления и обсуждения",
+        "Презентация конференции",
+        "Работа конференции",
+        "Встречи участников",
+        "Видео конференции",
+        "Спикеры конференции — 2026"
+      ],
+      "sections_source_url": "https://decai.almau.edu.kz/",
+      "sections_review_status": "extracted_unverified"
     },
     {
       "id": "kaznu-tourism-2027",
@@ -85,7 +123,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "accee-2027",
@@ -117,7 +157,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "air-2027",
@@ -147,7 +189,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "iness-2027",
@@ -175,7 +219,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "auto-d237e809a78d",
@@ -203,7 +249,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "dtesi-2027",
@@ -235,7 +283,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "innova-2027",
@@ -263,7 +313,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "auto-574420964487",
@@ -291,7 +343,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "sist-2027",
@@ -321,7 +375,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "auto-0979d57aeb4a",
@@ -349,7 +405,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "auto-13a5acbabcc6",
@@ -377,7 +435,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "altynsarin-2027",
@@ -407,7 +467,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "auto-5db218538eda",
@@ -435,7 +497,9 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     },
     {
       "id": "auto-540dd1f927d9",
@@ -463,19 +527,23 @@
       "review_status": "pending",
       "event_languages": [],
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted"
     }
   ],
   "last_run_summary": {
     "seed_sources": 35,
-    "pages_checked_successfully": 54,
-    "pages_failed": 13,
+    "pages_checked_successfully": 61,
+    "pages_failed": 6,
     "candidate_links": 0,
     "validated_candidate_pages": 0,
     "new_candidates_added": 0,
     "total_entries": 16,
-    "pdf_files_read": 5,
-    "pdf_files_without_text": 0,
-    "pdf_files_failed": 0
+    "pdf_files_read": 3,
+    "pdf_files_without_text": 1,
+    "pdf_files_failed": 1,
+    "sections_enriched": 2,
+    "sections_total": 2
   }
 }
