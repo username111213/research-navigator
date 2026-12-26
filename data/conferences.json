@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:24:33+00:00",
+  "updated_at": "2026-12-26T10:56:05+00:00",
   "conferences": [
     {
       "id": "q-university-economics-2027",
@@ -34,20 +34,22 @@
         "Секция 1. Современные тенденции развития экономической науки и национальной экономики",
         "Секция 2. Цифровая трансформация экономики и искусственный интеллект",
         "Секция 3. Финансы, учет, аудит и управление устойчивым развитием бизнеса",
-        "Секция 4. Современные проблемы экономического образования и подготовки кадров",
-        "Участники конференции",
-        "К участию приглашаются",
-        "отечественные и зарубежные ученые",
-        "профессорско-преподавательский состав высших учебных заведений",
-        "представители научно-исследовательских организаций",
-        "докторанты, магистранты и студенты",
-        "представители государственных органов и бизнес-сообщества",
-        "Формы участия",
-        "Очное участие с докладом",
-        "Онлайн-участие с докладом"
+        "Секция 4. Современные проблемы экономического образования и подготовки кадров"
       ],
       "sections_source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
-      "sections_review_status": "extracted_unverified"
+      "sections_review_status": "extracted_unverified",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": true,
+          "submission_deadline": true,
+          "thematic_sections": true,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.667,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "decai-2027",
@@ -84,15 +86,7 @@
         "Трансформация дистанционного и гибридного обучения",
         "Кибербезопасность и защита данных в образовательных технологиях",
         "Обучение программированию и вычислительному мышлению",
-        "Этика и ответственное использование ИИ в образовании",
-        "Доступность и инклюзия в цифровом образовании",
-        "Общее фото участников",
-        "Выступления и обсуждения",
-        "Презентация конференции",
-        "Работа конференции",
-        "Встречи участников",
-        "Видео конференции",
-        "Спикеры конференции — 2026"
+        "Доступность и инклюзия в цифровом образовании"
       ],
       "sections_source_url": "https://decai.almau.edu.kz/",
       "sections_review_status": "extracted_unverified",
@@ -100,6 +94,18 @@
       "fee_verification_status": "extracted_unverified",
       "fee_evidence": {
         "participation": "По вопросам публикаций, приема заявок и докладов обращаться в Оргкомитет конференции. Регистрационный взнос в размере 10 000 тенге (20USD) может быть перечислен на расчетный счет Алматы Менеджмент университета:"
+      },
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": true,
+          "submission_deadline": false,
+          "thematic_sections": true,
+          "event_languages": false,
+          "fee_documented": true
+        },
+        "completeness": 0.667,
+        "requires_manual_review": true
       }
     },
     {
@@ -130,7 +136,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": true,
+          "submission_deadline": true,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.5,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "accee-2027",
@@ -164,7 +182,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": false,
+          "event_date": true,
+          "submission_deadline": true,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.333,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "air-2027",
@@ -196,7 +226,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": false,
+          "event_date": true,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "iness-2027",
@@ -226,7 +268,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": false,
+          "event_date": true,
+          "submission_deadline": true,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.333,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "auto-d237e809a78d",
@@ -256,7 +310,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "dtesi-2027",
@@ -290,7 +356,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "innova-2027",
@@ -320,7 +398,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": true,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.333,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "auto-574420964487",
@@ -350,7 +440,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "sist-2027",
@@ -382,7 +484,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": false,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.0,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "auto-0979d57aeb4a",
@@ -412,7 +526,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "auto-13a5acbabcc6",
@@ -442,7 +568,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "altynsarin-2027",
@@ -474,7 +612,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "auto-5db218538eda",
@@ -504,7 +654,19 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      }
     },
     {
       "id": "auto-540dd1f927d9",
@@ -534,13 +696,25 @@
       "pdf_source_url": null,
       "pdf_extraction_status": null,
       "sections": [],
-      "sections_review_status": "not_extracted"
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      }
     }
   ],
   "last_run_summary": {
     "seed_sources": 35,
-    "pages_checked_successfully": 60,
-    "pages_failed": 7,
+    "pages_checked_successfully": 58,
+    "pages_failed": 9,
     "candidate_links": 0,
     "validated_candidate_pages": 0,
     "new_candidates_added": 0,
@@ -550,7 +724,8 @@
     "pdf_files_failed": 1,
     "sections_enriched": 0,
     "sections_total": 2,
-    "separate_sections": 30,
+    "invalid_sections_removed": 18,
+    "separate_sections": 12,
     "fees_with_source": 1
   }
 }
