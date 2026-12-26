@@ -11,3 +11,16 @@
 .planner-toolbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;margin:18px 0}.reminder-options{display:flex;align-items:center;flex-wrap:wrap;gap:11px;background:#f3f8fc;border:1px solid #dce8f2;border-radius:11px;padding:12px;margin-bottom:8px}.reminder-options label{font-size:13px;font-weight:700}.reminder-options select{width:auto;min-width:110px}.reminder-banner{background:#fff5df;border:1px solid #e7c880;border-radius:10px;padding:12px 18px;margin:14px 0;color:#78501a}.reminder-banner[hidden]{display:none}.reminder-banner ul{margin:5px 0 0;padding-left:22px}.reminder-banner li{margin:4px 0}.planner-toolbar>.primary{white-space:normal}
 @media(max-width:750px){.planner-summary{grid-template-columns:repeat(3,minmax(0,1fr))}.planner-metric{padding:10px}.planner-metric strong{font-size:23px}.planner-metric span{font-size:10px}.planner-toolbar{align-items:stretch}.planner-toolbar>.primary{width:100%}.reminder-options>button{width:100%}}
 @media(max-width:430px){.month-day{min-height:52px}.month-controls{justify-content:center;width:100%}.month-controls strong{min-width:108px}}
+
+/* v11.3 — city counts and accessible thematic hierarchy */
+.filters{grid-template-columns:minmax(210px,1.65fr) minmax(125px,.8fr) minmax(150px,1.05fr) minmax(170px,1.1fr) minmax(150px,.85fr)}
+.track-details{border:1px solid #dce8ef;border-radius:10px;background:#f7fafc;padding:10px 12px;margin-top:2px;font-size:13px}
+.track-details summary{cursor:pointer;font-weight:700;color:#1a6389;line-height:1.4}
+.track-details .track-group{margin:12px 0 5px;border-top:1px solid #dfebf2;padding-top:9px}
+.track-details .track-group:first-of-type{border-top:0}
+.track-details ul{margin:7px 0 8px;padding-left:21px;line-height:1.55;color:#405b75}
+.track-details li{margin:3px 0}
+.track-details .theme-note{margin:8px 0 0;font-size:11px;color:#697e90}
+@media(max-width:1120px){.filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){.filters{grid-template-columns:1fr}}

@@ -74,6 +74,7 @@ SOURCES = [
  ('https://aiu.edu.kz/','Астана'),
  ('https://issai.nu.edu.kz/','Астана'),
  ('https://sci-conf.tou.edu.kz/','Павлодар'),
+ ('https://air-conf.org/','Астана'),
 ]
 HOSTS = set((urlsplit(u).hostname or '').removeprefix('www.') for u, _ in SOURCES)
 
@@ -252,6 +253,103 @@ def extract_sections(text):
   if len(collected)>=20:break
  return collected
 
+
+# v11.3: Topic / Track hierarchy. Only explicit CFP blocks qualify.
+# Avoid guessing tracks from general page text or conference descriptions.
+TOPICS_HEADER = re.compile(r'^(?:topics?(?:\s+of\s+interest)?|conference\s+topics?|topics\s+covered|tracks?(?:\s+and\s+topics)?|areas\s+of\s+interest|scope\s+and\s+topics|research\s+areas|scientific\s+tracks|thematic\s+sections|темы\s+конференции|тематика\s+конференции|тематические\s+направления|направления\s+(?:работы|конференции)|секц(?:ии|ия)\s+конференции|ғылыми\s+бағыттар|тақырыптар)\s*[:：–—-]?$', re.I)
+TOPICS_STOP = re.compile(r'^(?:registration|important dates|conference fee|fees|submission|publication|registration fees|accommodation|venue|organizing committee|contact|sponsors|about us|speakers|program|schedule|registration policy|the venue|welcome|payment|дат[аы]|организационн|регистрац|требования|контакт|стоимость|оплата|сроки|пленарн|публикац)',re.I)
+TOPICS_NOISE = re.compile(r'(?:фото|видео|участник|приглаша|студент|докторант|встреч|организацион|контакт|регистрац|стоимост|публикац|спонсор|дедлайн|срок подач|программа конференц|video|photo|participant|registration|fees?|venue|accommodation|abstract submission|submission deadline|speaker|committee|conference program|conference schedule|proceedings)',re.I)
+
+def tidy_topic(text):
+ return ' '.join(str(text or '').split()).strip('•·▪-–— .:;')
+
+def plausible_topic(text):
+ text=tidy_topic(text)
+ return 5<=len(text)<=125 and len(text.split())<=17 and not TOPICS_NOISE.search(text) and not re.search(r'https?://|@|\b20\d\d[-/.]\d\d\b',text,re.I)
+
+def normalize_tracks(tracks):
+ result=[]; seen=set(); total=0
+ for group in tracks or []:
+  label=tidy_topic(group.get('title',''))
+  if not (plausible_topic(label) or label=='General Topics') or TOPICS_HEADER.match(label) or TOPICS_STOP.match(label):continue
+  topics=[]
+  for raw in group.get('topics',[]):
+   name=tidy_topic(raw if isinstance(raw,str) else raw.get('title',''))
+   key=name.casefold()
+   if plausible_topic(name) and key not in seen:
+    topics.append(name);seen.add(key);total+=1
+   if total>=90:break
+  if topics:result.append({'title':label,'topics':topics})
+  if len(result)>=18 or total>=90:break
+ return result
+
+class CFPTopicParser(HTMLParser):
+ """Captures heading/list semantics, rather than flattening the page and guessing."""
+ def __init__(self):
+  super().__init__();self.stack=[];self.events=[];self.skip=0
+ def handle_starttag(self,tag,attrs):
+  if tag in ('script','style','noscript','nav','footer'):self.skip+=1
+  if re.fullmatch(r'h[1-6]',tag) or tag in ('li','strong'):
+   self.stack.append({'tag':tag,'text':[],'skip':self.skip,'inside_li':any(x['tag']=='li' for x in self.stack)})
+ def handle_data(self,data):
+  for item in self.stack:item['text'].append(data)
+ def handle_endtag(self,tag):
+  if self.stack and self.stack[-1]['tag']==tag:
+   item=self.stack.pop();t=tidy_topic(' '.join(item['text']))
+   if t and not item['skip'] and not (tag=='strong' and item['inside_li']):self.events.append((tag,t))
+  if tag in ('script','style','noscript','nav','footer'):self.skip=max(0,self.skip-1)
+
+def extract_tracks_html(html):
+ p=CFPTopicParser()
+ try:p.feed(html)
+ except Exception:return []
+ active=False;track=None;groups=[];loose=[];list_seen=False
+ for tag,value in p.events:
+  if re.fullmatch(r'h[1-6]',tag):
+   if TOPICS_HEADER.match(value):active=True;track=None;list_seen=False;continue
+   if not active:continue
+   if TOPICS_STOP.match(value):break
+   # A large new heading after substantive topics is likely the next site section.
+   if tag in ('h1','h2') and list_seen:break
+   if plausible_topic(value):
+    track={'title':value,'topics':[]};groups.append(track)
+   continue
+  if not active:continue
+  if tag=='li' and plausible_topic(value):
+   list_seen=True
+   if track is None:
+    if not groups or groups[-1]['title']!='General Topics':groups.append({'title':'General Topics','topics':[]})
+    track=groups[-1]
+   track['topics'].append(value)
+  elif tag=='strong' and plausible_topic(value) and not TOPICS_HEADER.match(value):
+   track={'title':value,'topics':[]};groups.append(track)
+ # Do not claim that arbitrary list items outside explicit Topics block are CFP topics.
+ return normalize_tracks(groups)
+
+def extract_tracks_pdf(text):
+ lines=[' '.join(x.split()).strip() for x in str(text or '').splitlines()]
+ active=False;groups=[];track=None;gap=0;bullet=re.compile(r'^(?:[•●▪◦*–-]\s*|\d{1,2}[.)]\s*)')
+ for line in lines:
+  if not line:
+   if active:gap+=1
+   if gap>4:active=False
+   continue
+  if TOPICS_HEADER.match(line):active=True;track=None;gap=0;continue
+  if not active:continue
+  if TOPICS_STOP.match(line):active=False;continue
+  gap=0
+  is_bullet=bool(bullet.match(line));name=tidy_topic(bullet.sub('',line))
+  if not plausible_topic(name):continue
+  if not is_bullet:
+   if (not name.endswith('.') and len(name)<85):
+    track={'title':name,'topics':[]};groups.append(track)
+  else:
+   if track is None:
+    track={'title':'General Topics','topics':[]};groups.append(track)
+   track['topics'].append(name)
+  if len(groups)>=20:break
+ return normalize_tracks(groups)
+
 # First-class thematic sections and conservative fee extraction.
 # Preserve manual verification when regenerating section snapshots.
 def section_identifier(conf_id,title):
@@ -295,6 +393,16 @@ def save_sections(records,now):
   except (ValueError,KeyError,TypeError):pass
  rows=[]
  for rec in records:
+  for group in normalize_tracks(rec.get('tracks') or []):
+   for topic in group['topics']:
+    sid=section_identifier(rec['id'],topic)
+    prior=old.get(sid,{})
+    rows.append({'id':sid,'conference_id':rec['id'],'title':topic,'topic_title':topic,'track_title':group['title'],
+     'kind':'topic','source_url':rec.get('tracks_source_url') or rec.get('url'),
+     'review_status':'verified' if prior.get('review_status')=='verified' else 'extracted_unverified',
+     'extraction_method':'html_or_pdf_topics','deadline':rec.get('deadline'),
+     'first_seen_at':prior.get('first_seen_at') or now,'checked_at':now,
+     'source_excerpt':prior.get('source_excerpt',''),'notes':prior.get('notes','')})
   for item in rec.get('sections') or []:
    title=(item if isinstance(item,str) else item.get('title','')).strip()
    if not valid_section_title(title):continue
@@ -306,7 +414,9 @@ def save_sections(records,now):
     'deadline':rec.get('deadline'),'first_seen_at':prior.get('first_seen_at') or now,
     'checked_at':now,'source_excerpt':prior.get('source_excerpt',''),
     'notes':prior.get('notes','')})
- dedup={x['id']:x for x in rows}
+ dedup={}
+ for x in rows:
+  if x['id'] not in dedup or x.get('kind')=='topic':dedup[x['id']]=x
  SECTIONS.parent.mkdir(parents=True,exist_ok=True)
  SECTIONS.write_text(json.dumps({'schema_version':1,'updated_at':now,'sections':list(dedup.values())},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  return len(dedup)
@@ -399,17 +509,35 @@ def main():
    enrichment_targets.append((target,rec.get('city','Казахстан')))
   if len(enrichment_targets)>=MAX_EXISTING_TO_ENRICH:break
  extracted_sources={}
+ extracted_tracks={}
  fee_evidence={}
  for target,city in enrichment_targets:
   try:
    if PDF_RE.search(urlsplit(target).path):
     content=read_pdf(target);pdf_read+=1
     if len(content.strip())<150:pdf_no_text+=1;continue
+    hierarchy=extract_tracks_pdf(content)
    else:
     html=fetch(target);par=Parser();par.feed(html)
     content='\n'.join(' '.join(line.split()) for block in par.text for line in block.split('\n') if line.strip())
+    hierarchy=extract_tracks_html(html)
+    # CFP topic lists may be on a dedicated /topics page rather than event homepage.
+    # Follow at most two topic links on the exact same official host.
+    if not hierarchy:
+     topic_candidates=[]
+     for href,label in par.links:
+      linked=urljoin(target,href)
+      if urlsplit(linked).hostname==urlsplit(target).hostname and trusted(linked) and \
+        re.search(r'\b(?:topics?|tracks?|scope|areas of interest|call for papers|тематика|направления)\b', label+' '+urlsplit(linked).path,re.I):
+       if linked not in topic_candidates:topic_candidates.append(linked)
+     for linked in topic_candidates[:2]:
+      try:
+       child=fetch(linked);hierarchy=extract_tracks_html(child)
+       if hierarchy:break
+      except Exception:pass
    tracks=extract_sections(content)
    if tracks:extracted_sources[canonical(target)]=tracks
+   if hierarchy:extracted_tracks[canonical(target)]=hierarchy
    fees=extract_fees(content)
    if fees:fee_evidence[canonical(target)]=fees
   except Exception as exc:
@@ -419,6 +547,11 @@ def main():
   url=rec.get('pdf_source_url') or rec.get('url')
   if not url:continue
   sections=extracted_sources.get(canonical(url))
+  hierarchy=extracted_tracks.get(canonical(url))
+  if hierarchy:
+   previous=normalize_tracks(rec.get('tracks') or [])
+   if hierarchy!=previous:
+    rec['tracks']=hierarchy;rec['tracks_source_url']=url;rec['tracks_extraction_status']='extracted_unverified';enriched+=1
   if sections and not rec.get('sections'):
    rec['sections']=sections;rec['sections_source_url']=url
    rec['sections_review_status']='extracted_unverified';enriched+=1
@@ -447,6 +580,7 @@ def main():
   rec.setdefault('pdf_source_url',None)
   rec.setdefault('pdf_extraction_status',None)
   rec.setdefault('sections',[])
+  rec.setdefault('tracks',[])
   rec.setdefault('sections_review_status','not_extracted')
  # Remove earlier false-positive section names from BOTH catalog and section index.
  cleaned=0
@@ -459,10 +593,11 @@ def main():
    rec['sections_review_status']='not_extracted'
  print(f'Удалено ложных названий секций: {cleaned}.')
  section_count=save_sections(records,now)
- print(f'Отдельных тематических секций: {section_count}; файл data/sections.json обновлен.')
+ print(f'Отдельных тематических секций / Topics: {section_count}; файл data/sections.json обновлен.')
+ print(f'Иерархии Tracks/Topics: {sum(bool(r.get("tracks")) for r in records)} конференций.')
  records.sort(key=lambda e:(e.get('start_date') is None,e.get('start_date') or '9999',e.get('name') or ''))
  d['updated_at']=now
- d['last_run_summary']={'seed_sources':len(SOURCES),'pages_checked_successfully':checked,'pages_failed':failed,'candidate_links':len(candidates),'validated_candidate_pages':len(validated),'new_candidates_added':added,'total_entries':len(records),'pdf_files_read':pdf_read,'pdf_files_without_text':pdf_no_text,'pdf_files_failed':pdf_failed,'sections_enriched':enriched,'sections_total':sum(bool(r.get('sections')) for r in records),'invalid_sections_removed':cleaned,'separate_sections':section_count,'fees_with_source':sum(bool(r.get('fee_source_url')) for r in records)}
+ d['last_run_summary']={'seed_sources':len(SOURCES),'pages_checked_successfully':checked,'pages_failed':failed,'candidate_links':len(candidates),'validated_candidate_pages':len(validated),'new_candidates_added':added,'total_entries':len(records),'pdf_files_read':pdf_read,'pdf_files_without_text':pdf_no_text,'pdf_files_failed':pdf_failed,'sections_enriched':enriched,'sections_total':sum(bool(r.get('sections')) for r in records),'invalid_sections_removed':cleaned,'separate_sections':section_count,'tracks_conferences':sum(bool(r.get('tracks')) for r in records),'topics_total':sum(sum(len(t.get('topics',[])) for t in r.get('tracks',[])) for r in records),'fees_with_source':sum(bool(r.get('fee_source_url')) for r in records)}
  CATALOG.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(f'Источников: {len(SOURCES)}; HTML-страниц доступно: {checked}; ошибок: {failed}')
  print(f'Ссылок-кандидатов: {len(candidates)}; проверено страниц кандидатов: {len(validated)}; добавлено: {added}; записей: {len(records)}')
