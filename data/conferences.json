@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:56:05+00:00",
+  "updated_at": "2026-12-26T12:07:48+00:00",
   "conferences": [
     {
       "id": "q-university-economics-2027",
@@ -49,7 +49,8 @@
         },
         "completeness": 0.667,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "decai-2027",
@@ -106,7 +107,8 @@
         },
         "completeness": 0.667,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "kaznu-tourism-2027",
@@ -148,7 +150,39 @@
         },
         "completeness": 0.5,
         "requires_manual_review": true
-      }
+      },
+      "tracks": [
+        {
+          "title": "General Topics",
+          "topics": [
+            "Silk Road heritage and transboundary tourism routes",
+            "Mountain and nature-based tourism",
+            "Recreational geography and tourism carrying capacity",
+            "GIS and data analytics in tourism",
+            "Tourism sustainability",
+            "Ecotourism and biodiversity conservation",
+            "Community-based tourism",
+            "Cultural tourism",
+            "Destination management",
+            "Tourism planning and development",
+            "Smart tourism and digital transformation",
+            "Digital transformation, AI and robotics in hospitality and tourism",
+            "Data analytics and large language models (LLMs) in tourism",
+            "Machine learning in hospitality and tourism",
+            "Tourism education and human capital development",
+            "Tourism marketing",
+            "Event management",
+            "Culinary tourism",
+            "Wellness and health tourism",
+            "Accessible and inclusive tourism",
+            "Tourist needs and motivations",
+            "Tourism and geopolitics",
+            "And other topics related to tourism, hospitality and leisure industries"
+          ]
+        }
+      ],
+      "tracks_source_url": "https://farabi.university/pages/880?lang=en",
+      "tracks_extraction_status": "extracted_unverified"
     },
     {
       "id": "accee-2027",
@@ -194,7 +228,8 @@
         },
         "completeness": 0.333,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "air-2027",
@@ -238,7 +273,8 @@
         },
         "completeness": 0.167,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "iness-2027",
@@ -280,7 +316,8 @@
         },
         "completeness": 0.333,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "auto-d237e809a78d",
@@ -322,7 +359,8 @@
         },
         "completeness": 0.167,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "dtesi-2027",
@@ -368,7 +406,8 @@
         },
         "completeness": 0.167,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "innova-2027",
@@ -410,7 +449,8 @@
         },
         "completeness": 0.333,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "auto-574420964487",
@@ -452,7 +492,8 @@
         },
         "completeness": 0.167,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "sist-2027",
@@ -496,7 +537,8 @@
         },
         "completeness": 0.0,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "auto-0979d57aeb4a",
@@ -538,7 +580,8 @@
         },
         "completeness": 0.167,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "auto-13a5acbabcc6",
@@ -580,7 +623,8 @@
         },
         "completeness": 0.167,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "altynsarin-2027",
@@ -624,7 +668,8 @@
         },
         "completeness": 0.167,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "auto-5db218538eda",
@@ -666,7 +711,8 @@
         },
         "completeness": 0.167,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     },
     {
       "id": "auto-540dd1f927d9",
@@ -708,13 +754,14 @@
         },
         "completeness": 0.167,
         "requires_manual_review": true
-      }
+      },
+      "tracks": []
     }
   ],
   "last_run_summary": {
-    "seed_sources": 35,
-    "pages_checked_successfully": 58,
-    "pages_failed": 9,
+    "seed_sources": 36,
+    "pages_checked_successfully": 60,
+    "pages_failed": 8,
     "candidate_links": 0,
     "validated_candidate_pages": 0,
     "new_candidates_added": 0,
@@ -722,10 +769,12 @@
     "pdf_files_read": 3,
     "pdf_files_without_text": 1,
     "pdf_files_failed": 1,
-    "sections_enriched": 0,
+    "sections_enriched": 1,
     "sections_total": 2,
-    "invalid_sections_removed": 18,
-    "separate_sections": 12,
+    "invalid_sections_removed": 0,
+    "separate_sections": 35,
+    "tracks_conferences": 1,
+    "topics_total": 23,
     "fees_with_source": 1
   }
 }
