@@ -44,7 +44,7 @@
 <div id="cards" class="cards"></div><div class="empty hidden" id="empty">По выбранным фильтрам конференций нет. Попробуйте сбросить ограничения.</div>
 <section id="archiveSection" class="hidden"><div class="heading archiveTitle"><h2>Архив прошедших конференций</h2><button class="btn outline" id="archiveToggle" aria-expanded="false">Показать архив</button></div><p class="sub">Архив определяется только по указанной дате начала мероприятия. Отсутствие даты не означает, что конференция прошла.</p><div id="archiveCards" class="cards hidden"></div></section>
 <div class="notice"><strong>О качестве данных.</strong> «Заявлено Scopus/WoS» не означает, что сборник конкретного года уже индексируется. Сроки, стоимость, формат и публикационные условия показываются только при наличии подтвержденных сведений. Автоматически найденные объявления требуют проверки. Мониторинг источников запускается еженедельно, но охват пока ограничен.</div>
-</main><footer><div class="credit">Research Navigator v7.0 · Разработчик: <strong>Артем Быков</strong> · Кафедра «Цифровые и интеллектуальные системы» · Международный университет информационных технологий (МУИТ), Алматы, Казахстан</div></footer>
+</main><footer><div class="credit">Research Navigator v7.1 · Разработчик: <strong>Артем Быков</strong> · Кафедра «Цифровые и интеллектуальные системы» · Международный университет информационных технологий (МУИТ), Алматы, Казахстан</div></footer>
 <script>
 'use strict';
 let conferences=[];let archiveOpen=false;
@@ -59,7 +59,7 @@ if(/\bai\b|\bml\b|искусственн|машинн|нейросет|data scie
 if(/информационн|компьютер|программ|цифров|it\b|computer|electrical|кибер|систем/.test(t))found.push('it');
 if(/образован|преподав|педагог|университет|обучен|education|teaching|edtech/.test(t))found.push('education');
 if(/инженер|наномат|энерг|геофиз|сейсм|материал|engineering|nanomaterial/.test(t))found.push('engineering');
-if(/туризм|эконом|социал|tourism|business|устойчивое развитие/.test(t))found.push('social');if(/лингвист|language|язык|филолог|linguistic|translation|перевод/.test(t))found.push('linguistics');if(/математ|статист|mathemat|statistics/.test(t))found.push('math');if(/медицин|здоров|health|medicin|clinical/.test(t))found.push('medicine');if(/биолог|эколог|аграр|biolog|ecolog|agricultur/.test(t))found.push('biology');if(/право|юрид|legal|law|governance/.test(t))found.push('law');return found;}
+if(/туризм|эконом|социал|tourism|business|устойчивое развитие/.test(t))found.push('social');if(/лингвист|language|язык|филолог|linguistic|translation|перевод|тюрколог|түрколог|turkolog|turkology/.test(t))found.push('linguistics');if(/математ|статист|mathemat|statistics/.test(t))found.push('math');if(/медицин|здоров|health|medicin|clinical/.test(t))found.push('medicine');if(/биолог|эколог|аграр|biolog|ecolog|agricultur/.test(t))found.push('biology');if(/право|юрид|legal|law|governance/.test(t))found.push('law');return found;}
 function isPast(c,now){return validDate(c.end_date||c.start_date)&&((c.end_date&&validDate(c.end_date)?c.end_date:c.start_date)<now)}
 function add(parent,tag,text,cls){const e=document.createElement(tag);if(cls)e.className=cls;e.textContent=text;parent.append(e);return e}
 function line(parent,label,value){const div=add(parent,'div','', 'row');add(div,'strong',label+': ');div.append(document.createTextNode(value));}
@@ -85,7 +85,7 @@ return el;}
 // Только известные описания конференций; внешние сервисы не вызываются.
 const STOP=new Set(('и в во на для по из от при с со к ко о об а но или что как это эти такой также метод методы разработка исследование исследования статья научный научная научные academic scientific conference конференция study based using approach method methods results analysis research a an the of for to in and with on by from are is we our this that').split(/\s+/));
 const DOMAINS={
- linguistics:{name:'лингвистика и филология',patterns:[/лингвист|linguistic|филолог|philolog|язык|languages?|языковед|перевод|translation|дискурс|discourse|sociolinguist|корпусн.{0,12}лингвист|corpus linguist/i]},
+ linguistics:{name:'лингвистика и филология',patterns:[/лингвист|linguistic|филолог|philolog|язык|languages?|языковед|перевод|translation|дискурс|discourse|sociolinguist|корпусн.{0,12}лингвист|corpus linguist|тюрколог|түрколог|turkolog|turkology/i]},
  language_ed:{name:'преподавание и оценивание языков',patterns:[/преподаван.{0,30}(язык|английск)|обучен.{0,25}(язык|английск)|language teaching|language learning|foreign language|tesol|tefl|esl|efl|ielts|placement test|language assessment|оценк.{0,20}языков|языков.{0,20}тест/i]},
  nlp:{name:'NLP и компьютерная лингвистика',patterns:[/\bnlp\b|natural language processing|обработк.{0,15}естественн.{0,15}язык|компьютерн.{0,12}лингвист|computational linguistic|language model|языков.{0,10}модел|large language|\bllm\b|text mining|текстов.{0,15}данн/i]},
  ai:{name:'ИИ и машинное обучение',patterns:[/искусственн.{0,12}интеллект|artificial intelligence|машинн.{0,12}обучен|machine learning|deep learning|глубок.{0,12}обучен|нейрон|нейросет|neural network|\bai\b|\bml\b|\bcnn\b|\blstm\b/i]},
@@ -115,7 +115,12 @@ function conferenceText(c){return [c.name,c.topic,c.description,Array.isArray(c.
 function conferenceDomains(c){
  // Labels and supported scope must come from the verified conference TOPIC, not from generic marketing descriptions.
  const main=[c.topic||'', c.name||''].join(' ');
- if(c.review_status!=='verified' && (c.topic||'').toLowerCase().includes('требует уточнения'))return [];
+ if(c.review_status!=='verified' && (c.topic||'').toLowerCase().includes('требует уточнения')){
+   // Keep only explicitly named narrow disciplines from a provisional conference TITLE.
+   // This is a candidate, NOT verified admission of papers in this discipline.
+   const fromTitle=detected(c.name||'');
+   return fromTitle.filter(d=>['linguistics','language_ed','nlp','medicine','geoscience','law','tourism','biology','mathematics'].includes(d));
+ }
  const inferred=detected(main);
  const explicit=Array.isArray(c.categories)?c.categories:[];
  const mapped={linguistics:'linguistics',language_ed:'language_ed',nlp:'nlp',education:'education',ai:'ai',it:'it',math:'mathematics',economics:'economics',law:'law',social:'social',engineering:'engineering',geoscience:'geoscience',medicine:'medicine',biology:'biology',tourism:'tourism'};
@@ -159,9 +164,22 @@ function runMatching(){
   const a=add(header,'a',r.c.name);if(/^https:\/\//.test(r.c.url||'')){a.href=r.c.url;a.target='_blank';a.rel='noopener noreferrer';}
   const explanation=[];if(r.shared.length)explanation.push('Общие направления: '+r.shared.map(k=>DOMAINS[k].name).join(', '));if(r.hits.length)explanation.push('Совпавшие термины: '+r.hits.join(', '));
   add(box,'p',explanation.join('. ')||'Совпадение тематики по выбранной области.');
-  if(reviewState(r.c)!=='verified')add(box,'p','Требует проверки: сведения еще не подтверждены редактором.','small');
+  if(reviewState(r.c)!=='verified')add(box,'p',(r.c.topic||'').includes('Требует уточнения')?'Предварительный кандидат: направление определено только по названию. Проверьте секции и прием статей в Call for Papers.':'Требует проверки: сведения еще не подтверждены редактором.','small');
   add(box,'div',`Город: ${r.c.city||'не указан'} · Дедлайн: ${fmt(r.c.deadline)} · Индексация: ${r.c.indexing_status==='confirmed'?'подтверждена':r.c.indexing_status==='claimed'?'заявлена организатором':'не проверена'}`,'small');
  });
+ if(['linguistics','language_ed'].includes(fields.field)){
+   const related=conferences.filter(c=>!matched.some(x=>x.c.id===c.id) && conferenceDomains(c).includes('education')).slice(0,3);
+   if(related.length){
+     const wrap=add(root,'div','','matchfeedback warning');
+     add(wrap,'strong','Смежные конференции по образованию — не подтверждено соответствие лингвистике');
+     add(wrap,'span','Эти мероприятия относятся к педагогике. Прием работ о языках или методике их преподавания нужно проверить по тематическим секциям Call for Papers.');
+     related.forEach(c=>{
+       const line=add(root,'div','','resultcard');const a=add(line,'a',c.name);
+       if(/^https:\/\//.test(c.url||'')){a.href=c.url;a.target='_blank';a.rel='noopener noreferrer';}
+       add(line,'p','Смежное направление: образование и педагогика. Не является подтвержденным тематическим совпадением.','small');
+     });
+   }
+ }
 }
 
 function matches(c,now){const q=$('search').value.trim().toLocaleLowerCase('ru');const index=Array.isArray(c.indexing)?c.indexing:[];const i=$('indexing').value;const status=c.indexing_status||'unknown';const format=c.participation_format||'unknown';const fee=c.fee_status||'unknown';
