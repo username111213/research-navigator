@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Research Navigator 8.0: conservative, source-linked discovery of conferences.
+"""Research Navigator 9.0: conservative, source-linked discovery of conferences.
 
 Official university/organizer HTML and text-based PDF notices are scanned. A new entry must have
 conference language AND a target-year marker on its OWN landing page, not just
@@ -23,6 +23,7 @@ from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / 'data' / 'conferences.json'
+SECTIONS = ROOT / 'data' / 'sections.json'
 YEAR_RE = re.compile(r'\b202[789]\b')
 CONF_RE = re.compile(r'конференц|ғылыми.{0,30}конференц|conference|symposium|симпозиум|congress|конгресс|форум|forum|чтения|оқулары', re.I)
 INDEX_RE = re.compile(r'конференц|ғылым|наук|мероприят|событи|event|conference|science|news|research|хабарлан|анонс|conference', re.I)
@@ -191,6 +192,65 @@ def extract_sections(text):
   if len(sections)>=16:break
  return sections
 
+# First-class thematic sections and conservative fee extraction.
+# Preserve manual verification when regenerating section snapshots.
+def section_identifier(conf_id,title):
+ key=(str(conf_id)+'\x00'+' '.join(str(title).casefold().split())).encode('utf-8')
+ return 'section-'+hashlib.sha256(key).hexdigest()[:16]
+
+FEE_AMT_RE=re.compile(r'(?<![\w.])([0-9][0-9\s.,]{0,12})\s*(₸|тг\.?|тенге|kzt|usd|\$|eur|€|руб\.?|rub)(?!\w)',re.I)
+FEE_LABELS={
+ 'participation':re.compile(r'организационн.{0,15}взнос|регистрационн.{0,15}взнос|стоимост.{0,15}участ|участие.{0,12}стоит|registration fee|participation fee|conference fee',re.I),
+ 'publication':re.compile(r'стоимост.{0,15}публикац|взнос.{0,15}публикац|publication fee|publication charge|article processing charge|\bapc\b',re.I)
+}
+FREE_RE=re.compile(r'бесплатн|без взноса|free of charge|no registration fee|no publication fee',re.I)
+CURRENCIES={'₸':'KZT','тг':'KZT','тг.':'KZT','тенге':'KZT','kzt':'KZT','$':'USD','usd':'USD','€':'EUR','eur':'EUR','руб':'RUB','руб.':'RUB','rub':'RUB'}
+def extract_fees(text):
+ # Requires explicit cost labels and amount/free in the same bounded line; no inference.
+ lines=[' '.join(x.split()) for x in str(text).splitlines() if x.strip()]
+ found={}
+ for line in lines:
+  if len(line)>250:continue
+  kinds=[kind for kind,rgx in FEE_LABELS.items() if rgx.search(line)]
+  if len(kinds)!=1:continue  # Both in same sentence = ambiguous assignment.
+  kind=kinds[0]
+  if kind in found:continue
+  amount=FEE_AMT_RE.search(line)
+  if amount:
+   raw=amount.group(1).strip().replace(' ','').replace('\xa0','')
+   if re.fullmatch(r'\d{1,3}(?:[,.]\d{3})+',raw):raw=re.sub(r'[,.]','',raw)
+   else:raw=raw.replace(',','.')
+   if raw.count('.')>1:continue
+   try:value=float(raw)
+   except ValueError:continue
+   if value<0 or value>10_000_000:continue
+   found[kind]={'status':'free' if value==0 else 'paid','amount':int(value) if value.is_integer() else value,'currency':CURRENCIES.get(amount.group(2).lower()),'evidence':line[:220]}
+  elif FREE_RE.search(line):found[kind]={'status':'free','amount':0,'currency':None,'evidence':line[:220]}
+ return found
+
+def save_sections(records,now):
+ old={}
+ if SECTIONS.exists():
+  try:old={x['id']:x for x in json.loads(SECTIONS.read_text(encoding='utf-8')).get('sections',[]) if x.get('id')}
+  except (ValueError,KeyError,TypeError):pass
+ rows=[]
+ for rec in records:
+  for item in rec.get('sections') or []:
+   title=(item if isinstance(item,str) else item.get('title','')).strip()
+   if not title:continue
+   sid=section_identifier(rec['id'],title)
+   prior=old.get(sid,{})
+   status='verified' if prior.get('review_status')=='verified' else 'extracted_unverified'
+   rows.append({'id':sid,'conference_id':rec['id'],'title':title,'source_url':rec.get('sections_source_url') or rec.get('url'),
+    'review_status':status,'extraction_method':rec.get('sections_review_status') or 'extracted_unverified',
+    'deadline':rec.get('deadline'),'first_seen_at':prior.get('first_seen_at') or now,
+    'checked_at':now,'source_excerpt':prior.get('source_excerpt',''),
+    'notes':prior.get('notes','')})
+ dedup={x['id']:x for x in rows}
+ SECTIONS.parent.mkdir(parents=True,exist_ok=True)
+ SECTIONS.write_text(json.dumps({'schema_version':1,'updated_at':now,'sections':list(dedup.values())},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ return len(dedup)
+
 def main():
  d=json.loads(CATALOG.read_text(encoding='utf-8'));records=d['conferences'];known={canonical(e['url']) for e in records if e.get('url')}
  now=datetime.now(timezone.utc).isoformat(timespec='seconds')
@@ -260,18 +320,26 @@ def main():
    'participation_format':'unknown','categories':[],
    'sections':extract_sections(body),'sections_source_url':url,
    'sections_review_status':'extracted_unverified' if extract_sections(body) else 'not_extracted'})
+  new_rec=records[-1]
+  f=extract_fees(body)
+  for kind,meta in f.items():
+   prefix='publication_' if kind=='publication' else ''
+   new_rec[prefix+'fee_status']=meta['status'];new_rec[prefix+'fee_amount']=meta['amount'];new_rec[prefix+'fee_currency']=meta['currency']
+   new_rec['fee_source_url']=url;new_rec['fee_verification_status']='extracted_unverified'
+   new_rec.setdefault('fee_evidence',{})[kind]=meta['evidence']
   known.add(url);added+=1
  # Enrich already collected records instead of replacing the existing public catalog.
  # One official page is checked once per run, with a strict request budget.
  enrichment_targets=[]
  for rec in records:
-  if rec.get('sections'):continue
+  if rec.get('sections') and rec.get('fee_status') in ('paid','free') and rec.get('publication_fee_status') in ('paid','free'):continue
   target=rec.get('pdf_source_url') or rec.get('url')
   if not target or not trusted(target):continue
   if target not in {x[0] for x in enrichment_targets}:
    enrichment_targets.append((target,rec.get('city','Казахстан')))
   if len(enrichment_targets)>=MAX_EXISTING_TO_ENRICH:break
  extracted_sources={}
+ fee_evidence={}
  for target,city in enrichment_targets:
   try:
    if PDF_RE.search(urlsplit(target).path):
@@ -282,17 +350,26 @@ def main():
     content='\n'.join(' '.join(line.split()) for block in par.text for line in block.split('\n') if line.strip())
    tracks=extract_sections(content)
    if tracks:extracted_sources[canonical(target)]=tracks
+   fees=extract_fees(content)
+   if fees:fee_evidence[canonical(target)]=fees
   except Exception as exc:
    print('Не удалось проверить секции:',target,type(exc).__name__)
  enriched=0
  for rec in records:
-  if rec.get('sections'):continue
   url=rec.get('pdf_source_url') or rec.get('url')
   if not url:continue
   sections=extracted_sources.get(canonical(url))
-  if sections:
+  if sections and not rec.get('sections'):
    rec['sections']=sections;rec['sections_source_url']=url
    rec['sections_review_status']='extracted_unverified';enriched+=1
+  fees=fee_evidence.get(canonical(url),{})
+  if fees:
+   for kind,meta in fees.items():
+    prefix='publication_' if kind=='publication' else ''
+    if rec.get(prefix+'fee_status','unknown') not in ('paid','free'):
+     rec[prefix+'fee_status']=meta['status'];rec[prefix+'fee_amount']=meta['amount'];rec[prefix+'fee_currency']=meta['currency']
+     rec['fee_source_url']=url;rec['fee_verification_status']='extracted_unverified'
+     rec.setdefault('fee_evidence',{})[kind]=meta['evidence']
  print(f'Секции: извлечены для {enriched} существующих записей; требуется ручная проверка.')
  for rec in records:
   rec.setdefault('review_status','pending')
@@ -301,9 +378,11 @@ def main():
   rec.setdefault('pdf_extraction_status',None)
   rec.setdefault('sections',[])
   rec.setdefault('sections_review_status','not_extracted')
+ section_count=save_sections(records,now)
+ print(f'Отдельных тематических секций: {section_count}; файл data/sections.json обновлен.')
  records.sort(key=lambda e:(e.get('start_date') is None,e.get('start_date') or '9999',e.get('name') or ''))
  d['updated_at']=now
- d['last_run_summary']={'seed_sources':len(SOURCES),'pages_checked_successfully':checked,'pages_failed':failed,'candidate_links':len(candidates),'validated_candidate_pages':len(validated),'new_candidates_added':added,'total_entries':len(records),'pdf_files_read':pdf_read,'pdf_files_without_text':pdf_no_text,'pdf_files_failed':pdf_failed,'sections_enriched':enriched,'sections_total':sum(bool(r.get('sections')) for r in records)}
+ d['last_run_summary']={'seed_sources':len(SOURCES),'pages_checked_successfully':checked,'pages_failed':failed,'candidate_links':len(candidates),'validated_candidate_pages':len(validated),'new_candidates_added':added,'total_entries':len(records),'pdf_files_read':pdf_read,'pdf_files_without_text':pdf_no_text,'pdf_files_failed':pdf_failed,'sections_enriched':enriched,'sections_total':sum(bool(r.get('sections')) for r in records),'separate_sections':section_count,'fees_with_source':sum(bool(r.get('fee_source_url')) for r in records)}
  CATALOG.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(f'Источников: {len(SOURCES)}; HTML-страниц доступно: {checked}; ошибок: {failed}')
  print(f'Ссылок-кандидатов: {len(candidates)}; проверено страниц кандидатов: {len(validated)}; добавлено: {added}; записей: {len(records)}')
