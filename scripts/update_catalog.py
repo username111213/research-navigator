@@ -1,149 +1,159 @@
 #!/usr/bin/env python3
-"""Еженедельное обновление каталога из официальных источников.
+"""Research Navigator: weekly discovery on official Kazakhstani university pages.
 
-Стратегия: проверяем доступность/изменение источников, обнаруживаем ссылки на
-объявления 2027/2028 годов на университетских страницах. Новые записи имеют
-статус 'не проверено'; индексируемость никогда не определяется по ключевому слову.
+The tool discovers candidate conference announcements, without inventing metadata.
+It never infers Scopus/WoS status, fees or deadlines from generic page text.
 """
 import hashlib
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.error import URLError, HTTPError
 from time import sleep
-from urllib.parse import urljoin, urlparse
+from urllib.error import HTTPError, URLError
+from urllib.parse import urljoin, urlparse, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / 'data' / 'conferences.json'
-YEARS = ('2027', '2028')
-# Эти страницы вузов являются исходными точками. При необходимости список расширяется.
-DISCOVERY_PAGES = [
-    ('https://www.ksu.edu.kz/en/conferences/', 'Костанай'),
-    ('https://www.ksu.edu.kz/ru/conferences/', 'Костанай'),
+DATA = Path(__file__).resolve().parents[1] / 'data' / 'conferences.json'
+YEARS = ('2027', '2028', '2029')
+# Initial official discovery pages. They are sources to scan, not confirmed
+# pages dedicated to conferences. Some can be temporarily inaccessible.
+SOURCES = [
+    ('https://ksu.edu.kz/ru/conferences/', 'Костанай'),
+    ('https://ksu.edu.kz/en/conferences/', 'Костанай'),
     ('https://farabi.university/', 'Алматы'),
-    ('https://astanait.edu.kz/', 'Астана'),
     ('https://enu.kz/', 'Астана'),
-    ('https://nu.edu.kz/', 'Астана'),
-    ('https://almau.edu.kz/', 'Алматы'),
+    ('https://astanait.edu.kz/', 'Астана'),
     ('https://iitu.edu.kz/', 'Алматы'),
     ('https://satbayev.university/', 'Алматы'),
+    ('https://almau.edu.kz/', 'Алматы'),
+    ('https://nu.edu.kz/', 'Астана'),
+    ('https://sdu.edu.kz/', 'Каскелен'),
+    ('https://kbtu.edu.kz/', 'Алматы'),
+    ('https://kaznaru.edu.kz/', 'Алматы'),
+    ('https://kaznmu.edu.kz/', 'Алматы'),
+    ('https://ab.aiu.edu.kz/', 'Астана'),
+    ('https://auezov.edu.kz/', 'Шымкент'),
+    ('https://ayu.edu.kz/', 'Туркестан'),
+    ('https://zhetysu.edu.kz/', 'Талдыкорган'),
+    ('https://toraighyrov.edu.kz/', 'Павлодар'),
+    ('https://buketov.edu.kz/', 'Караганда'),
+    ('https://shakarim.edu.kz/', 'Семей'),
+    ('https://wku.edu.kz/', 'Уральск'),
+    ('https://atyrau.edu.kz/', 'Атырау'),
+    ('https://dulaty.edu.kz/', 'Тараз'),
+    ('https://q-university.edu.kz/ru/about/news/events/', 'Алматы'),
+    ('https://decai.almau.edu.kz/', 'Алматы'),
 ]
-ALLOWED_HOSTS = ('ksu.edu.kz', 'farabi.university', 'almau.edu.kz',
-                 'astanait.edu.kz', 'nu.edu.kz', 'sdu.edu.kz', 'satbayev.university',
-                 'enu.kz', 'iitu.edu.kz')
-CONFERENCE_WORDS = re.compile(r'conference|congress|symposium|конференц|симпозиум|форум|conf[/-]', re.I)
-MAX_NEW_PER_RUN = 15
+ALLOWED_HOSTS = tuple(sorted({urlparse(url).hostname.removeprefix('www.') for url, _ in SOURCES}))
+CONF = re.compile(r'conference|congress|symposium|конференц|симпозиум|чтения|forum|форум|conf(?:erence)?[-/_]', re.I)
+INDEX_LINK = re.compile(r'конференц|наук|мероприят|событи|event|conference|science|news|research', re.I)
+MAX_EXTRA_INDEXES = 15
+MAX_NEW = 25
+TIMEOUT = 7
 
-
-def fetch(url):
-    """Two attempts for transient errors; failed sites do not stop updating."""
-    req = Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; ResearchNavigator/3.0; academic monitoring)'})
-    for attempt in range(2):
-        try:
-            with urlopen(req, timeout=10) as response:
-                content_type = response.headers.get('Content-Type', '')
-                if not any(t in content_type.lower() for t in ('html', 'text/plain', 'xml')):
-                    raise ValueError('Unsupported content type: ' + content_type)
-                data = response.read(1_500_000)
-                return data.decode(response.headers.get_content_charset() or 'utf-8', errors='replace')
-        except (HTTPError, URLError, TimeoutError, OSError) as exc:
-            if attempt: raise
-            sleep(1)
-
-
-class Anchors(HTMLParser):
+class LinkParser(HTMLParser):
     def __init__(self):
-        super().__init__()
-        self.links = []
-        self.href = None
-        self.text = []
+        super().__init__(); self.links = []; self.href = None; self.parts = []
     def handle_starttag(self, tag, attrs):
         if tag == 'a':
-            self.href = dict(attrs).get('href')
-            self.text = []
+            self.href = dict(attrs).get('href'); self.parts = []
     def handle_data(self, data):
-        if self.href is not None:
-            self.text.append(data)
+        if self.href is not None: self.parts.append(data)
     def handle_endtag(self, tag):
-        if tag == 'a' and self.href:
-            self.links.append((self.href, ' '.join(' '.join(self.text).split())))
-            self.href = None
-            self.text = []
+        if tag == 'a':
+            if self.href: self.links.append((self.href, ' '.join(' '.join(self.parts).split())))
+            self.href = None; self.parts = []
 
+def canonical(url):
+    p = urlsplit(url)
+    return urlunsplit((p.scheme.lower(), p.netloc.lower(),p.path.rstrip('/') or '/', p.query, ''))
 
-def trusted_host(url):
-    h = (urlparse(url).hostname or '').lower()
-    return urlparse(url).scheme == 'https' and any(h == a or h.endswith('.' + a) for a in ALLOWED_HOSTS)
+def trusted(url):
+    p = urlparse(url)
+    h = (p.hostname or '').lower().removeprefix('www.')
+    return p.scheme == 'https' and any(h == x or h.endswith('.' + x) for x in ALLOWED_HOSTS)
 
+def fetch(url):
+    req = Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; ResearchNavigator/4.0; academic conference index)', 'Accept':'text/html,application/xhtml+xml'})
+    for attempt in range(2):
+        try:
+            with urlopen(req, timeout=TIMEOUT) as r:
+                typ = r.headers.get('Content-Type', '').lower()
+                if 'html' not in typ and 'xml' not in typ: raise ValueError('Unsupported content type')
+                return r.read(900_000).decode(r.headers.get_content_charset() or 'utf-8',errors='replace')
+        except (HTTPError,URLError,TimeoutError,OSError,ValueError):
+            if attempt == 1: raise
+            sleep(.4)
+
+def scan(url, city):
+    try:
+        html = fetch(url)
+        parser = LinkParser(); parser.feed(html)
+        return url, city, parser.links, None
+    except (HTTPError,URLError,TimeoutError,OSError,ValueError) as e:
+        return url, city, [], type(e).__name__
 
 def main():
     content = json.loads(DATA.read_text(encoding='utf-8'))
     entries = content['conferences']
-    known_urls = {x['url'].split('#')[0].rstrip('/') for x in entries}
+    known = {canonical(c['url']) for c in entries if c.get('url')}
     now = datetime.now(timezone.utc).isoformat(timespec='seconds')
-    ok = 0
-    failures = 0
-    for c in entries:
-        if c.get('discovery') == 'automatic':
-            continue
-        try:
-            html = fetch(c['url'])
-            digest = hashlib.sha256(html.encode('utf-8')).hexdigest()
-            old = c.get('source_sha256')
-            c['source_changed'] = bool(old and old != digest)
-            c['source_sha256'] = digest
-            c['source_checked_at'] = now
-            c['source_error'] = None
-            ok += 1
-        except (HTTPError, URLError, TimeoutError, ValueError, OSError) as exc:
-            c['source_error'] = type(exc).__name__
-            failures += 1
-            print('Недоступен источник:', c['name'], exc)
+    successful = 0; errors = 0; candidates = {}; second_level = {}
+
+    def consume(url, city, links):
+        for href, title in links:
+            if not href or not title: continue
+            target = canonical(urljoin(url, href))
+            if not trusted(target) or target == canonical(url): continue
+            text = (title + ' ' + urlparse(target).path)
+            if any(y in text for y in YEARS) and CONF.search(text):
+                if target not in known:
+                    # Candidate, not independently validated as an actual CFP.
+                    candidates.setdefault(target, (title.strip()[:180], city))
+            elif INDEX_LINK.search(text) and len(second_level) < MAX_EXTRA_INDEXES:
+                # Visit only index-like pages within the same official host.
+                second_level.setdefault(target, city)
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        tasks = [pool.submit(scan, url,city) for url,city in SOURCES]
+        for future in as_completed(tasks):
+            url,city,links,error = future.result()
+            if error: errors += 1; print('Ошибка источника:', url,error)
+            else: successful += 1; consume(url,city,links)
+
+    # One additional level for official event/news indices, never an unbounded crawl.
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        tasks=[pool.submit(scan,url,city) for url,city in list(second_level.items())[:MAX_EXTRA_INDEXES]]
+        for future in as_completed(tasks):
+            url,city,links,error=future.result()
+            if error: errors+=1; print('Ошибка второго уровня:',url,error)
+            else: successful+=1; consume(url,city,links)
 
     added = 0
-    for source_url, city in DISCOVERY_PAGES:
-        try:
-            parser = Anchors()
-            parser.feed(fetch(source_url))
-            for href, title in parser.links:
-                target = urljoin(source_url, href).split('#')[0]
-                key = target.rstrip('/')
-                combined = title + ' ' + target
-                if (not title or not any(y in combined for y in YEARS)
-                        or not CONFERENCE_WORDS.search(combined)
-                        or not trusted_host(target) or key in known_urls
-                        or key == source_url.rstrip('/') or added >= MAX_NEW_PER_RUN):
-                    continue
-                # Не объявляем событие состоявшимся/индексируемым без проверки.
-                new_id = 'auto-' + hashlib.sha256(key.encode()).hexdigest()[:12]
-                entries.append({
-                    'id': new_id, 'name': title[:180], 'city': city,
-                    'start_date': None, 'deadline': None,
-                    'topic': 'Тематика требует проверки',
-                    'description': 'Автоматически обнаруженное объявление на официальном сайте. Даты и условия необходимо проверить.',
-                    'url': target, 'indexing': [], 'indexing_status': 'unknown',
-                    'indexing_note': 'Индексация не проверена.',
-                    'discovery': 'automatic', 'source_checked_at': now,
-                    'fee_status': 'unknown', 'fee_amount': None, 'fee_currency': None,
-                    'publication_fee_status': 'unknown', 'publication_fee_amount': None,
-                    'publication_fee_currency': None, 'participation_format': 'unknown',
-                    'end_date': None, 'categories': [],
-                })
-                known_urls.add(key)
-                added += 1
-        except (HTTPError, URLError, TimeoutError, ValueError, OSError) as exc:
-            failures += 1
-            print('Не удалось прочитать страницу объявлений:', source_url, exc)
+    for url,(title,city) in sorted(candidates.items()):
+        if added >= MAX_NEW: break
+        if canonical(url) in known: continue
+        entries.append({
+            'id':'auto-'+hashlib.sha256(url.encode()).hexdigest()[:12],
+            'name':title, 'city':city,'start_date':None,'end_date':None,'deadline':None,
+            'topic':'Требует проверки','description':'Ссылка автоматически обнаружена на официальном университетском сайте; сведения о мероприятии необходимо проверить.',
+            'url':url,'indexing':[],'indexing_status':'unknown','indexing_note':'Нет подтвержденных сведений об индексации.',
+            'discovery':'automatic','source_checked_at':now,
+            'fee_status':'unknown','fee_amount':None,'fee_currency':None,
+            'publication_fee_status':'unknown','publication_fee_amount':None,'publication_fee_currency':None,
+            'participation_format':'unknown','categories':[],
+        })
+        known.add(canonical(url));added+=1
+    entries.sort(key=lambda c:(c.get('start_date') is None,c.get('start_date') or '9999',c.get('name','')))
+    content['updated_at']=now
+    content['last_run_summary']={'sources_requested':len(SOURCES),'pages_checked_successfully':successful,'pages_failed':errors,'new_candidates_added':added,'total_entries':len(entries)}
+    DATA.write_text(json.dumps(content,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print('Запрошено исходных источников:',len(SOURCES))
+    print('Успешно прочитано страниц:',successful,'; ошибок:',errors)
+    print('Новых кандидатов:',added,'; всего записей:',len(entries))
+    print('Важно: автоматически найденные ссылки требуют ручной проверки.')
 
-    entries.sort(key=lambda c: (c.get('start_date') is None, c.get('start_date') or '9999', c['name']))
-    if ok or added:
-        content['updated_at'] = now
-        DATA.write_text(json.dumps(content, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print(f'Успешно проверено исходных карточек: {ok}; ошибок подключения: {failures}; новых объявлений: {added}; всего записей: {len(entries)}')
-
-
-if __name__ == '__main__':
-    main()
+if __name__ == '__main__': main()
