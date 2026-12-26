@@ -256,7 +256,7 @@ def extract_sections(text):
 
 # v11.3: Topic / Track hierarchy. Only explicit CFP blocks qualify.
 # Avoid guessing tracks from general page text or conference descriptions.
-TOPICS_HEADER = re.compile(r'^(?:topics?(?:\s+of\s+interest)?|conference\s+topics?|topics\s+covered|tracks?(?:\s+and\s+topics)?|areas\s+of\s+interest|scope\s+and\s+topics|research\s+areas|scientific\s+tracks|thematic\s+sections|темы\s+конференции|тематика\s+конференции|тематические\s+направления|направления\s+(?:работы|конференции)|секц(?:ии|ия)\s+конференции|ғылыми\s+бағыттар|тақырыптар)\s*[:：–—-]?$', re.I)
+TOPICS_HEADER = re.compile(r'^(?:topics?(?:\s+of\s+interest)?|conference\s+topics?|topics\s+covered|topics\s+covered\s+by\s+the\s+conference|tracks?(?:\s+and\s+topics)?|areas\s+of\s+interest|scope\s+and\s+topics|research\s+areas|scientific\s+tracks|thematic\s+sections|темы\s+конференции|тематика\s+конференции|тематические\s+направления|направления\s+(?:работы|конференции)|секц(?:ии|ия)\s+конференции|ғылыми\s+бағыттар|тақырыптар)\s*[:：–—-]?$', re.I)
 TOPICS_STOP = re.compile(r'^(?:registration|important dates|conference fee|fees|submission|publication|registration fees|accommodation|venue|organizing committee|contact|sponsors|about us|speakers|program|schedule|registration policy|the venue|welcome|payment|дат[аы]|организационн|регистрац|требования|контакт|стоимость|оплата|сроки|пленарн|публикац)',re.I)
 TOPICS_NOISE = re.compile(r'(?:фото|видео|участник|приглаша|студент|докторант|встреч|организацион|контакт|регистрац|стоимост|публикац|спонсор|дедлайн|срок подач|программа конференц|video|photo|participant|registration|fees?|venue|accommodation|abstract submission|submission deadline|speaker|committee|conference program|conference schedule|proceedings)',re.I)
 
@@ -310,7 +310,7 @@ def extract_tracks_html(html):
    if not active:continue
    if TOPICS_STOP.match(value):break
    # A large new heading after substantive topics is likely the next site section.
-   if tag in ('h1','h2') and list_seen:break
+   if tag=='h1' and list_seen:break
    if plausible_topic(value):
     track={'title':value,'topics':[]};groups.append(track)
    continue
@@ -400,7 +400,7 @@ def save_sections(records,now):
     rows.append({'id':sid,'conference_id':rec['id'],'title':topic,'topic_title':topic,'track_title':group['title'],
      'kind':'topic','source_url':rec.get('tracks_source_url') or rec.get('url'),
      'review_status':'verified' if prior.get('review_status')=='verified' else 'extracted_unverified',
-     'extraction_method':'html_or_pdf_topics','deadline':rec.get('deadline'),
+     'extraction_method':rec.get('tracks_extraction_status') or 'html_or_pdf_topics','deadline':rec.get('deadline'),
      'first_seen_at':prior.get('first_seen_at') or now,'checked_at':now,
      'source_excerpt':prior.get('source_excerpt',''),'notes':prior.get('notes','')})
   for item in rec.get('sections') or []:
@@ -501,8 +501,7 @@ def main():
  # Enrich already collected records instead of replacing the existing public catalog.
  # One official page is checked once per run, with a strict request budget.
  enrichment_targets=[]
- for rec in records:
-  if rec.get('sections') and rec.get('fee_status') in ('paid','free') and rec.get('publication_fee_status') in ('paid','free'):continue
+ for rec in sorted(records,key=lambda r:(0 if 'air-conf.org' in str(r.get('url','')) else 1, str(r.get('name','')))):
   target=rec.get('pdf_source_url') or rec.get('url')
   if not target or not trusted(target):continue
   if target not in {x[0] for x in enrichment_targets}:
@@ -537,7 +536,11 @@ def main():
       except Exception:pass
    tracks=extract_sections(content)
    if tracks:extracted_sources[canonical(target)]=tracks
-   if hierarchy:extracted_tracks[canonical(target)]=hierarchy
+   if hierarchy:
+    extracted_tracks[canonical(target)]=hierarchy
+    print('Извлечены Topics/Tracks:',target, 'направлений:',len(hierarchy),'тем:',sum(len(t['topics']) for t in hierarchy))
+   elif 'air-conf.org' in target:
+    print('AIR 2027: блок Topics/Tracks не распознан в доступной странице:',target)
    fees=extract_fees(content)
    if fees:fee_evidence[canonical(target)]=fees
   except Exception as exc:
@@ -551,7 +554,7 @@ def main():
   if hierarchy:
    previous=normalize_tracks(rec.get('tracks') or [])
    if hierarchy!=previous:
-    rec['tracks']=hierarchy;rec['tracks_source_url']=url;rec['tracks_extraction_status']='extracted_unverified';enriched+=1
+    rec['tracks']=hierarchy;rec['tracks_source_url']=url;rec['tracks_extraction_status']='extracted_unverified';rec['tracks_partial']=False;enriched+=1
   if sections and not rec.get('sections'):
    rec['sections']=sections;rec['sections_source_url']=url
    rec['sections_review_status']='extracted_unverified';enriched+=1
@@ -563,6 +566,28 @@ def main():
      rec[prefix+'fee_status']=meta['status'];rec[prefix+'fee_amount']=meta['amount'];rec[prefix+'fee_currency']=meta['currency']
      rec['fee_source_url']=url;rec['fee_verification_status']='extracted_unverified'
      rec.setdefault('fee_evidence',{})[kind]=meta['evidence']
+ # Reference excerpts are explicitly limited evidence from official pages shown by a user.
+ # Never override automatically extracted topics or claim that excerpts are complete CFPs.
+ reference_file=ROOT/'scripts'/'topic_references.json'
+ if reference_file.exists():
+  try:
+   reference_entries=json.loads(reference_file.read_text(encoding='utf-8')).get('entries',[])
+   for rec in records:
+    if normalize_tracks(rec.get('tracks') or []):continue
+    host=(urlsplit(rec.get('url') or '').hostname or '').lower().removeprefix('www.')
+    for entry in reference_entries:
+     if host!=entry.get('url_host') or entry.get('event_name_contains','').lower() not in str(rec.get('name','')).lower():continue
+     candidate=normalize_tracks(entry.get('tracks') or [])
+     if not candidate:continue
+     rec['tracks']=candidate
+     rec['tracks_source_url']=entry.get('source_url') or rec.get('url')
+     rec['tracks_extraction_status']='reference_excerpt_unverified'
+     rec['tracks_partial']=True
+     rec['tracks_source_note']=entry.get('evidence','')
+     print('Предварительные Topics из фрагмента официальной страницы:',rec.get('name'),'тем:',sum(len(t['topics']) for t in candidate))
+     break
+  except (ValueError,TypeError,KeyError) as exc:
+   print('Ошибка справочника предварительных Topics:',type(exc).__name__)
  print(f'Секции: извлечены для {enriched} существующих записей; требуется ручная проверка.')
  for rec in records:
   rec.setdefault('review_status','pending')

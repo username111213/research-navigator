@@ -29,8 +29,45 @@ function searchable(c){return [c.name,c.city,c.topic,c.description,sectionsOf(c.
 function areaOf(c){return detect(searchable(c));}
 const compareDate=(a,b)=>String(a||'9999').localeCompare(String(b||'9999'));
 function createCard(c){const node=document.createElement('article');node.className='card';const url=safeUrl(c.url);const badges=[];badges.push(`<span class="badge">${esc(c.city||'Город не указан')}</span>`);badges.push(`<span class="badge ${c.review_status==='verified'?'good':'warn'}">${c.review_status==='verified'?'Проверено редактором':'Требует проверки'}</span>`);if(c.indexing_status==='claimed')badges.push('<span class="badge warn">Индексация заявлена</span>');if(c.indexing_status==='confirmed')badges.push('<span class="badge good">Индексация подтверждена</span>');
- const sections=sectionsOf(c.id);node.innerHTML=`<div class="badges">${badges.join('')}</div><h3>${url?`<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(c.name||'Без названия')}</a>`:esc(c.name||'Без названия')}</h3><p>${esc(c.topic||c.description||'Тематика требует уточнения')}</p><div class="info"><div><b>Дедлайн:</b> ${dateText(c.deadline)}</div><div><b>Дата конференции:</b> ${dateText(c.start_date)}</div><div><b>Участие:</b> ${esc(money(c))}</div><div><b>Публикация:</b> ${esc(money(c,'publication_'))}</div><div><b>Языки:</b> ${esc((c.event_languages||[]).join(', ')||'Не указаны')}</div><div><b>Секции:</b> ${sections.length} ${sections.length?'(автоматически извлечены, требуют сверки)':''}</div></div><div class="card-foot"><span>${url?`<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">Первоисточник ↗</a>`:'Источник недоступен'}</span><button class="star ${state.favs.has(c.id)?'on':''}" type="button" aria-pressed="${state.favs.has(c.id)}">${state.favs.has(c.id)?'★ В избранном':'☆ Сохранить'}</button></div>`;
- const tracks=tracksOf(c);if(tracks.length){const total=tracks.reduce((n,t)=>n+t.topics.length,0);const details=document.createElement('details');details.className='track-details';const summary=document.createElement('summary');summary.textContent=`Тематика: ${tracks.length} направл. · ${total} тем — раскрыть`;details.append(summary);for(const t of tracks){const group=document.createElement('div');group.className='track-group';const strong=document.createElement('strong');strong.textContent=t.title;group.append(strong);const list=document.createElement('ul');for(const item of t.topics){const li=document.createElement('li');li.textContent=typeof item==='string'?item:item.title;list.append(li);}group.append(list);details.append(group);}const p=document.createElement('p');p.className='theme-note';p.textContent='Topics / Tracks автоматически извлечены из источника; уточняйте условия приема в Call for Papers.';details.append(p);node.querySelector('.info').after(details);}
+ const sections=sectionsOf(c.id);node.innerHTML=`<div class="badges">${badges.join('')}</div><h3>${url?`<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(c.name||'Без названия')}</a>`:esc(c.name||'Без названия')}</h3><p>${esc(c.topic||c.description||'Тематика требует уточнения')}</p><div class="info"><div><b>Дедлайн:</b> ${dateText(c.deadline)}</div><div><b>Дата конференции:</b> ${dateText(c.start_date)}</div><div><b>Участие:</b> ${esc(money(c))}</div><div><b>Публикация:</b> ${esc(money(c,'publication_'))}</div><div><b>Языки:</b> ${esc((c.event_languages||[]).join(', ')||'Не указаны')}</div><div><b>Тематики:</b> ${tracksOf(c).reduce((n,t)=>n+t.topics.length,0)||sections.length} ${(tracksOf(c).length||sections.length)?'(предварительные, требуют сверки)':'(пока не извлечены)'}</div></div><div class="card-foot"><span>${url?`<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">Первоисточник ↗</a>`:'Источник недоступен'}</span><button class="star ${state.favs.has(c.id)?'on':''}" type="button" aria-pressed="${state.favs.has(c.id)}">${state.favs.has(c.id)?'★ В избранном':'☆ Сохранить'}</button></div>`;
+ const tracks=tracksOf(c);
+ if(tracks.length||sections.length){
+  const details=document.createElement('details');details.className='track-details';
+  const summary=document.createElement('summary');
+  const topicTotal=tracks.reduce((n,t)=>n+t.topics.length,0);
+  summary.textContent=tracks.length
+   ?`Посмотреть тематики: ${tracks.length} направл., ${topicTotal} тем`
+   :`Посмотреть тематические секции (${sections.length})`;
+  details.append(summary);
+  const trackTopicTitles=new Set();
+  for(const t of tracks){
+   const group=document.createElement('div');group.className='track-group';
+   const heading=document.createElement('strong');heading.textContent=t.title;group.append(heading);
+   const list=document.createElement('ul');
+   for(const raw of t.topics){const title=typeof raw==='string'?raw:raw.title;
+    if(!title)continue;trackTopicTitles.add(norm(title));
+    const li=document.createElement('li');li.textContent=title;list.append(li);}
+   group.append(list);details.append(group);
+  }
+  const extra=sections.filter(s=>s.title&&!trackTopicTitles.has(norm(s.title)));
+  if(extra.length){
+   const group=document.createElement('div');group.className='track-group';
+   const heading=document.createElement('strong');heading.textContent=tracks.length?'Дополнительные секции':'Тематические секции';group.append(heading);
+   const list=document.createElement('ul');
+   for(const s of extra){const li=document.createElement('li');li.textContent=s.title;
+    const evidence=safeUrl(s.source_url);
+    if(evidence){const a=document.createElement('a');a.href=evidence;a.target='_blank';a.rel='noopener noreferrer';a.textContent=' · источник ↗';li.append(a);}
+    list.append(li);}
+   group.append(list);details.append(group);
+  }
+  const note=document.createElement('p');note.className='theme-note';
+  note.textContent=c.tracks_partial?'Показан неполный список Topics по предоставленному фрагменту официальной страницы. Требует сверки с актуальным Call for Papers.':'Тематики извлечены автоматически и требуют сверки с Call for Papers; совпадение темы не гарантирует прием статьи.';
+  details.append(note);node.querySelector('.info').after(details);
+ }else{
+  const note=document.createElement('p');note.className='theme-empty';
+  note.textContent='Тематики пока не извлечены из официального источника.';
+  node.querySelector('.info').after(note);
+ }
  node.querySelector('.star').addEventListener('click',()=>favorite(c.id));return node;}
 function showTab(tab){state.active=tab;for(const name of ['ai','catalog','calendar']){$('panel-'+name).hidden=name!==tab;const b=$('tab-'+name);b.classList.toggle('active',name===tab);b.setAttribute('aria-selected',String(name===tab));}if(tab==='catalog')renderCatalog();if(tab==='calendar')renderCalendar();}
 function fillAreas(){for(const id of ['paperArea','catalogArea']){const select=$(id);for(const [code,label] of fields){const count=state.conferences.filter(c=>areaOf(c).includes(code)).length;const option=document.createElement('option');option.value=code;option.textContent=`${label} (${count})`;select.append(option);}}}

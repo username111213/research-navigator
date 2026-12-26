@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "url_host": "air-conf.org",
+      "event_name_contains": "AIR 2027",
+      "source_url": "https://air-conf.org/",
+      "evidence": "Скриншот раздела Topics официальной страницы, предоставленный пользователем 26.12.2026",
+      "partial": true,
+      "review_status": "reference_excerpt_unverified",
+      "tracks": [
+        {
+          "title": "Artificial Intelligence Theory",
+          "topics": [
+            "Machine Learning and Deep Learning",
+            "Natural Language Processing",
+            "Computer Vision",
+            "Knowledge Representation and Reasoning",
+            "Neural Networks and Deep Architectures",
+            "Reinforcement Learning",
+            "Explainable AI",
+            "Ethical and Responsible AI"
+          ]
+        },
+        {
+          "title": "AI Applications",
+          "topics": [
+            "AI in Healthcare and Medical Diagnosis",
+            "AI in Finance and Business",
+            "AI in Education",
+            "AI for Smart Cities",
+            "AI in Cybersecurity"
+          ]
+        }
+      ]
+    }
+  ]
+}
