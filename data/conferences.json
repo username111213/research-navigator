@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:52:39+00:00",
+  "updated_at": "2026-12-26T05:11:22+00:00",
   "conferences": [
     {
       "id": "q-university-economics-2027",
@@ -25,7 +25,11 @@
       "participation_format": "unknown",
       "categories": [
         "social"
-      ]
+      ],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "decai-2027",
@@ -49,7 +53,11 @@
       "publication_fee_currency": null,
       "participation_format": "unknown",
       "end_date": null,
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "kaznu-tourism-2027",
@@ -73,7 +81,11 @@
       "publication_fee_currency": null,
       "participation_format": "unknown",
       "end_date": null,
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "accee-2027",
@@ -101,7 +113,11 @@
       "publication_fee_currency": null,
       "participation_format": "unknown",
       "end_date": null,
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "air-2027",
@@ -127,7 +143,11 @@
       "publication_fee_currency": null,
       "participation_format": "unknown",
       "end_date": null,
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "iness-2027",
@@ -151,7 +171,11 @@
       "publication_fee_currency": null,
       "participation_format": "unknown",
       "end_date": null,
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "auto-d237e809a78d",
@@ -175,7 +199,11 @@
       "publication_fee_amount": null,
       "publication_fee_currency": null,
       "participation_format": "unknown",
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "dtesi-2027",
@@ -203,7 +231,11 @@
         "it",
         "ai",
         "engineering"
-      ]
+      ],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "innova-2027",
@@ -227,7 +259,11 @@
       "publication_fee_currency": null,
       "participation_format": "unknown",
       "end_date": null,
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "auto-574420964487",
@@ -251,7 +287,11 @@
       "publication_fee_amount": null,
       "publication_fee_currency": null,
       "participation_format": "unknown",
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "sist-2027",
@@ -277,7 +317,11 @@
       "publication_fee_currency": null,
       "participation_format": "unknown",
       "end_date": null,
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "auto-0979d57aeb4a",
@@ -301,7 +345,11 @@
       "publication_fee_amount": null,
       "publication_fee_currency": null,
       "participation_format": "unknown",
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "auto-13a5acbabcc6",
@@ -325,7 +373,11 @@
       "publication_fee_amount": null,
       "publication_fee_currency": null,
       "participation_format": "unknown",
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "altynsarin-2027",
@@ -351,7 +403,11 @@
       "participation_format": "unknown",
       "categories": [
         "education"
-      ]
+      ],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "auto-5db218538eda",
@@ -375,7 +431,11 @@
       "publication_fee_amount": null,
       "publication_fee_currency": null,
       "participation_format": "unknown",
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "auto-540dd1f927d9",
@@ -399,16 +459,23 @@
       "publication_fee_amount": null,
       "publication_fee_currency": null,
       "participation_format": "unknown",
-      "categories": []
+      "categories": [],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     }
   ],
   "last_run_summary": {
     "seed_sources": 35,
-    "pages_checked_successfully": 59,
-    "pages_failed": 14,
-    "candidate_links": 6,
-    "validated_candidate_pages": 6,
-    "new_candidates_added": 6,
-    "total_entries": 16
+    "pages_checked_successfully": 54,
+    "pages_failed": 13,
+    "candidate_links": 0,
+    "validated_candidate_pages": 0,
+    "new_candidates_added": 0,
+    "total_entries": 16,
+    "pdf_files_read": 5,
+    "pdf_files_without_text": 0,
+    "pdf_files_failed": 0
   }
 }
