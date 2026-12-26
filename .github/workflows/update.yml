@@ -3,31 +3,51 @@ name: Weekly Conference Update
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 4 * * 1'
+    - cron: '0 4 * * 1' # 09:00 Almaty, UTC+05; GitHub may delay scheduled runs
 
 permissions:
   contents: write
 
+concurrency:
+  group: research-navigator-catalog
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Install PDF dependencies
         run: python -m pip install pypdf
-      - name: Refresh conferences and thematic sections
+      - name: Create safety backup
+        run: |
+          mkdir -p data/backups
+          cp data/conferences.json data/backups/catalog-before-automatic-fixes.json
+          if test -f data/sections.json; then cp data/sections.json data/backups/sections-before-automatic-fixes.json; fi
+      - name: Discover and enrich conferences
         run: python scripts/update_catalog.py
-      - name: Commit updated data
+      - name: Apply historical audit once
+        run: python scripts/audit_fixes.py
+      - name: Recheck and automatically fix all conferences
+        run: python scripts/auto_quality.py
+      - name: Validate JSON and section references
+        run: python scripts/validate_catalog.py
+      - name: Commit safe automated corrections
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/conferences.json data/sections.json
+          git add data/conferences.json data/sections.json data/audit_report.json data/quality_report.json data/audit_baseline_applied.json data/backup-before-audit-v11.4.json data/backups/
           if ! git diff --cached --quiet; then
-            git commit -m "Update conference catalog, tracks and fees"
+            git commit -m "Automatic conference discovery, verification and quality fixes"
             git push
+          else
+            echo "No source-supported changes detected"
           fi
