@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:24:01+00:00",
+  "updated_at": "2026-12-26T12:29:21+00:00",
   "conferences": [
     {
       "id": "q-university-economics-2027",
@@ -788,8 +788,8 @@
   ],
   "last_run_summary": {
     "seed_sources": 36,
-    "pages_checked_successfully": 60,
-    "pages_failed": 8,
+    "pages_checked_successfully": 58,
+    "pages_failed": 10,
     "candidate_links": 0,
     "validated_candidate_pages": 0,
     "new_candidates_added": 0,
