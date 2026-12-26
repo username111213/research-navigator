@@ -18,6 +18,8 @@
     .toolbar { background: white; border: 1px solid #e4eaf2; border-radius: 16px; padding: 18px; display: grid; grid-template-columns: minmax(200px, 1fr) 180px 220px; gap: 12px; box-shadow: 0 8px 26px #213f6510; }
     input, select { width: 100%; border: 1px solid #ccd7e4; border-radius: 10px; padding: 13px 14px; font: inherit; background: white; color: #172339; }
     input:focus, select:focus { outline: 2px solid #348bd6; outline-offset: 1px; }
+    .meta { margin-top:12px; font-size:13px; color:#51647b; }
+    .muted { color:#a05b16!important; background:#fff3de!important; }
     .toggle-row { margin-top: 12px; display: flex; align-items: center; gap: 12px; font-size: 14px; color: #40536d; }
     .toggle-row input { width: 19px; height: 19px; accent-color: #1767a1; cursor: pointer; }
     .toggle-row label { cursor: pointer; }
@@ -53,7 +55,7 @@
       <input id="search" type="search" placeholder="Поиск по названию или тематике..." aria-label="Поиск конференций">
       <select id="city" aria-label="Фильтр по городу">
         <option value="">Все города</option>
-        <option value="Астана">Астана</option>
+
       </select>
       <select id="indexing" aria-label="Фильтр по индексации и типу публикации">
         <option value="">Все конференции</option>
@@ -68,78 +70,109 @@
       <input id="verifiedOnly" type="checkbox">
       <label for="verifiedOnly">Только конференции с подтвержденной индексацией</label>
     </div>
+    <div class="meta" id="freshness">Загрузка каталога...</div>
     <div class="section-head">
       <h2>Каталог конференций</h2>
       <span class="count" id="count"></span>
     </div>
     <div class="cards" id="cards"></div>
     <div id="empty">По вашему запросу конференций не найдено.</div>
-    <div class="notice"><strong>Важно:</strong> это первая демонстрационная версия каталога. Даты, дедлайны, условия участия и индексацию необходимо проверять на официальных сайтах организаторов. Статус индексации у добавленных мероприятий пока не проверен. Фильтр Scopus, Web of Science и ККСОН начнет показывать результаты после внесения подтвержденных сведений. Конференции без индексации тоже могут входить в каталог.</div>
+    <div class="notice"><strong>Примечание:</strong> автоматический мониторинг проверяет официальные источники по понедельникам. «Заявлено» означает сведения организатора, а не гарантированную индексацию материалов. Новые находки требуют проверки. Поля с датами не заполняются догадками.</div>
   </main>
-  <footer>Research Navigator · Первый прототип · 2026</footer>
+  <footer>Research Navigator · Каталог научных конференций Казахстана · 2026–2028</footer>
   <script>
-    const conferences = [
-      {
-        name: 'SIST 2027',
-        city: 'Астана',
-        indexing: [],
-        indexingChecked: false,
-        topic: 'Информационные технологии, интеллектуальные системы, искусственный интеллект',
-        description: 'Конференция по интеллектуальным системам и технологиям. Актуальные сроки и направления уточняйте в Call for Papers.',
-        url: 'https://sist.astanait.edu.kz/?page_id=28'
-      },
-      {
-        name: 'AIR 2027',
-        city: 'Астана',
-        indexing: [],
-        indexingChecked: false,
-        topic: 'Искусственный интеллект, робототехника, интеллектуальные технологии',
-        description: 'Мероприятие по искусственному интеллекту и робототехнике. Условия публикации и участия необходимо сверять с сайтом организатора.',
-        url: 'https://air-conf.org/'
-      }
-    ];
+    let conferences = [];
     const cards = document.getElementById('cards');
     const search = document.getElementById('search');
     const city = document.getElementById('city');
     const count = document.getElementById('count');
     const indexing = document.getElementById('indexing');
     const verifiedOnly = document.getElementById('verifiedOnly');
+    const freshness = document.getElementById('freshness');
+    function fmtDate(x) {
+      if (!x || !/^\d{4}-\d{2}-\d{2}$/.test(x)) return null;
+      const [y,m,d] = x.split('-'); return `${d}.${m}.${y}`;
+    }
     function render() {
       const query = search.value.trim().toLocaleLowerCase('ru');
       const filtered = conferences.filter(c =>
         (!city.value || c.city === city.value) &&
-        (!indexing.value || (indexing.value === 'unknown' ? !c.indexingChecked : c.indexing.includes(indexing.value))) &&
-        (!verifiedOnly.checked || c.indexing.some(x => ['scopus', 'wos', 'kkson'].includes(x))) &&
-        [c.name, c.city, c.topic, c.description].join(' ').toLocaleLowerCase('ru').includes(query)
+        (!indexing.value || (indexing.value === 'unknown'
+            ? c.indexing_status === 'unknown'
+            : indexing.value === 'other'
+              ? !(c.indexing || []).length
+              : (c.indexing || []).includes(indexing.value))) &&
+        (!verifiedOnly.checked || (c.indexing_status === 'confirmed' && (c.indexing || []).length)) &&
+        [c.name,c.city,c.topic,c.description].join(' ').toLocaleLowerCase('ru').includes(query)
       );
-      cards.innerHTML = '';
+      cards.replaceChildren();
       for (const c of filtered) {
         const article = document.createElement('article');
         const tags = document.createElement('div'); tags.className = 'tags';
-        const tag = document.createElement('span'); tag.className = 'tag'; tag.textContent = c.city; tags.append(tag);
-        const statusTag = document.createElement('span'); statusTag.className = 'tag';
-        statusTag.textContent = !c.indexingChecked ? 'Индексация: не проверена' : (c.indexing.length ? 'Тип: ' + c.indexing.join(', ') : 'Другие конференции');
-        tags.append(statusTag);
+        const cityTag = document.createElement('span'); cityTag.className = 'tag'; cityTag.textContent = c.city || 'Казахстан'; tags.append(cityTag);
+        const status = document.createElement('span'); status.className = 'tag';
+        if (c.indexing_status === 'confirmed') {
+          status.textContent = 'Подтверждено: ' + (c.indexing || []).join(', ');
+        } else if (c.indexing_status === 'claimed') {
+          status.textContent = 'Заявлено: ' + (c.indexing || []).join(', '); status.classList.add('muted');
+        } else {
+          status.textContent = 'Индексация: не проверена';
+        }
+        tags.append(status);
+        if (c.discovery === 'automatic') {
+          const auto = document.createElement('span'); auto.className = 'tag muted'; auto.textContent = 'Новая находка — проверить'; tags.append(auto);
+        }
         const title = document.createElement('h3'); title.textContent = c.name;
-        const desc = document.createElement('p'); desc.className = 'description'; desc.textContent = c.description;
+        const desc = document.createElement('p'); desc.className = 'description'; desc.textContent = c.description || '';
         const details = document.createElement('div'); details.className = 'details';
-        const topic = document.createElement('div');
-        const strong = document.createElement('strong'); strong.textContent = 'Тематика: ';
-        topic.append(strong, document.createTextNode(c.topic));
+        function line(label,value) {
+          if (!value) return;
+          const div = document.createElement('div');
+          const strong = document.createElement('strong'); strong.textContent = label + ': ';
+          div.append(strong,document.createTextNode(value)); details.append(div);
+        }
+        line('Тематика',c.topic);
+        line('Дата начала',fmtDate(c.start_date));
+        line('Прием до',fmtDate(c.deadline));
+        line('Уточнение индексации',c.indexing_note);
+        line('Источник проверен',c.source_checked_at ? new Date(c.source_checked_at).toLocaleDateString('ru-RU') : null);
+        if (c.source_changed) line('Обновление','На сайте организатора замечены изменения; сверьте условия');
         const link = document.createElement('a'); link.className = 'link'; link.href = c.url;
-        link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = 'Официальный сайт ↗';
-        details.append(topic, link);
-        article.append(tags, title, desc, details);
-        cards.append(article);
+        link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = 'Первоисточник ↗';
+        details.append(link); article.append(tags,title,desc,details); cards.append(article);
       }
       count.textContent = 'Найдено: ' + filtered.length;
       document.getElementById('empty').style.display = filtered.length ? 'none' : 'block';
+    }
+    function populateCities() {
+      const selected = city.value;
+      city.replaceChildren(new Option('Все города',''));
+      for (const name of [...new Set(conferences.map(c=>c.city).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru'))) {
+        city.add(new Option(name,name));
+      }
+      city.value = selected;
+    }
+    async function load() {
+      try {
+        const response = await fetch('data/conferences.json', {cache:'no-store'});
+        if (!response.ok) throw new Error('HTTP '+response.status);
+        const data = await response.json();
+        if (!Array.isArray(data.conferences)) throw new Error('Формат каталога неверен');
+        conferences = data.conferences;
+        populateCities(); render();
+        freshness.textContent = data.updated_at
+          ? 'Проверка источников: '+new Date(data.updated_at).toLocaleString('ru-RU')+' · Записей: '+conferences.length
+          : 'Начальная база · '+conferences.length+' конференций · Еженедельное обновление подключается отдельно';
+      } catch (error) {
+        freshness.textContent = 'Не удалось загрузить каталог. Убедитесь, что файл data/conferences.json загружен в репозиторий. '+error.message;
+        freshness.style.color = '#b42318';
+      }
     }
     search.addEventListener('input', render);
     city.addEventListener('change', render);
     indexing.addEventListener('change', render);
     verifiedOnly.addEventListener('change', render);
-    render();
+    load();
   </script>
 </body>
 </html>
