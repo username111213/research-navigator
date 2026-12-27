@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T19:03:32+00:00",
+  "updated_at": "2026-12-27T10:15:30+00:00",
   "items": [
     {
       "conference_id": "q-university-economics-2027",
@@ -73,6 +73,16 @@
       "role": "topics"
     },
     {
+      "conference_id": "auto-22b9d053f624",
+      "source_id": "src-22b9d053f6247d222c",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-22b9d053f624",
+      "source_id": "src-22b9d053f6247d222c",
+      "role": "topics"
+    },
+    {
       "conference_id": "auto-857be58538e8",
       "source_id": "src-857be58538e8219d52",
       "role": "main"
@@ -83,13 +93,118 @@
       "role": "topics"
     },
     {
+      "conference_id": "auto-a47b079e5716",
+      "source_id": "src-a47b079e5716ccb889",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-a47b079e5716",
+      "source_id": "src-a47b079e5716ccb889",
+      "role": "topics"
+    },
+    {
+      "conference_id": "auto-19fa1e83f259",
+      "source_id": "src-19fa1e83f2597c65e3",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-19fa1e83f259",
+      "source_id": "src-19fa1e83f2597c65e3",
+      "role": "topics"
+    },
+    {
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "source_id": "src-8a3e0a5cfa9e143996",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "source_id": "src-8a3e0a5cfa9e143996",
+      "role": "topics"
+    },
+    {
+      "conference_id": "auto-f4eee033b20f",
+      "source_id": "src-f4eee033b20faa0e77",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-f4eee033b20f",
+      "source_id": "src-f4eee033b20faa0e77",
+      "role": "topics"
+    },
+    {
+      "conference_id": "auto-4239383d9579",
+      "source_id": "src-4239383d95795f7fa3",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-4239383d9579",
+      "source_id": "src-4239383d95795f7fa3",
+      "role": "topics"
+    },
+    {
+      "conference_id": "auto-58bae342b52a",
+      "source_id": "src-58bae342b52af344eb",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-58bae342b52a",
+      "source_id": "src-58bae342b52af344eb",
+      "role": "topics"
+    },
+    {
+      "conference_id": "auto-a6fdbff85933",
+      "source_id": "src-a6fdbff859337a37d0",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-a6fdbff85933",
+      "source_id": "src-a6fdbff859337a37d0",
+      "role": "topics"
+    },
+    {
       "conference_id": "sist-2027",
       "source_id": "src-b2e5bb0963f2a0fdea",
       "role": "main"
     },
     {
+      "conference_id": "auto-42c8de6fef63",
+      "source_id": "src-42c8de6fef63ca184a",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-42c8de6fef63",
+      "source_id": "src-42c8de6fef63ca184a",
+      "role": "topics"
+    },
+    {
+      "conference_id": "auto-175b562d168f",
+      "source_id": "src-175b562d168fc250d9",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-175b562d168f",
+      "source_id": "src-175b562d168fc250d9",
+      "role": "topics"
+    },
+    {
       "conference_id": "auto-d237e809a78d",
       "source_id": "src-d237e809a78da83ad2",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-8a826d026dae",
+      "source_id": "src-8a826d026dae6719da",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-517f2472eadf",
+      "source_id": "src-517f2472eadf1a8764",
+      "role": "main"
+    },
+    {
+      "conference_id": "auto-b95bfff2e823",
+      "source_id": "src-5d9361b5ed1280d878",
       "role": "main"
     }
   ]

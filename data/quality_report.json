@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-26T19:05:22+00:00",
-  "before": 14,
-  "after": 12,
+  "checked_at_utc": "2026-12-27T10:16:25+00:00",
+  "before": 28,
+  "after": 25,
   "duplicates_merged": [
     {
       "id": "auto-5db218538eda",
@@ -10,11 +10,91 @@
     {
       "id": "auto-540dd1f927d9",
       "merged_into": "innova-2027"
+    },
+    {
+      "id": "auto-87156949f1c6",
+      "merged_into": "auto-517f2472eadf"
     }
   ],
-  "source_pages_ok": 25,
-  "source_pages_failed": 0,
-  "automatic_corrections": [],
-  "issues": [],
+  "source_pages_ok": 56,
+  "source_pages_failed": 1,
+  "automatic_corrections": [
+    {
+      "conference_id": "auto-19fa1e83f259",
+      "field": "deadline",
+      "old": null,
+      "new": "2027-01-07",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "conference_id": "auto-19fa1e83f259",
+      "field": "start_date",
+      "old": null,
+      "new": "2027-02-09",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "field": "deadline",
+      "old": null,
+      "new": "2027-01-07",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "field": "start_date",
+      "old": null,
+      "new": "2027-02-09",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "conference_id": "auto-42c8de6fef63",
+      "field": "deadline",
+      "old": null,
+      "new": "2027-03-01",
+      "source_url": "https://ysu.am/en/conference/1002"
+    },
+    {
+      "conference_id": "auto-175b562d168f",
+      "field": "deadline",
+      "old": null,
+      "new": "2027-01-07",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "conference_id": "auto-175b562d168f",
+      "field": "start_date",
+      "old": null,
+      "new": "2027-02-09",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "conference_id": "auto-8a826d026dae",
+      "field": "deadline",
+      "old": null,
+      "new": "2027-04-11",
+      "source_url": "https://asc.academicstudies.org/en/"
+    }
+  ],
+  "issues": [
+    {
+      "conference_id": "auto-22b9d053f624",
+      "type": "conflicting_source_values",
+      "field": "deadline",
+      "values": [
+        "2027-01-15",
+        "2027-07-25",
+        "2027-08-05",
+        "2027-09-10",
+        "2027-09-20"
+      ]
+    },
+    {
+      "conference_id": "auto-4239383d9579",
+      "type": "subpage_unavailable",
+      "url": "https://ysu.am/sites/default/files/inline-files/List%20of%20Topics_0.pdf",
+      "reason": "ValueError"
+    }
+  ],
   "note": "Source-linked extraction is automated; indexing and acceptance are never certified automatically."
 }

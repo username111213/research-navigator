@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-27T10:15:30+00:00",
+  "policy": "unverified new candidates; official evidence required",
+  "countries": {
+    "Казахстан": {
+      "sources_configured": 36,
+      "existing_in_catalog": 13,
+      "sources_scheduled": 0,
+      "sources_reachable": 0,
+      "sources_unavailable": 0,
+      "pages_checked": 0,
+      "pages_failed": 0,
+      "candidates_found": 0,
+      "candidates_checked": 0,
+      "candidates_rejected": 0,
+      "added": 0,
+      "existing_scheduled": 0,
+      "existing_rechecked": 0,
+      "deadlines_filled": 0,
+      "deadline_conflicts": 0
+    },
+    "Узбекистан": {
+      "sources_configured": 12,
+      "sources_scheduled": 12,
+      "sources_reachable": 12,
+      "pages_checked": 31,
+      "candidates_found": 12,
+      "existing_scheduled": 5,
+      "candidates_checked": 9,
+      "added": 1,
+      "candidates_rejected": 8,
+      "existing_rechecked": 5,
+      "deadlines_filled": 1,
+      "existing_in_catalog": 6,
+      "sources_unavailable": 0,
+      "pages_failed": 0,
+      "deadline_conflicts": 0
+    },
+    "Кыргызстан": {
+      "sources_configured": 6,
+      "sources_scheduled": 6,
+      "sources_unavailable": 2,
+      "sources_reachable": 4,
+      "pages_checked": 8,
+      "pages_failed": 1,
+      "candidates_found": 0,
+      "existing_scheduled": 0,
+      "existing_in_catalog": 0,
+      "candidates_checked": 0,
+      "candidates_rejected": 0,
+      "added": 0,
+      "existing_rechecked": 0,
+      "deadlines_filled": 0,
+      "deadline_conflicts": 0
+    },
+    "Азербайджан": {
+      "sources_configured": 8,
+      "sources_scheduled": 8,
+      "sources_reachable": 7,
+      "pages_checked": 21,
+      "sources_unavailable": 1,
+      "candidates_found": 9,
+      "existing_scheduled": 0,
+      "candidates_checked": 9,
+      "added": 3,
+      "candidates_rejected": 6,
+      "existing_in_catalog": 3,
+      "pages_failed": 0,
+      "existing_rechecked": 0,
+      "deadlines_filled": 0,
+      "deadline_conflicts": 0
+    },
+    "Армения": {
+      "sources_configured": 6,
+      "sources_scheduled": 6,
+      "sources_reachable": 5,
+      "pages_checked": 20,
+      "sources_unavailable": 1,
+      "candidates_found": 10,
+      "existing_scheduled": 6,
+      "candidates_checked": 4,
+      "candidates_rejected": 4,
+      "existing_rechecked": 6,
+      "existing_in_catalog": 6,
+      "pages_failed": 0,
+      "added": 0,
+      "deadlines_filled": 0,
+      "deadline_conflicts": 0
+    },
+    "Таджикистан": {
+      "sources_configured": 4,
+      "sources_scheduled": 4,
+      "sources_reachable": 3,
+      "pages_checked": 5,
+      "sources_unavailable": 1,
+      "pages_failed": 3,
+      "candidates_found": 0,
+      "existing_scheduled": 0,
+      "existing_in_catalog": 0,
+      "candidates_checked": 0,
+      "candidates_rejected": 0,
+      "added": 0,
+      "existing_rechecked": 0,
+      "deadlines_filled": 0,
+      "deadline_conflicts": 0
+    },
+    "Туркменистан": {
+      "sources_configured": 3,
+      "sources_scheduled": 3,
+      "sources_reachable": 3,
+      "pages_checked": 8,
+      "candidates_found": 0,
+      "existing_scheduled": 0,
+      "existing_in_catalog": 0,
+      "sources_unavailable": 0,
+      "pages_failed": 0,
+      "candidates_checked": 0,
+      "candidates_rejected": 0,
+      "added": 0,
+      "existing_rechecked": 0,
+      "deadlines_filled": 0,
+      "deadline_conflicts": 0
+    }
+  },
+  "unavailable_sources": {
+    "Казахстан": [],
+    "Узбекистан": [],
+    "Кыргызстан": [
+      {
+        "url": "https://dninauki.kgma.kg/en/informaciya",
+        "error": "URLError"
+      },
+      {
+        "url": "https://www.kgma.kg/en",
+        "error": "URLError"
+      },
+      {
+        "url": "https://auca.kg/en/past_conferences/",
+        "error": "HTTPError"
+      }
+    ],
+    "Азербайджан": [
+      {
+        "url": "https://bsu.edu.az/",
+        "error": "URLError"
+      }
+    ],
+    "Армения": [
+      {
+        "url": "https://conference.era-chair.am/",
+        "error": "HTTPError"
+      }
+    ],
+    "Таджикистан": [
+      {
+        "url": "https://www.iceea.pro/",
+        "error": "URLError"
+      },
+      {
+        "url": "https://phti.tj/2021/05/10/symposium-of-physicists-of-tajikistan/",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://phti.tj/2022/04/15/viii-international-conference-modern-problems-of-physics/",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://phti.tj/2023/06/15/конференсияи-илмӣ-амалии-ҷумҳуриявӣ/",
+        "error": "UnicodeEncodeError"
+      }
+    ],
+    "Туркменистан": []
+  },
+  "deadline_conflicts": [],
+  "new_candidate_ids": [
+    "auto-8a826d026dae",
+    "auto-517f2472eadf",
+    "auto-b95bfff2e823",
+    "auto-87156949f1c6"
+  ]
+}

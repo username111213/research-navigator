@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T19:03:32+00:00",
+  "updated_at": "2026-12-27T10:15:30+00:00",
   "items": [
     {
       "id": "topic-e13a25e3323c415f72",
@@ -352,6 +352,606 @@
       "conference_id": "air-2027",
       "title": "AI in Cybersecurity",
       "position": 4,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-4c2dea8631598e636e",
+      "track_id": "track-214234cf2c831c1c20",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Designing resilient infrastructure for extreme weather",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-1224acbfa505394920",
+      "track_id": "track-214234cf2c831c1c20",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Smart materials for adaptive environmental applications",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-e47e76dc4cfd377c45",
+      "track_id": "track-214234cf2c831c1c20",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Case studies on adaptive engineering success stories",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-45a0c9a28d6e1838e9",
+      "track_id": "track-d3c45bf19ab795ee16",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Modeling interconnected environmental systems for sustainability",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-702279a93a0aa702f6",
+      "track_id": "track-d3c45bf19ab795ee16",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Strategies for integrating renewable resources effectively",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-217478f1773d6dd039",
+      "track_id": "track-d3c45bf19ab795ee16",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Evaluating ecosystem services in engineering projects",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-0886f56299f73cd662",
+      "track_id": "track-3a4d9a516a8a691a30",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Urban design strategies for climate resilience",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-33f20b75ae98771b2c",
+      "track_id": "track-3a4d9a516a8a691a30",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Impact of green spaces on urban heat reduction",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-8d2f216d277d1c60b6",
+      "track_id": "track-3a4d9a516a8a691a30",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Community engagement in adaptive urban policies",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-3817dcc6964b47a76c",
+      "track_id": "track-35ff3fbca684ed781a",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Role of IoT in monitoring environmental changes",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-90a6c6e9c8bd8c08b2",
+      "track_id": "track-35ff3fbca684ed781a",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "AI applications for predictive climate modeling",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-3218d7568c6767f029",
+      "track_id": "track-35ff3fbca684ed781a",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Emerging technologies for disaster response",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-5f8759f9febd1f13a2",
+      "track_id": "track-1a406b17788e8f9414",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Equity considerations in adaptation strategies",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-2e197e811bf057c78b",
+      "track_id": "track-1a406b17788e8f9414",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Public perception of climate risk and adaptation",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-1bc0a46b9222bf1220",
+      "track_id": "track-1a406b17788e8f9414",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Indigenous knowledge integration in environmental planning",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-b964afdb515a023759",
+      "track_id": "track-74bc2b931a2aab6c5b",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Original research, not published or under review elsewhere",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-927d349f2fe35425c3",
+      "track_id": "track-74bc2b931a2aab6c5b",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Up to 8 pages including abstract, figures, tables and references",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-cbeb0023376eddba76",
+      "track_id": "track-74bc2b931a2aab6c5b",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "US$20 for each page over 8 pages",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-b73cb470cdfacf886d",
+      "track_id": "track-74bc2b931a2aab6c5b",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Microsoft Word (.doc, .docx) or PDF",
+      "position": 3,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-ef3aa0e2e0a10d852a",
+      "track_id": "track-74bc2b931a2aab6c5b",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Correct affiliation for every author and co-author",
+      "position": 4,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-394baa308c3957d7f0",
+      "track_id": "track-74bc2b931a2aab6c5b",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "The paper is presented by one of its authors or co-authors",
+      "position": 5,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-223197de575d62204a",
+      "track_id": "track-385e764c9dbdeb3329",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Oral: 15 minutes in total, including 5 minutes for questions. A Windows computer with PowerPoint is available",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-c5fa186ba83a2c6a62",
+      "track_id": "track-e2ffadca58a2d614c2",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Sample Paper (DOCX)",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-79de05b7876c991cbb",
+      "track_id": "track-9403e3664a238d99a3",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Evaluating AI algorithms for investment strategies",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-2bbfec79e7733756c1",
+      "track_id": "track-9403e3664a238d99a3",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Impact of AI on risk management practices",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-8b63995bd3ef5b12ba",
+      "track_id": "track-9403e3664a238d99a3",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "AI-driven personalized financial services",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-c3eb042c57be4651ad",
+      "track_id": "track-90f422066792f12d77",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Analysis of BI tools for forecasting",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-4c83cac822cd6f0731",
+      "track_id": "track-90f422066792f12d77",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Integration of BI solutions in banking",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-cf948507eb9964c2df",
+      "track_id": "track-90f422066792f12d77",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Case studies on BI in investment firms",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-92efdff83f8ab5c452",
+      "track_id": "track-b2a86e8ecf4ff4ceb8",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Challenges of adopting digital platforms",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-d03bc1ff6b5cd7bd6f",
+      "track_id": "track-b2a86e8ecf4ff4ceb8",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Effects on customer engagement and service",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-967208fd79bb845ef1",
+      "track_id": "track-b2a86e8ecf4ff4ceb8",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Assessing regulatory implications of digital banking",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-6f590df46b917d3241",
+      "track_id": "track-a0dd58a72dd05ab12d",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Role of fintech in promoting sustainable investments",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-32381123810e2404fb",
+      "track_id": "track-a0dd58a72dd05ab12d",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Analysis of green finance applications",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-6f1be855f8c86ec8f0",
+      "track_id": "track-a0dd58a72dd05ab12d",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Evaluating environmental impact of digital finance",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-4122a366d902938da1",
+      "track_id": "track-aa05ee0d281fdbb53e",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Examining fintech solutions for underbanked populations",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-2b7f508bd38d1bdf35",
+      "track_id": "track-aa05ee0d281fdbb53e",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Impact of digital currencies on financial inclusion",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-df05aec5ac70b63528",
+      "track_id": "track-aa05ee0d281fdbb53e",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Strategies for enhancing user accessibility in finance",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-d5bb7a669c07c46930",
+      "track_id": "track-32a9af36d3296fa6aa",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Collaborations between tech and finance sectors",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-2a04e84d97f8b9783c",
+      "track_id": "track-32a9af36d3296fa6aa",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Understanding consumer behavior in digital environments",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-1be04c31d9cf408f78",
+      "track_id": "track-32a9af36d3296fa6aa",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Emerging trends in financial technology research",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-64f6499012ea957ca0",
+      "track_id": "track-efe522b568fddc7d36",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Original research, not published or under review elsewhere",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-9b11b5dadd9276ec55",
+      "track_id": "track-efe522b568fddc7d36",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Up to 8 pages including abstract, figures, tables and references",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-0004d96158b7f40d01",
+      "track_id": "track-efe522b568fddc7d36",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "US$20 for each page over 8 pages",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-0ce50767f2a675dad7",
+      "track_id": "track-efe522b568fddc7d36",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Microsoft Word (.doc, .docx) or PDF",
+      "position": 3,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-1a7af85fa86224da9f",
+      "track_id": "track-efe522b568fddc7d36",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Correct affiliation for every author and co-author",
+      "position": 4,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-6078cdd3905901dc3d",
+      "track_id": "track-efe522b568fddc7d36",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "The paper is presented by one of its authors or co-authors",
+      "position": 5,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-dc0cb742894835b902",
+      "track_id": "track-0a8c4dca098ec242cd",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Oral: 15 minutes in total, including 5 minutes for questions. A Windows computer with PowerPoint is available",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-05775aaa4ba2f604d5",
+      "track_id": "track-b481ce014693d8b00f",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Sample Paper (DOCX)",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-8a3058f02d707a5c4e",
+      "track_id": "track-8060be640d973eb7c7",
+      "conference_id": "auto-175b562d168f",
+      "title": "Impact of globalization on local cultures",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-0474969ffd267c3940",
+      "track_id": "track-8060be640d973eb7c7",
+      "conference_id": "auto-175b562d168f",
+      "title": "Cultural hybridity in contemporary societies",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-9209e4948c0edbeccc",
+      "track_id": "track-8060be640d973eb7c7",
+      "conference_id": "auto-175b562d168f",
+      "title": "Resilience of indigenous identities in global context",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-545bfdffd04969ae2f",
+      "track_id": "track-ebf2e67c917e187301",
+      "conference_id": "auto-175b562d168f",
+      "title": "Qualitative approaches in cultural research",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-1aead0390b433b6ce4",
+      "track_id": "track-ebf2e67c917e187301",
+      "conference_id": "auto-175b562d168f",
+      "title": "Quantitative studies on identity politics",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-f8ecdbfb8999d80918",
+      "track_id": "track-ebf2e67c917e187301",
+      "conference_id": "auto-175b562d168f",
+      "title": "Mixed methods for interdisciplinary analysis",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-a6735d19f848eaec75",
+      "track_id": "track-17ef556052824016f8",
+      "conference_id": "auto-175b562d168f",
+      "title": "Digital humanities in preserving cultural heritage",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-0ab228a7831543c266",
+      "track_id": "track-17ef556052824016f8",
+      "conference_id": "auto-175b562d168f",
+      "title": "Use of AI in cultural studies",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-5ff256bc11a88ee8c2",
+      "track_id": "track-17ef556052824016f8",
+      "conference_id": "auto-175b562d168f",
+      "title": "Online platforms for cultural expression",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-946187ecedca4597f3",
+      "track_id": "track-ed31681fc316891b4b",
+      "conference_id": "auto-175b562d168f",
+      "title": "Cultural traditions promoting environmental sustainability",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-a6f1fcec279b8f3911",
+      "track_id": "track-ed31681fc316891b4b",
+      "conference_id": "auto-175b562d168f",
+      "title": "Impact of climate change on cultural identities",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-80181d6fea1d3f95e3",
+      "track_id": "track-ed31681fc316891b4b",
+      "conference_id": "auto-175b562d168f",
+      "title": "Sustainable practices in heritage conservation",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-8876fb7ac715dfdc91",
+      "track_id": "track-a4b7301e37bd1a10e0",
+      "conference_id": "auto-175b562d168f",
+      "title": "Representation of minority groups in cultural narratives",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-b8cfee5451c949debb",
+      "track_id": "track-a4b7301e37bd1a10e0",
+      "conference_id": "auto-175b562d168f",
+      "title": "Intersectionality in identity formation",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-eb5b086ce4ba51c073",
+      "track_id": "track-a4b7301e37bd1a10e0",
+      "conference_id": "auto-175b562d168f",
+      "title": "Challenging stereotypes through inclusive research",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-70d953a8d2bf44d014",
+      "track_id": "track-5ef639ab59901ab034",
+      "conference_id": "auto-175b562d168f",
+      "title": "Cultural policies and societal cohesion",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-6ae5aa9e41720beb94",
+      "track_id": "track-5ef639ab59901ab034",
+      "conference_id": "auto-175b562d168f",
+      "title": "Impact of immigration on cultural identity policies",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-4ddd768bfd5fd80441",
+      "track_id": "track-5ef639ab59901ab034",
+      "conference_id": "auto-175b562d168f",
+      "title": "Role of education in fostering cultural understanding",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-79c4e2e83e24401fc6",
+      "track_id": "track-24f79531243417cb12",
+      "conference_id": "auto-175b562d168f",
+      "title": "Original research, not published or under review elsewhere",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-ba24f882b335cb9432",
+      "track_id": "track-24f79531243417cb12",
+      "conference_id": "auto-175b562d168f",
+      "title": "Up to 8 pages including abstract, figures, tables and references",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-374d12d4064ddabcfa",
+      "track_id": "track-24f79531243417cb12",
+      "conference_id": "auto-175b562d168f",
+      "title": "US$20 for each page over 8 pages",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-e50ad91d43a68707ce",
+      "track_id": "track-24f79531243417cb12",
+      "conference_id": "auto-175b562d168f",
+      "title": "Microsoft Word (.doc, .docx) or PDF",
+      "position": 3,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-fe4ca535da989fdea1",
+      "track_id": "track-24f79531243417cb12",
+      "conference_id": "auto-175b562d168f",
+      "title": "Correct affiliation for every author and co-author",
+      "position": 4,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-975ac29ab8e21a11d2",
+      "track_id": "track-24f79531243417cb12",
+      "conference_id": "auto-175b562d168f",
+      "title": "The paper is presented by one of its authors or co-authors",
+      "position": 5,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-0bf722f5c0ae22a561",
+      "track_id": "track-bf1afeebe627fa6fa6",
+      "conference_id": "auto-175b562d168f",
+      "title": "Oral: 15 minutes in total, including 5 minutes for questions. A Windows computer with PowerPoint is available",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-262f0b1fabbdadc5f3",
+      "track_id": "track-4ee18f49990239c75b",
+      "conference_id": "auto-175b562d168f",
+      "title": "Sample Paper (DOCX)",
+      "position": 0,
       "verification_status": "extracted_unverified"
     }
   ]

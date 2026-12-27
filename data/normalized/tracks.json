@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T19:03:32+00:00",
+  "updated_at": "2026-12-27T10:15:30+00:00",
   "items": [
     {
       "id": "track-579ab6784017ebfeca",
@@ -57,6 +57,214 @@
       "position": 1,
       "verification_status": "extracted_unverified",
       "source_url": "https://air-conf.org/"
+    },
+    {
+      "id": "track-214234cf2c831c1c20",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Innovative Engineering Solutions for Climate Adaptation",
+      "position": 0,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-d3c45bf19ab795ee16",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Sustainable Environmental Systems Integration",
+      "position": 1,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-3a4d9a516a8a691a30",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Climate Adaptation in Urban Planning",
+      "position": 2,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-35ff3fbca684ed781a",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Technologies Supporting Climate Resilience",
+      "position": 3,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-1a406b17788e8f9414",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Social Dimensions of Climate Adaptation",
+      "position": 4,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-74bc2b931a2aab6c5b",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Author guidelines",
+      "position": 5,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-385e764c9dbdeb3329",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Presentation formats",
+      "position": 6,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-e2ffadca58a2d614c2",
+      "conference_id": "auto-19fa1e83f259",
+      "title": "Downloads",
+      "position": 7,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-9403e3664a238d99a3",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "AI in Financial Decision-Making",
+      "position": 0,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-90f422066792f12d77",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Business Intelligence Tools in Finance",
+      "position": 1,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-b2a86e8ecf4ff4ceb8",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Digital Transformation in Banking",
+      "position": 2,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-a0dd58a72dd05ab12d",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Sustainability in Financial Technologies",
+      "position": 3,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-aa05ee0d281fdbb53e",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Inclusion and Accessibility in Financial Systems",
+      "position": 4,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-32a9af36d3296fa6aa",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Interdisciplinary Approaches to Digital Economics",
+      "position": 5,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-efe522b568fddc7d36",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Author guidelines",
+      "position": 6,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-0a8c4dca098ec242cd",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Presentation formats",
+      "position": 7,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-b481ce014693d8b00f",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "title": "Downloads",
+      "position": 8,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-8060be640d973eb7c7",
+      "conference_id": "auto-175b562d168f",
+      "title": "Cultural Identity and Globalization",
+      "position": 0,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-ebf2e67c917e187301",
+      "conference_id": "auto-175b562d168f",
+      "title": "Social Research Methodologies",
+      "position": 1,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-17ef556052824016f8",
+      "conference_id": "auto-175b562d168f",
+      "title": "Humanities and Digital Transformation",
+      "position": 2,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-ed31681fc316891b4b",
+      "conference_id": "auto-175b562d168f",
+      "title": "Sustainability and Cultural Practices",
+      "position": 3,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-a4b7301e37bd1a10e0",
+      "conference_id": "auto-175b562d168f",
+      "title": "Inclusion and Marginalized Voices",
+      "position": 4,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-5ef639ab59901ab034",
+      "conference_id": "auto-175b562d168f",
+      "title": "Policy Implications on Cultural Identity",
+      "position": 5,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-24f79531243417cb12",
+      "conference_id": "auto-175b562d168f",
+      "title": "Author guidelines",
+      "position": 6,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-bf1afeebe627fa6fa6",
+      "conference_id": "auto-175b562d168f",
+      "title": "Presentation formats",
+      "position": 7,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "track-4ee18f49990239c75b",
+      "conference_id": "auto-175b562d168f",
+      "title": "Downloads",
+      "position": 8,
+      "verification_status": "extracted_unverified",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
     }
   ]
 }

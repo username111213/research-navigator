@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T19:03:32+00:00",
+  "updated_at": "2026-12-27T10:15:30+00:00",
   "counts": {
-    "countries": 2,
-    "conferences": 12,
-    "tracks": 7,
-    "topics": 44,
-    "sections": 60,
-    "sources": 13,
-    "conference_sources": 18,
+    "countries": 4,
+    "conferences": 25,
+    "tracks": 33,
+    "topics": 119,
+    "sections": 136,
+    "sources": 26,
+    "conference_sources": 41,
     "fees": 2,
-    "deadlines": 23
+    "deadlines": 32
   },
   "legacy_compatibility": true
 }
