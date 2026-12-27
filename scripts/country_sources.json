@@ -107,7 +107,133 @@
       "city": "Ашхабад",
       "country": "Туркменистан",
       "kind": "official_organization"
+    },
+    {
+      "url": "https://conference.samdu.uz/",
+      "city": "Самарканд",
+      "country": "Узбекистан",
+      "kind": "official_conference_portal"
+    },
+    {
+      "url": "https://set.tstu.uz/",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "kind": "official_cfp"
+    },
+    {
+      "url": "https://icisct2027.tuit.uz/",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "kind": "official_cfp"
+    },
+    {
+      "url": "https://mathphys.uz/en",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "kind": "dedicated_cfp"
+    },
+    {
+      "url": "https://isu2027.github.io/",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "kind": "dedicated_cfp"
+    },
+    {
+      "url": "https://asc.academicstudies.org/en/",
+      "city": "Самарканд",
+      "country": "Узбекистан",
+      "kind": "dedicated_cfp"
+    },
+    {
+      "url": "https://www.iastem.org/conferences/international-conference-on-generative-ai-optimization-language-model-security-and-blockchain-tashkent-uzbekistan-8th-february-2027/",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "kind": "cfp_aggregator"
+    },
+    {
+      "url": "https://www.iastem.org/conferences/international-conference-on-entrepreneurial-strategy-corporate-leadership-and-digital-innovation-tashkent-uzbekistan-8th-february-2027/",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "kind": "cfp_aggregator"
+    },
+    {
+      "url": "https://www.turkiccongress.com/en",
+      "city": "Баку",
+      "country": "Азербайджан",
+      "kind": "dedicated_cfp"
+    },
+    {
+      "url": "https://bau.edu.tr/news/23632-khazar-university-forum-ii-identity-and-borders-call-for-papers",
+      "city": "Баку",
+      "country": "Азербайджан",
+      "kind": "partner_announcement"
+    },
+    {
+      "url": "https://dninauki.kgma.kg/en/informaciya",
+      "city": "Бишкек",
+      "country": "Кыргызстан",
+      "kind": "official_conference_portal"
+    },
+    {
+      "url": "https://kitepdev.caiag.kg/",
+      "city": "Бишкек",
+      "country": "Кыргызстан",
+      "kind": "official_conference_portal"
+    },
+    {
+      "url": "https://www.beu.edu.az/en/media/events/bmu-da-macosep-2027-beynlxalq-elmi-konfrans-kecirilck",
+      "city": "Баку",
+      "country": "Азербайджан",
+      "kind": "official_cfp"
+    },
+    {
+      "url": "https://macosep.beu.edu.az/2027",
+      "city": "Баку",
+      "country": "Азербайджан",
+      "kind": "official_cfp"
+    },
+    {
+      "url": "https://atlas2027.mdu.edu.az/",
+      "city": "Баку",
+      "country": "Азербайджан",
+      "kind": "official_cfp"
+    },
+    {
+      "url": "https://www.ysu.am/en/conferences",
+      "city": "Ереван",
+      "country": "Армения",
+      "kind": "official_conference_portal"
+    },
+    {
+      "url": "https://iags27.aua.am/call-for-papers/",
+      "city": "Ереван",
+      "country": "Армения",
+      "kind": "official_cfp"
+    },
+    {
+      "url": "https://conference.era-chair.am/",
+      "city": "Ереван",
+      "country": "Армения",
+      "kind": "official_cfp"
+    },
+    {
+      "url": "https://www.iceea.pro/",
+      "city": "Душанбе",
+      "country": "Таджикистан",
+      "kind": "dedicated_cfp"
+    },
+    {
+      "url": "https://phti.tj/",
+      "city": "Душанбе",
+      "country": "Таджикистан",
+      "kind": "official_organization"
+    },
+    {
+      "url": "https://iogu.edu.tm/en/declarations/529",
+      "city": "Ашхабад",
+      "country": "Туркменистан",
+      "kind": "official_organization"
     }
   ],
-  "notes": "Источник только для обнаружения; конкретное мероприятие не подтверждено, пока не проверена его страница."
+  "notes": "Источники мониторинга, а не автоматически подтвержденные конференции. Сторонние CFP не подтверждают Scopus. Россия исключена."
 }
