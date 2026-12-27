@@ -1,0 +1,11 @@
+name = "research-navigator-admin"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+REPO_OWNER = "username111213"
+REPO_NAME = "research-navigator"
+SITE_URL = "https://username111213.github.io/research-navigator/"
+# OWNER_GITHUB_ID is a stable numeric GitHub user ID, not your username.
+OWNER_GITHUB_ID = ""
+TURNSTILE_SITEKEY = ""
