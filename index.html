@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Research Navigator — интеллектуальный подбор научных конференций и тематических секций, дедлайны и проверяемые источники.">
 <meta name="theme-color" content="#133657"><title>Research Navigator · Demo Edition</title>
-<link rel="stylesheet" href="styles.css?v=12-1-1">
+<link rel="stylesheet" href="styles.css?v=12-1-2">
 </head>
 <body>
 <a class="skip-link" href="#main">К содержимому</a>
@@ -12,10 +12,19 @@
 <main class="container" id="main">
 <section class="overview" aria-label="Сводка каталога"><div class="metric"><strong id="metricEvents">—</strong><span>Конференций в каталоге</span></div><div class="metric"><strong id="metricSections">—</strong><span>Тематических секций</span></div><div class="metric"><strong id="metricDeadlines">—</strong><span>Открытых дедлайнов</span></div><div class="metric"><strong id="metricSources">—</strong><span>Источников в мониторинге</span></div></section>
 <div class="statusline" id="dataStatus" role="status" aria-live="polite">Загружаем опубликованный каталог…</div>
-<nav class="tabs" aria-label="Разделы Research Navigator" role="tablist">
-<button class="tab active" id="tab-ai" role="tab" aria-selected="true" aria-controls="panel-ai" data-tab="ai">✦ ИИ-подбор</button>
-<button class="tab" id="tab-catalog" role="tab" aria-selected="false" aria-controls="panel-catalog" data-tab="catalog">Каталог конференций</button>
-<button class="tab" id="tab-calendar" role="tab" aria-selected="false" aria-controls="panel-calendar" data-tab="calendar">Дедлайны и избранное</button>
+<nav class="tabs" aria-label="Основные разделы Research Navigator" role="tablist">
+  <button class="tab active" id="tab-ai" type="button" role="tab" aria-selected="true" aria-controls="panel-ai" data-tab="ai">
+    <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Z"/><path d="m19 17 .6 1.7L21 19.3l-1.4.6L19 21.5l-.6-1.6-1.4-.6 1.4-.6L19 17Z"/></svg></span>
+    <span class="tab-copy"><span class="tab-title">Подобрать конференцию</span><span class="tab-description">ИИ-анализ темы и аннотации статьи</span></span>
+  </button>
+  <button class="tab" id="tab-catalog" type="button" role="tab" aria-selected="false" aria-controls="panel-catalog" data-tab="catalog">
+    <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M12 9h5M12 13h5"/></svg></span>
+    <span class="tab-copy"><span class="tab-title">Каталог конференций</span><span class="tab-description">Поиск, страны, тематики и условия</span></span>
+  </button>
+  <button class="tab" id="tab-calendar" type="button" role="tab" aria-selected="false" aria-controls="panel-calendar" data-tab="calendar">
+    <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 15h3"/><path d="m16.2 14.5.7 1.5 1.7.2-1.2 1.2.3 1.7-1.5-.8-1.5.8.3-1.7-1.2-1.2 1.7-.2.7-1.5Z"/></svg></span>
+    <span class="tab-copy"><span class="tab-title">План публикаций</span><span class="tab-description">Избранное, дедлайны и календарь</span></span>
+  </button>
 </nav>
 <section id="panel-ai" class="panel" role="tabpanel" aria-labelledby="tab-ai"><div class="section-head"><div><h2>Найдите подходящую секцию для статьи</h2><p>Введите название, ключевые слова или аннотацию. Сначала сравним научную тематику с секциями Call for Papers, затем с описаниями конференций.</p></div></div>
 <form id="aiForm" class="form" novalidate><div class="formgrid"><label>Название статьи<input name="title" id="paperTitle" type="text" placeholder="Например: Автоматическое оценивание письменных работ студентов"></label><label>Ключевые слова<input name="keywords" id="paperKeywords" type="text" placeholder="LLM, language assessment, NLP"></label></div><label>Аннотация<textarea id="paperAbstract" rows="4" placeholder="Вставьте аннотацию на русском, казахском или английском языке"></textarea></label><div class="formgrid"><label>Страна проведения<select id="paperCountry"><option value="">Все 7 стран</option><option value="Казахстан">Казахстан</option><option value="Узбекистан">Узбекистан</option><option value="Кыргызстан">Кыргызстан</option><option value="Азербайджан">Азербайджан</option><option value="Армения">Армения</option><option value="Таджикистан">Таджикистан</option><option value="Туркменистан">Туркменистан</option></select></label><label>Научное направление<select id="paperArea"><option value="">Определить автоматически · все направления</option></select></label><fieldset class="mode-field"><legend>Метод поиска</legend><div class="mode-switch" aria-label="Метод поиска"><label><input type="radio" name="searchMode" value="semantic" checked><span>✦ Семантический ИИ</span></label><label><input type="radio" name="searchMode" value="lexical"><span>Быстрый поиск</span></label></div></fieldset></div><div class="actions"><button type="submit" class="primary" id="runAI">Найти подходящие конференции</button><button type="button" class="secondary" id="clearAI">Очистить</button><span class="hint">ИИ оценивает сходство текстов, а не вероятность принятия статьи.</span></div></form>
