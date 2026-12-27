@@ -1,0 +1,35 @@
+name: SEO after admin publication
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/conferences.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate conference pages and sitemap
+        run: |
+          if [ -f scripts/generate_seo.py ]; then
+            python scripts/generate_seo.py
+          else
+            echo 'SEO generator is not installed; skipping.'
+          fi
+      - name: Commit generated pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add conferences sitemap.xml 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Update SEO pages after admin publication"
+            git push
+          fi
