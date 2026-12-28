@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T10:15:30+00:00",
+  "updated_at": "2026-12-28T12:55:22+00:00",
   "items": [
     {
       "id": "src-7c14803a802b0e6075",
@@ -12,6 +12,24 @@
       "id": "src-232a6d8a7317bc9fe5",
       "url": "https://www.ksu.edu.kz/en/conferences/innova-2027",
       "host": "www.ksu.edu.kz",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-19fa1e83f2597c65e3",
+      "url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
+      "host": "iastem.org",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-8a3e0a5cfa9e143996",
+      "url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
+      "host": "iastem.org",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-175b562d168fc250d9",
+      "url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
+      "host": "iastem.org",
       "kind": "webpage"
     },
     {
@@ -81,18 +99,6 @@
       "kind": "webpage"
     },
     {
-      "id": "src-19fa1e83f2597c65e3",
-      "url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
-      "host": "iastem.org",
-      "kind": "webpage"
-    },
-    {
-      "id": "src-8a3e0a5cfa9e143996",
-      "url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
-      "host": "iastem.org",
-      "kind": "webpage"
-    },
-    {
       "id": "src-f4eee033b20faa0e77",
       "url": "https://ysu.am/en/conference/1123",
       "host": "ysu.am",
@@ -108,6 +114,18 @@
       "id": "src-58bae342b52af344eb",
       "url": "https://ysu.am/en/conference/1081",
       "host": "ysu.am",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-5d9361b5ed1280d878",
+      "url": "https://www.beu.edu.az/en/media/events/bmu-da-macosep-2027-beynlxalq-elmi-konfrans-kecirilck",
+      "host": "www.beu.edu.az",
+      "kind": "webpage"
+    },
+    {
+      "id": "src-517f2472eadf1a8764",
+      "url": "https://macosep.beu.edu.az/2027",
+      "host": "macosep.beu.edu.az",
       "kind": "webpage"
     },
     {
@@ -129,33 +147,15 @@
       "kind": "webpage"
     },
     {
-      "id": "src-175b562d168fc250d9",
-      "url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
-      "host": "iastem.org",
-      "kind": "webpage"
-    },
-    {
-      "id": "src-d237e809a78da83ad2",
-      "url": "https://ayu.edu.kz/kz/duyurular/1226",
-      "host": "ayu.edu.kz",
-      "kind": "webpage"
-    },
-    {
       "id": "src-8a826d026dae6719da",
       "url": "https://asc.academicstudies.org/en",
       "host": "asc.academicstudies.org",
       "kind": "webpage"
     },
     {
-      "id": "src-517f2472eadf1a8764",
-      "url": "https://macosep.beu.edu.az/2027",
-      "host": "macosep.beu.edu.az",
-      "kind": "webpage"
-    },
-    {
-      "id": "src-5d9361b5ed1280d878",
-      "url": "https://www.beu.edu.az/en/media/events/bmu-da-macosep-2027-beynlxalq-elmi-konfrans-kecirilck",
-      "host": "www.beu.edu.az",
+      "id": "src-d237e809a78da83ad2",
+      "url": "https://ayu.edu.kz/kz/duyurular/1226",
+      "host": "ayu.edu.kz",
       "kind": "webpage"
     }
   ]

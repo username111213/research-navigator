@@ -1,359 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T10:15:30+00:00",
+  "updated_at": "2026-12-28T12:55:22+00:00",
   "items": [
-    {
-      "id": "topic-e13a25e3323c415f72",
-      "track_id": "track-579ab6784017ebfeca",
-      "conference_id": "dtesi-2027",
-      "title": "Machine Learning, Deep Learning",
-      "position": 0,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-32b167fa1ce2d1cd4a",
-      "track_id": "track-579ab6784017ebfeca",
-      "conference_id": "dtesi-2027",
-      "title": "Natural Language Processing, Large Language Models",
-      "position": 1,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-c458f780b14a48d956",
-      "track_id": "track-c01d66e9a533bed116",
-      "conference_id": "dtesi-2027",
-      "title": "Operating Systems, Software Systems, and Cloud Computing",
-      "position": 0,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-58d65bbe0bdfae34ee",
-      "track_id": "track-c01d66e9a533bed116",
-      "conference_id": "dtesi-2027",
-      "title": "Wireless and Wired Communications",
-      "position": 1,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-c25bf54e90e3b97acb",
-      "track_id": "track-0322c9d577277db145",
-      "conference_id": "dtesi-2027",
-      "title": "Autonomous Robots and Intelligent Systems",
-      "position": 0,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-c50b314a0903b56cc1",
-      "track_id": "track-0322c9d577277db145",
-      "conference_id": "dtesi-2027",
-      "title": "Embedded and Edge AI for Robotics",
-      "position": 1,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-cbb4a76517a5074499",
-      "track_id": "track-467127bd1ab1192156",
-      "conference_id": "dtesi-2027",
-      "title": "Learning Technologies and Digital Education",
-      "position": 0,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-d42f644fca1f36f826",
-      "track_id": "track-467127bd1ab1192156",
-      "conference_id": "dtesi-2027",
-      "title": "Assessment and Learning Analytics",
-      "position": 1,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-d75cf464b6bf1e1252",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Silk Road heritage and transboundary tourism routes",
-      "position": 0,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-93db87974299ee1648",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Mountain and nature-based tourism",
-      "position": 1,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-c736b0d04fe27b6081",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Recreational geography and tourism carrying capacity",
-      "position": 2,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-8e20653fe86cb2e6d3",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "GIS and data analytics in tourism",
-      "position": 3,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-7c83bf64b28a39ae8f",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Tourism sustainability",
-      "position": 4,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-e89cd52c17fe1cd573",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Ecotourism and biodiversity conservation",
-      "position": 5,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-b8a1d42595adc0f78a",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Community-based tourism",
-      "position": 6,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-21f04026cef9537436",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Cultural tourism",
-      "position": 7,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-32e832c937bd466491",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Destination management",
-      "position": 8,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-6405dcc6804eae5964",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Tourism planning and development",
-      "position": 9,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-b1ba0b57a9c0268d26",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Smart tourism and digital transformation",
-      "position": 10,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-515e53d323a6fb7d04",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Digital transformation, AI and robotics in hospitality and tourism",
-      "position": 11,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-6ec234c0a83000773e",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Data analytics and large language models (LLMs) in tourism",
-      "position": 12,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-7a37565a90821e3771",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Machine learning in hospitality and tourism",
-      "position": 13,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-9a973744fef89a8090",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Tourism education and human capital development",
-      "position": 14,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-75f4a823c7832969fc",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Tourism marketing",
-      "position": 15,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-019e391194fe798833",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Event management",
-      "position": 16,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-e123eaf67f9310f5af",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Culinary tourism",
-      "position": 17,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-772611e047bee2daa8",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Wellness and health tourism",
-      "position": 18,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-c8e388c3fd8086565d",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Accessible and inclusive tourism",
-      "position": 19,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-78c62a4323918f3e3d",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Tourist needs and motivations",
-      "position": 20,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-83b550619bb076b926",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "Tourism and geopolitics",
-      "position": 21,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-7c61457806a3add293",
-      "track_id": "track-6e11eaa0fff0cd476d",
-      "conference_id": "kaznu-tourism-2027",
-      "title": "And other topics related to tourism, hospitality and leisure industries",
-      "position": 22,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-4d48d50c9c76a266e3",
-      "track_id": "track-980785b0178085ddcf",
-      "conference_id": "air-2027",
-      "title": "Machine Learning and Deep Learning",
-      "position": 0,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-24178e9bffb4bdcdd8",
-      "track_id": "track-980785b0178085ddcf",
-      "conference_id": "air-2027",
-      "title": "Natural Language Processing",
-      "position": 1,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-3bb6f71d55351d0975",
-      "track_id": "track-980785b0178085ddcf",
-      "conference_id": "air-2027",
-      "title": "Computer Vision",
-      "position": 2,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-53c43dca873a421ea8",
-      "track_id": "track-980785b0178085ddcf",
-      "conference_id": "air-2027",
-      "title": "Knowledge Representation and Reasoning",
-      "position": 3,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-0ca44a82e2a7f3277a",
-      "track_id": "track-980785b0178085ddcf",
-      "conference_id": "air-2027",
-      "title": "Neural Networks and Deep Architectures",
-      "position": 4,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-6875876cd5a9d4daf1",
-      "track_id": "track-980785b0178085ddcf",
-      "conference_id": "air-2027",
-      "title": "Reinforcement Learning",
-      "position": 5,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-907ea914b9b76d0863",
-      "track_id": "track-980785b0178085ddcf",
-      "conference_id": "air-2027",
-      "title": "Explainable AI",
-      "position": 6,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-4a02be43f756eece8c",
-      "track_id": "track-980785b0178085ddcf",
-      "conference_id": "air-2027",
-      "title": "Ethical and Responsible AI",
-      "position": 7,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-f3e178d5d677adf8fc",
-      "track_id": "track-c0d4c25038d1bdbb08",
-      "conference_id": "air-2027",
-      "title": "AI in Healthcare and Medical Diagnosis",
-      "position": 0,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-aef19d11f357806992",
-      "track_id": "track-c0d4c25038d1bdbb08",
-      "conference_id": "air-2027",
-      "title": "AI in Finance and Business",
-      "position": 1,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-5ce9d62d5b8324dbca",
-      "track_id": "track-c0d4c25038d1bdbb08",
-      "conference_id": "air-2027",
-      "title": "AI in Education",
-      "position": 2,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-9fa58664b069eac918",
-      "track_id": "track-c0d4c25038d1bdbb08",
-      "conference_id": "air-2027",
-      "title": "AI for Smart Cities",
-      "position": 3,
-      "verification_status": "extracted_unverified"
-    },
-    {
-      "id": "topic-53e2706851fb2f3062",
-      "track_id": "track-c0d4c25038d1bdbb08",
-      "conference_id": "air-2027",
-      "title": "AI in Cybersecurity",
-      "position": 4,
-      "verification_status": "extracted_unverified"
-    },
     {
       "id": "topic-4c2dea8631598e636e",
       "track_id": "track-214234cf2c831c1c20",
@@ -952,6 +600,358 @@
       "conference_id": "auto-175b562d168f",
       "title": "Sample Paper (DOCX)",
       "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-e13a25e3323c415f72",
+      "track_id": "track-579ab6784017ebfeca",
+      "conference_id": "dtesi-2027",
+      "title": "Machine Learning, Deep Learning",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-32b167fa1ce2d1cd4a",
+      "track_id": "track-579ab6784017ebfeca",
+      "conference_id": "dtesi-2027",
+      "title": "Natural Language Processing, Large Language Models",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-c458f780b14a48d956",
+      "track_id": "track-c01d66e9a533bed116",
+      "conference_id": "dtesi-2027",
+      "title": "Operating Systems, Software Systems, and Cloud Computing",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-58d65bbe0bdfae34ee",
+      "track_id": "track-c01d66e9a533bed116",
+      "conference_id": "dtesi-2027",
+      "title": "Wireless and Wired Communications",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-c25bf54e90e3b97acb",
+      "track_id": "track-0322c9d577277db145",
+      "conference_id": "dtesi-2027",
+      "title": "Autonomous Robots and Intelligent Systems",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-c50b314a0903b56cc1",
+      "track_id": "track-0322c9d577277db145",
+      "conference_id": "dtesi-2027",
+      "title": "Embedded and Edge AI for Robotics",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-cbb4a76517a5074499",
+      "track_id": "track-467127bd1ab1192156",
+      "conference_id": "dtesi-2027",
+      "title": "Learning Technologies and Digital Education",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-d42f644fca1f36f826",
+      "track_id": "track-467127bd1ab1192156",
+      "conference_id": "dtesi-2027",
+      "title": "Assessment and Learning Analytics",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-d75cf464b6bf1e1252",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Silk Road heritage and transboundary tourism routes",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-93db87974299ee1648",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Mountain and nature-based tourism",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-c736b0d04fe27b6081",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Recreational geography and tourism carrying capacity",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-8e20653fe86cb2e6d3",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "GIS and data analytics in tourism",
+      "position": 3,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-7c83bf64b28a39ae8f",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourism sustainability",
+      "position": 4,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-e89cd52c17fe1cd573",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Ecotourism and biodiversity conservation",
+      "position": 5,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-b8a1d42595adc0f78a",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Community-based tourism",
+      "position": 6,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-21f04026cef9537436",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Cultural tourism",
+      "position": 7,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-32e832c937bd466491",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Destination management",
+      "position": 8,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-6405dcc6804eae5964",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourism planning and development",
+      "position": 9,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-b1ba0b57a9c0268d26",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Smart tourism and digital transformation",
+      "position": 10,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-515e53d323a6fb7d04",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Digital transformation, AI and robotics in hospitality and tourism",
+      "position": 11,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-6ec234c0a83000773e",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Data analytics and large language models (LLMs) in tourism",
+      "position": 12,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-7a37565a90821e3771",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Machine learning in hospitality and tourism",
+      "position": 13,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-9a973744fef89a8090",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourism education and human capital development",
+      "position": 14,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-75f4a823c7832969fc",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourism marketing",
+      "position": 15,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-019e391194fe798833",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Event management",
+      "position": 16,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-e123eaf67f9310f5af",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Culinary tourism",
+      "position": 17,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-772611e047bee2daa8",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Wellness and health tourism",
+      "position": 18,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-c8e388c3fd8086565d",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Accessible and inclusive tourism",
+      "position": 19,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-78c62a4323918f3e3d",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourist needs and motivations",
+      "position": 20,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-83b550619bb076b926",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "Tourism and geopolitics",
+      "position": 21,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-7c61457806a3add293",
+      "track_id": "track-6e11eaa0fff0cd476d",
+      "conference_id": "kaznu-tourism-2027",
+      "title": "And other topics related to tourism, hospitality and leisure industries",
+      "position": 22,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-4d48d50c9c76a266e3",
+      "track_id": "track-980785b0178085ddcf",
+      "conference_id": "air-2027",
+      "title": "Machine Learning and Deep Learning",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-24178e9bffb4bdcdd8",
+      "track_id": "track-980785b0178085ddcf",
+      "conference_id": "air-2027",
+      "title": "Natural Language Processing",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-3bb6f71d55351d0975",
+      "track_id": "track-980785b0178085ddcf",
+      "conference_id": "air-2027",
+      "title": "Computer Vision",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-53c43dca873a421ea8",
+      "track_id": "track-980785b0178085ddcf",
+      "conference_id": "air-2027",
+      "title": "Knowledge Representation and Reasoning",
+      "position": 3,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-0ca44a82e2a7f3277a",
+      "track_id": "track-980785b0178085ddcf",
+      "conference_id": "air-2027",
+      "title": "Neural Networks and Deep Architectures",
+      "position": 4,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-6875876cd5a9d4daf1",
+      "track_id": "track-980785b0178085ddcf",
+      "conference_id": "air-2027",
+      "title": "Reinforcement Learning",
+      "position": 5,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-907ea914b9b76d0863",
+      "track_id": "track-980785b0178085ddcf",
+      "conference_id": "air-2027",
+      "title": "Explainable AI",
+      "position": 6,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-4a02be43f756eece8c",
+      "track_id": "track-980785b0178085ddcf",
+      "conference_id": "air-2027",
+      "title": "Ethical and Responsible AI",
+      "position": 7,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-f3e178d5d677adf8fc",
+      "track_id": "track-c0d4c25038d1bdbb08",
+      "conference_id": "air-2027",
+      "title": "AI in Healthcare and Medical Diagnosis",
+      "position": 0,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-aef19d11f357806992",
+      "track_id": "track-c0d4c25038d1bdbb08",
+      "conference_id": "air-2027",
+      "title": "AI in Finance and Business",
+      "position": 1,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-5ce9d62d5b8324dbca",
+      "track_id": "track-c0d4c25038d1bdbb08",
+      "conference_id": "air-2027",
+      "title": "AI in Education",
+      "position": 2,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-9fa58664b069eac918",
+      "track_id": "track-c0d4c25038d1bdbb08",
+      "conference_id": "air-2027",
+      "title": "AI for Smart Cities",
+      "position": 3,
+      "verification_status": "extracted_unverified"
+    },
+    {
+      "id": "topic-53e2706851fb2f3062",
+      "track_id": "track-c0d4c25038d1bdbb08",
+      "conference_id": "air-2027",
+      "title": "AI in Cybersecurity",
+      "position": 4,
       "verification_status": "extracted_unverified"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:15:30+00:00",
+  "updated_at": "2026-12-28T12:55:22+00:00",
   "conferences": [
     {
       "id": "q-university-economics-2027",
@@ -69,13 +69,13 @@
           "verification": "source_observed_not_editor_approved"
         }
       },
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "auto_field_evidence": {
         "event_languages": {
           "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
           "excerpt": "Рабочие языки конференции: казахский, русский, английский.",
-          "checked_at": "2026-12-27T10:16:25+00:00",
+          "checked_at": "2026-12-28T12:56:20+00:00",
           "status": "extracted_from_explicit_label"
         }
       },
@@ -164,18 +164,424 @@
           "verification": "source_observed_not_editor_approved"
         }
       },
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "auto_field_evidence": {
         "event_languages": {
           "source_url": "https://www.ksu.edu.kz/en/conferences/innova-2027/",
           "excerpt": "Working languages: Kazakh, Russian and English.",
-          "checked_at": "2026-12-27T10:16:25+00:00",
+          "checked_at": "2026-12-28T12:56:20+00:00",
           "status": "extracted_from_explicit_label"
         }
       },
       "automatic_completeness": 0.833,
       "country": "Казахстан"
+    },
+    {
+      "id": "auto-19fa1e83f259",
+      "name": "GCCAEESSF Tashkent, 8 Feb 2027: Global Conference on…",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "location_status": "inferred_from_organizer_needs_verification",
+      "start_date": "2027-02-09",
+      "end_date": null,
+      "deadline": "2027-01-07",
+      "topic": "Требует уточнения по первоисточнику",
+      "description": "Предварительно обнаружено на официальном сайте или в PDF. Даты, прием работ и направления необходимо проверить по первоисточнику.",
+      "url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Индексация не проверена.",
+      "discovery": "automatic",
+      "review_status": "pending",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null,
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "participation_format": "unknown",
+      "categories": [],
+      "sections": [],
+      "sections_source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
+      "sections_review_status": "not_extracted",
+      "tracks": [
+        {
+          "title": "Innovative Engineering Solutions for Climate Adaptation",
+          "topics": [
+            "Designing resilient infrastructure for extreme weather",
+            "Smart materials for adaptive environmental applications",
+            "Case studies on adaptive engineering success stories"
+          ]
+        },
+        {
+          "title": "Sustainable Environmental Systems Integration",
+          "topics": [
+            "Modeling interconnected environmental systems for sustainability",
+            "Strategies for integrating renewable resources effectively",
+            "Evaluating ecosystem services in engineering projects"
+          ]
+        },
+        {
+          "title": "Climate Adaptation in Urban Planning",
+          "topics": [
+            "Urban design strategies for climate resilience",
+            "Impact of green spaces on urban heat reduction",
+            "Community engagement in adaptive urban policies"
+          ]
+        },
+        {
+          "title": "Technologies Supporting Climate Resilience",
+          "topics": [
+            "Role of IoT in monitoring environmental changes",
+            "AI applications for predictive climate modeling",
+            "Emerging technologies for disaster response"
+          ]
+        },
+        {
+          "title": "Social Dimensions of Climate Adaptation",
+          "topics": [
+            "Equity considerations in adaptation strategies",
+            "Public perception of climate risk and adaptation",
+            "Indigenous knowledge integration in environmental planning"
+          ]
+        },
+        {
+          "title": "Author guidelines",
+          "topics": [
+            "Original research, not published or under review elsewhere",
+            "Up to 8 pages including abstract, figures, tables and references",
+            "US$20 for each page over 8 pages",
+            "Microsoft Word (.doc, .docx) or PDF",
+            "Correct affiliation for every author and co-author",
+            "The paper is presented by one of its authors or co-authors"
+          ]
+        },
+        {
+          "title": "Presentation formats",
+          "topics": [
+            "Oral: 15 minutes in total, including 5 minutes for questions. A Windows computer with PowerPoint is available"
+          ]
+        },
+        {
+          "title": "Downloads",
+          "topics": [
+            "Sample Paper (DOCX)"
+          ]
+        }
+      ],
+      "tracks_source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
+      "tracks_extraction_status": "extracted_unverified",
+      "tracks_partial": false,
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": true,
+          "submission_deadline": true,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.5,
+        "requires_manual_review": true
+      },
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "auto_field_evidence": {
+        "deadline": {
+          "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Paper Submission Deadline 7 January 2027",
+          "checked_at": "2026-12-28T12:56:20+00:00",
+          "status": "extracted_from_explicit_label"
+        },
+        "start_date": {
+          "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Conference dates 8–9 February 2027",
+          "checked_at": "2026-12-28T12:56:20+00:00",
+          "status": "extracted_from_explicit_label"
+        }
+      },
+      "automatic_completeness": 0.667
+    },
+    {
+      "id": "auto-8a3e0a5cfa9e",
+      "name": "GCDEBIAFT Tashkent, 8 Feb 2027: Global Conference on…",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "location_status": "inferred_from_organizer_needs_verification",
+      "start_date": "2027-02-09",
+      "end_date": null,
+      "deadline": "2027-01-07",
+      "topic": "Требует уточнения по первоисточнику",
+      "description": "Предварительно обнаружено на официальном сайте или в PDF. Даты, прием работ и направления необходимо проверить по первоисточнику.",
+      "url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Индексация не проверена.",
+      "discovery": "automatic",
+      "review_status": "pending",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null,
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "participation_format": "unknown",
+      "categories": [],
+      "sections": [],
+      "sections_source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
+      "sections_review_status": "not_extracted",
+      "tracks": [
+        {
+          "title": "AI in Financial Decision-Making",
+          "topics": [
+            "Evaluating AI algorithms for investment strategies",
+            "Impact of AI on risk management practices",
+            "AI-driven personalized financial services"
+          ]
+        },
+        {
+          "title": "Business Intelligence Tools in Finance",
+          "topics": [
+            "Analysis of BI tools for forecasting",
+            "Integration of BI solutions in banking",
+            "Case studies on BI in investment firms"
+          ]
+        },
+        {
+          "title": "Digital Transformation in Banking",
+          "topics": [
+            "Challenges of adopting digital platforms",
+            "Effects on customer engagement and service",
+            "Assessing regulatory implications of digital banking"
+          ]
+        },
+        {
+          "title": "Sustainability in Financial Technologies",
+          "topics": [
+            "Role of fintech in promoting sustainable investments",
+            "Analysis of green finance applications",
+            "Evaluating environmental impact of digital finance"
+          ]
+        },
+        {
+          "title": "Inclusion and Accessibility in Financial Systems",
+          "topics": [
+            "Examining fintech solutions for underbanked populations",
+            "Impact of digital currencies on financial inclusion",
+            "Strategies for enhancing user accessibility in finance"
+          ]
+        },
+        {
+          "title": "Interdisciplinary Approaches to Digital Economics",
+          "topics": [
+            "Collaborations between tech and finance sectors",
+            "Understanding consumer behavior in digital environments",
+            "Emerging trends in financial technology research"
+          ]
+        },
+        {
+          "title": "Author guidelines",
+          "topics": [
+            "Original research, not published or under review elsewhere",
+            "Up to 8 pages including abstract, figures, tables and references",
+            "US$20 for each page over 8 pages",
+            "Microsoft Word (.doc, .docx) or PDF",
+            "Correct affiliation for every author and co-author",
+            "The paper is presented by one of its authors or co-authors"
+          ]
+        },
+        {
+          "title": "Presentation formats",
+          "topics": [
+            "Oral: 15 minutes in total, including 5 minutes for questions. A Windows computer with PowerPoint is available"
+          ]
+        },
+        {
+          "title": "Downloads",
+          "topics": [
+            "Sample Paper (DOCX)"
+          ]
+        }
+      ],
+      "tracks_source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
+      "tracks_extraction_status": "extracted_unverified",
+      "tracks_partial": false,
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": true,
+          "submission_deadline": true,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.5,
+        "requires_manual_review": true
+      },
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "auto_field_evidence": {
+        "deadline": {
+          "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Paper Submission Deadline 7 January 2027",
+          "checked_at": "2026-12-28T12:56:20+00:00",
+          "status": "extracted_from_explicit_label"
+        },
+        "start_date": {
+          "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Conference dates 8–9 February 2027",
+          "checked_at": "2026-12-28T12:56:20+00:00",
+          "status": "extracted_from_explicit_label"
+        }
+      },
+      "automatic_completeness": 0.667
+    },
+    {
+      "id": "auto-175b562d168f",
+      "name": "WCSRCIH Tashkent, 8 Feb 2027: World Conference on Social…",
+      "city": "Ташкент",
+      "country": "Узбекистан",
+      "location_status": "inferred_from_organizer_needs_verification",
+      "start_date": "2027-02-09",
+      "end_date": null,
+      "deadline": "2027-01-07",
+      "topic": "Требует уточнения по первоисточнику",
+      "description": "Предварительно обнаружено на официальном сайте или в PDF. Даты, прием работ и направления необходимо проверить по первоисточнику.",
+      "url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Индексация не проверена.",
+      "discovery": "automatic",
+      "review_status": "pending",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null,
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "participation_format": "unknown",
+      "categories": [],
+      "sections": [],
+      "sections_source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
+      "sections_review_status": "not_extracted",
+      "tracks": [
+        {
+          "title": "Cultural Identity and Globalization",
+          "topics": [
+            "Impact of globalization on local cultures",
+            "Cultural hybridity in contemporary societies",
+            "Resilience of indigenous identities in global context"
+          ]
+        },
+        {
+          "title": "Social Research Methodologies",
+          "topics": [
+            "Qualitative approaches in cultural research",
+            "Quantitative studies on identity politics",
+            "Mixed methods for interdisciplinary analysis"
+          ]
+        },
+        {
+          "title": "Humanities and Digital Transformation",
+          "topics": [
+            "Digital humanities in preserving cultural heritage",
+            "Use of AI in cultural studies",
+            "Online platforms for cultural expression"
+          ]
+        },
+        {
+          "title": "Sustainability and Cultural Practices",
+          "topics": [
+            "Cultural traditions promoting environmental sustainability",
+            "Impact of climate change on cultural identities",
+            "Sustainable practices in heritage conservation"
+          ]
+        },
+        {
+          "title": "Inclusion and Marginalized Voices",
+          "topics": [
+            "Representation of minority groups in cultural narratives",
+            "Intersectionality in identity formation",
+            "Challenging stereotypes through inclusive research"
+          ]
+        },
+        {
+          "title": "Policy Implications on Cultural Identity",
+          "topics": [
+            "Cultural policies and societal cohesion",
+            "Impact of immigration on cultural identity policies",
+            "Role of education in fostering cultural understanding"
+          ]
+        },
+        {
+          "title": "Author guidelines",
+          "topics": [
+            "Original research, not published or under review elsewhere",
+            "Up to 8 pages including abstract, figures, tables and references",
+            "US$20 for each page over 8 pages",
+            "Microsoft Word (.doc, .docx) or PDF",
+            "Correct affiliation for every author and co-author",
+            "The paper is presented by one of its authors or co-authors"
+          ]
+        },
+        {
+          "title": "Presentation formats",
+          "topics": [
+            "Oral: 15 minutes in total, including 5 minutes for questions. A Windows computer with PowerPoint is available"
+          ]
+        },
+        {
+          "title": "Downloads",
+          "topics": [
+            "Sample Paper (DOCX)"
+          ]
+        }
+      ],
+      "tracks_source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
+      "tracks_extraction_status": "extracted_unverified",
+      "tracks_partial": false,
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": true,
+          "submission_deadline": true,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.5,
+        "requires_manual_review": true
+      },
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "auto_field_evidence": {
+        "deadline": {
+          "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Paper Submission Deadline 7 January 2027",
+          "checked_at": "2026-12-28T12:56:20+00:00",
+          "status": "extracted_from_explicit_label"
+        },
+        "start_date": {
+          "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Conference dates 8–9 February 2027",
+          "checked_at": "2026-12-28T12:56:20+00:00",
+          "status": "extracted_from_explicit_label"
+        }
+      },
+      "automatic_completeness": 0.667
     },
     {
       "id": "altynsarin-2027",
@@ -240,7 +646,7 @@
           "verification": "source_observed_not_editor_approved"
         }
       },
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.5,
       "country": "Казахстан"
@@ -358,7 +764,7 @@
       "tracks_partial": true,
       "tracks_source_url": "https://dtesi.iitu.edu.kz/new2027/",
       "tracks_extraction_status": "source_excerpt_2027",
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.667,
       "country": "Казахстан"
@@ -457,13 +863,13 @@
           "verification": "source_observed_not_editor_approved"
         }
       },
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "auto_field_evidence": {
         "fee_status": {
           "source_url": "https://decai.almau.edu.kz/",
           "excerpt": "По вопросам публикаций, приема заявок и докладов обращаться в Оргкомитет конференции. Регистрационный взнос в размере 10 000 тенге (20USD) может быть перечислен на расчетный счет Алматы Менеджмент университета:",
-          "checked_at": "2026-12-27T10:16:25+00:00",
+          "checked_at": "2026-12-28T12:56:20+00:00",
           "status": "extracted_from_explicit_fee_label"
         }
       },
@@ -551,7 +957,7 @@
           "verification": "source_observed_not_editor_approved"
         }
       },
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.667,
       "country": "Казахстан"
@@ -719,19 +1125,19 @@
           "verification": "source_observed_not_editor_approved"
         }
       },
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "auto_field_evidence": {
         "deadline": {
           "source_url": "https://www.asianccee.org/",
           "excerpt": "Full-Text Paper Submission 12 February 2027 All important dates",
-          "checked_at": "2026-12-27T10:16:25+00:00",
+          "checked_at": "2026-12-28T12:56:20+00:00",
           "status": "extracted_from_explicit_label"
         },
         "start_date": {
           "source_url": "https://www.asianccee.org/",
           "excerpt": "Conference Dates3–4 May 2027",
-          "checked_at": "2026-12-27T10:16:25+00:00",
+          "checked_at": "2026-12-28T12:56:20+00:00",
           "status": "extracted_from_explicit_label"
         }
       },
@@ -830,7 +1236,7 @@
           "verification": "source_observed_not_editor_approved"
         }
       },
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.667,
       "country": "Казахстан"
@@ -910,7 +1316,7 @@
         }
       },
       "sections_source_url": "https://iness.kz/about-us/",
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.667,
       "country": "Казахстан"
@@ -932,7 +1338,7 @@
       "indexing_note": "Индексация не проверена.",
       "discovery": "automatic",
       "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
       "event_languages": [],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
@@ -962,7 +1368,7 @@
         "requires_manual_review": true
       },
       "tracks": [],
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.333
     },
@@ -983,7 +1389,7 @@
       "indexing_note": "Индексация не проверена.",
       "discovery": "automatic",
       "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
       "event_languages": [],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
@@ -1011,7 +1417,7 @@
         "requires_manual_review": true
       },
       "tracks": [],
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.333
     },
@@ -1032,7 +1438,7 @@
       "indexing_note": "Индексация не проверена.",
       "discovery": "automatic",
       "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
       "event_languages": [],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
@@ -1051,288 +1457,20 @@
         "signals": {
           "official_source": true,
           "event_date": false,
-          "submission_deadline": false,
+          "submission_deadline": true,
           "thematic_sections": false,
           "event_languages": false,
           "fee_documented": false
         },
-        "completeness": 0.167,
+        "completeness": 0.333,
         "requires_manual_review": true
       },
       "tracks": [],
       "deadline_source_url": "https://iastem.org/events/2027-02-08/tashkent-uzbekistan",
       "deadline_verification_status": "extracted_unverified",
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.5
-    },
-    {
-      "id": "auto-19fa1e83f259",
-      "name": "GCCAEESSF Tashkent, 8 Feb 2027: Global Conference on…",
-      "city": "Ташкент",
-      "country": "Узбекистан",
-      "location_status": "inferred_from_organizer_needs_verification",
-      "start_date": "2027-02-09",
-      "end_date": null,
-      "deadline": "2027-01-07",
-      "topic": "Требует уточнения по первоисточнику",
-      "description": "Предварительно обнаружено на официальном сайте или в PDF. Даты, прием работ и направления необходимо проверить по первоисточнику.",
-      "url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация не проверена.",
-      "discovery": "automatic",
-      "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
-      "event_languages": [],
-      "pdf_source_url": null,
-      "pdf_extraction_status": null,
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "categories": [],
-      "sections": [],
-      "sections_source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
-      "sections_review_status": "not_extracted",
-      "tracks": [
-        {
-          "title": "Innovative Engineering Solutions for Climate Adaptation",
-          "topics": [
-            "Designing resilient infrastructure for extreme weather",
-            "Smart materials for adaptive environmental applications",
-            "Case studies on adaptive engineering success stories"
-          ]
-        },
-        {
-          "title": "Sustainable Environmental Systems Integration",
-          "topics": [
-            "Modeling interconnected environmental systems for sustainability",
-            "Strategies for integrating renewable resources effectively",
-            "Evaluating ecosystem services in engineering projects"
-          ]
-        },
-        {
-          "title": "Climate Adaptation in Urban Planning",
-          "topics": [
-            "Urban design strategies for climate resilience",
-            "Impact of green spaces on urban heat reduction",
-            "Community engagement in adaptive urban policies"
-          ]
-        },
-        {
-          "title": "Technologies Supporting Climate Resilience",
-          "topics": [
-            "Role of IoT in monitoring environmental changes",
-            "AI applications for predictive climate modeling",
-            "Emerging technologies for disaster response"
-          ]
-        },
-        {
-          "title": "Social Dimensions of Climate Adaptation",
-          "topics": [
-            "Equity considerations in adaptation strategies",
-            "Public perception of climate risk and adaptation",
-            "Indigenous knowledge integration in environmental planning"
-          ]
-        },
-        {
-          "title": "Author guidelines",
-          "topics": [
-            "Original research, not published or under review elsewhere",
-            "Up to 8 pages including abstract, figures, tables and references",
-            "US$20 for each page over 8 pages",
-            "Microsoft Word (.doc, .docx) or PDF",
-            "Correct affiliation for every author and co-author",
-            "The paper is presented by one of its authors or co-authors"
-          ]
-        },
-        {
-          "title": "Presentation formats",
-          "topics": [
-            "Oral: 15 minutes in total, including 5 minutes for questions. A Windows computer with PowerPoint is available"
-          ]
-        },
-        {
-          "title": "Downloads",
-          "topics": [
-            "Sample Paper (DOCX)"
-          ]
-        }
-      ],
-      "tracks_source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
-      "tracks_extraction_status": "extracted_unverified",
-      "tracks_partial": false,
-      "automatic_evidence": {
-        "signals": {
-          "official_source": true,
-          "event_date": false,
-          "submission_deadline": false,
-          "thematic_sections": false,
-          "event_languages": false,
-          "fee_documented": false
-        },
-        "completeness": 0.167,
-        "requires_manual_review": true
-      },
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
-      "automatic_quality_status": "source_accessible_not_editor_verified",
-      "auto_field_evidence": {
-        "deadline": {
-          "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
-          "excerpt": "Paper Submission Deadline 7 January 2027",
-          "checked_at": "2026-12-27T10:16:25+00:00",
-          "status": "extracted_from_explicit_label"
-        },
-        "start_date": {
-          "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
-          "excerpt": "Conference dates 8–9 February 2027",
-          "checked_at": "2026-12-27T10:16:25+00:00",
-          "status": "extracted_from_explicit_label"
-        }
-      },
-      "automatic_completeness": 0.667
-    },
-    {
-      "id": "auto-8a3e0a5cfa9e",
-      "name": "GCDEBIAFT Tashkent, 8 Feb 2027: Global Conference on…",
-      "city": "Ташкент",
-      "country": "Узбекистан",
-      "location_status": "inferred_from_organizer_needs_verification",
-      "start_date": "2027-02-09",
-      "end_date": null,
-      "deadline": "2027-01-07",
-      "topic": "Требует уточнения по первоисточнику",
-      "description": "Предварительно обнаружено на официальном сайте или в PDF. Даты, прием работ и направления необходимо проверить по первоисточнику.",
-      "url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация не проверена.",
-      "discovery": "automatic",
-      "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
-      "event_languages": [],
-      "pdf_source_url": null,
-      "pdf_extraction_status": null,
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "categories": [],
-      "sections": [],
-      "sections_source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
-      "sections_review_status": "not_extracted",
-      "tracks": [
-        {
-          "title": "AI in Financial Decision-Making",
-          "topics": [
-            "Evaluating AI algorithms for investment strategies",
-            "Impact of AI on risk management practices",
-            "AI-driven personalized financial services"
-          ]
-        },
-        {
-          "title": "Business Intelligence Tools in Finance",
-          "topics": [
-            "Analysis of BI tools for forecasting",
-            "Integration of BI solutions in banking",
-            "Case studies on BI in investment firms"
-          ]
-        },
-        {
-          "title": "Digital Transformation in Banking",
-          "topics": [
-            "Challenges of adopting digital platforms",
-            "Effects on customer engagement and service",
-            "Assessing regulatory implications of digital banking"
-          ]
-        },
-        {
-          "title": "Sustainability in Financial Technologies",
-          "topics": [
-            "Role of fintech in promoting sustainable investments",
-            "Analysis of green finance applications",
-            "Evaluating environmental impact of digital finance"
-          ]
-        },
-        {
-          "title": "Inclusion and Accessibility in Financial Systems",
-          "topics": [
-            "Examining fintech solutions for underbanked populations",
-            "Impact of digital currencies on financial inclusion",
-            "Strategies for enhancing user accessibility in finance"
-          ]
-        },
-        {
-          "title": "Interdisciplinary Approaches to Digital Economics",
-          "topics": [
-            "Collaborations between tech and finance sectors",
-            "Understanding consumer behavior in digital environments",
-            "Emerging trends in financial technology research"
-          ]
-        },
-        {
-          "title": "Author guidelines",
-          "topics": [
-            "Original research, not published or under review elsewhere",
-            "Up to 8 pages including abstract, figures, tables and references",
-            "US$20 for each page over 8 pages",
-            "Microsoft Word (.doc, .docx) or PDF",
-            "Correct affiliation for every author and co-author",
-            "The paper is presented by one of its authors or co-authors"
-          ]
-        },
-        {
-          "title": "Presentation formats",
-          "topics": [
-            "Oral: 15 minutes in total, including 5 minutes for questions. A Windows computer with PowerPoint is available"
-          ]
-        },
-        {
-          "title": "Downloads",
-          "topics": [
-            "Sample Paper (DOCX)"
-          ]
-        }
-      ],
-      "tracks_source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
-      "tracks_extraction_status": "extracted_unverified",
-      "tracks_partial": false,
-      "automatic_evidence": {
-        "signals": {
-          "official_source": true,
-          "event_date": false,
-          "submission_deadline": false,
-          "thematic_sections": false,
-          "event_languages": false,
-          "fee_documented": false
-        },
-        "completeness": 0.167,
-        "requires_manual_review": true
-      },
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
-      "automatic_quality_status": "source_accessible_not_editor_verified",
-      "auto_field_evidence": {
-        "deadline": {
-          "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
-          "excerpt": "Paper Submission Deadline 7 January 2027",
-          "checked_at": "2026-12-27T10:16:25+00:00",
-          "status": "extracted_from_explicit_label"
-        },
-        "start_date": {
-          "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
-          "excerpt": "Conference dates 8–9 February 2027",
-          "checked_at": "2026-12-27T10:16:25+00:00",
-          "status": "extracted_from_explicit_label"
-        }
-      },
-      "automatic_completeness": 0.667
     },
     {
       "id": "auto-f4eee033b20f",
@@ -1351,7 +1489,7 @@
       "indexing_note": "Индексация не проверена.",
       "discovery": "automatic",
       "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
       "event_languages": [],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
@@ -1379,7 +1517,7 @@
         "requires_manual_review": true
       },
       "tracks": [],
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.333
     },
@@ -1400,7 +1538,7 @@
       "indexing_note": "Индексация не проверена.",
       "discovery": "automatic",
       "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
       "event_languages": [],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
@@ -1428,7 +1566,7 @@
         "requires_manual_review": true
       },
       "tracks": [],
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.333
     },
@@ -1449,7 +1587,7 @@
       "indexing_note": "Индексация не проверена.",
       "discovery": "automatic",
       "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
       "event_languages": [],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
@@ -1478,8 +1616,109 @@
       },
       "tracks": [],
       "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
-      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "automatic_quality_status": "source_unreachable",
       "automatic_completeness": 0.333
+    },
+    {
+      "id": "auto-b95bfff2e823",
+      "name": "MaCoSEP 2027 International Scientific Conference to Be Held at BEU | BEU",
+      "city": "Баку",
+      "country": "Азербайджан",
+      "location_status": "inferred_from_source_needs_verification",
+      "start_date": null,
+      "end_date": null,
+      "deadline": null,
+      "topic": "Требует уточнения по CFP",
+      "description": "Автоматически обнаруженное предварительное объявление. Проверьте источник, формат публикации и дедлайн.",
+      "url": "https://www.beu.edu.az/en/media/events/bmu-da-macosep-2027-beynlxalq-elmi-konfrans-kecirilck",
+      "discovery": "automatic_regional",
+      "review_status": "pending",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Индексация конкретного сборника не проверена.",
+      "event_languages": [],
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "participation_format": "unknown",
+      "categories": [],
+      "sections": [],
+      "tracks": [],
+      "sections_review_status": "not_extracted",
+      "deadline_verification_status": "unknown",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "automatic_completeness": 0.333,
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      },
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
+    },
+    {
+      "id": "auto-517f2472eadf",
+      "name": "MaCoSEP 2027 — International Conference on Management and Control in Solving Engineering Problems",
+      "city": "Баку",
+      "country": "Азербайджан",
+      "location_status": "inferred_from_source_needs_verification",
+      "start_date": null,
+      "end_date": null,
+      "deadline": null,
+      "topic": "Требует уточнения по CFP",
+      "description": "Автоматически обнаруженное предварительное объявление. Проверьте источник, формат публикации и дедлайн.",
+      "url": "https://macosep.beu.edu.az/2027",
+      "discovery": "automatic_regional",
+      "review_status": "pending",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Индексация конкретного сборника не проверена.",
+      "event_languages": [],
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "participation_format": "unknown",
+      "categories": [],
+      "sections": [],
+      "tracks": [],
+      "sections_review_status": "not_extracted",
+      "deadline_verification_status": "unknown",
+      "alternate_urls": [
+        "https://macosep.beu.edu.az/2027/speakers/sedat-akleylek"
+      ],
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "automatic_completeness": 0.333,
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": false,
+          "submission_deadline": false,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.167,
+        "requires_manual_review": true
+      },
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "auto-a6fdbff85933",
@@ -1498,7 +1737,7 @@
       "indexing_note": "Индексация не проверена.",
       "discovery": "automatic",
       "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
       "event_languages": [],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
@@ -1526,7 +1765,7 @@
         "requires_manual_review": true
       },
       "tracks": [],
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.333
     },
@@ -1574,7 +1813,7 @@
       "tracks": [],
       "exclude_from_recommendations": true,
       "date_status": "year_unconfirmed",
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.333,
       "country": "Казахстан"
@@ -1596,7 +1835,7 @@
       "indexing_note": "Индексация не проверена.",
       "discovery": "automatic",
       "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
       "event_languages": [],
       "pdf_source_url": null,
       "pdf_extraction_status": null,
@@ -1615,48 +1854,46 @@
         "signals": {
           "official_source": true,
           "event_date": false,
-          "submission_deadline": false,
+          "submission_deadline": true,
           "thematic_sections": false,
           "event_languages": false,
           "fee_documented": false
         },
-        "completeness": 0.167,
+        "completeness": 0.333,
         "requires_manual_review": true
       },
       "tracks": [],
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "auto_field_evidence": {
         "deadline": {
           "source_url": "https://ysu.am/en/conference/1002",
           "excerpt": "Abstract submission opens: 1 March 2027",
-          "checked_at": "2026-12-27T10:16:25+00:00",
+          "checked_at": "2026-12-28T12:56:20+00:00",
           "status": "extracted_from_explicit_label"
         }
       },
       "automatic_completeness": 0.5
     },
     {
-      "id": "auto-175b562d168f",
-      "name": "WCSRCIH Tashkent, 8 Feb 2027: World Conference on Social…",
-      "city": "Ташкент",
+      "id": "auto-8a826d026dae",
+      "name": "XIII. International Academic Studies Congress | ASC XIII 2027",
+      "city": "Самарканд",
       "country": "Узбекистан",
-      "location_status": "inferred_from_organizer_needs_verification",
-      "start_date": "2027-02-09",
+      "location_status": "inferred_from_source_needs_verification",
+      "start_date": null,
       "end_date": null,
-      "deadline": "2027-01-07",
-      "topic": "Требует уточнения по первоисточнику",
-      "description": "Предварительно обнаружено на официальном сайте или в PDF. Даты, прием работ и направления необходимо проверить по первоисточнику.",
-      "url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
+      "deadline": "2027-04-11",
+      "topic": "Требует уточнения по CFP",
+      "description": "Автоматически обнаруженное предварительное объявление. Проверьте источник, формат публикации и дедлайн.",
+      "url": "https://asc.academicstudies.org/en/",
+      "discovery": "automatic_regional",
+      "review_status": "pending",
+      "source_checked_at": "2026-12-28T12:55:22+00:00",
       "indexing": [],
       "indexing_status": "unknown",
-      "indexing_note": "Индексация не проверена.",
-      "discovery": "automatic",
-      "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
+      "indexing_note": "Индексация конкретного сборника не проверена.",
       "event_languages": [],
-      "pdf_source_url": null,
-      "pdf_extraction_status": null,
       "fee_status": "unknown",
       "fee_amount": null,
       "fee_currency": null,
@@ -1666,113 +1903,34 @@
       "participation_format": "unknown",
       "categories": [],
       "sections": [],
-      "sections_source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
+      "tracks": [],
       "sections_review_status": "not_extracted",
-      "tracks": [
-        {
-          "title": "Cultural Identity and Globalization",
-          "topics": [
-            "Impact of globalization on local cultures",
-            "Cultural hybridity in contemporary societies",
-            "Resilience of indigenous identities in global context"
-          ]
-        },
-        {
-          "title": "Social Research Methodologies",
-          "topics": [
-            "Qualitative approaches in cultural research",
-            "Quantitative studies on identity politics",
-            "Mixed methods for interdisciplinary analysis"
-          ]
-        },
-        {
-          "title": "Humanities and Digital Transformation",
-          "topics": [
-            "Digital humanities in preserving cultural heritage",
-            "Use of AI in cultural studies",
-            "Online platforms for cultural expression"
-          ]
-        },
-        {
-          "title": "Sustainability and Cultural Practices",
-          "topics": [
-            "Cultural traditions promoting environmental sustainability",
-            "Impact of climate change on cultural identities",
-            "Sustainable practices in heritage conservation"
-          ]
-        },
-        {
-          "title": "Inclusion and Marginalized Voices",
-          "topics": [
-            "Representation of minority groups in cultural narratives",
-            "Intersectionality in identity formation",
-            "Challenging stereotypes through inclusive research"
-          ]
-        },
-        {
-          "title": "Policy Implications on Cultural Identity",
-          "topics": [
-            "Cultural policies and societal cohesion",
-            "Impact of immigration on cultural identity policies",
-            "Role of education in fostering cultural understanding"
-          ]
-        },
-        {
-          "title": "Author guidelines",
-          "topics": [
-            "Original research, not published or under review elsewhere",
-            "Up to 8 pages including abstract, figures, tables and references",
-            "US$20 for each page over 8 pages",
-            "Microsoft Word (.doc, .docx) or PDF",
-            "Correct affiliation for every author and co-author",
-            "The paper is presented by one of its authors or co-authors"
-          ]
-        },
-        {
-          "title": "Presentation formats",
-          "topics": [
-            "Oral: 15 minutes in total, including 5 minutes for questions. A Windows computer with PowerPoint is available"
-          ]
-        },
-        {
-          "title": "Downloads",
-          "topics": [
-            "Sample Paper (DOCX)"
-          ]
+      "deadline_verification_status": "unknown",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "auto_field_evidence": {
+        "deadline": {
+          "source_url": "https://asc.academicstudies.org/en/",
+          "excerpt": "Abstract Submission Deadline",
+          "checked_at": "2026-12-28T12:56:20+00:00",
+          "status": "extracted_from_explicit_label"
         }
-      ],
-      "tracks_source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
-      "tracks_extraction_status": "extracted_unverified",
-      "tracks_partial": false,
+      },
+      "automatic_completeness": 0.5,
       "automatic_evidence": {
         "signals": {
           "official_source": true,
           "event_date": false,
-          "submission_deadline": false,
+          "submission_deadline": true,
           "thematic_sections": false,
           "event_languages": false,
           "fee_documented": false
         },
-        "completeness": 0.167,
+        "completeness": 0.333,
         "requires_manual_review": true
       },
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
-      "automatic_quality_status": "source_accessible_not_editor_verified",
-      "auto_field_evidence": {
-        "deadline": {
-          "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
-          "excerpt": "Paper Submission Deadline 7 January 2027",
-          "checked_at": "2026-12-27T10:16:25+00:00",
-          "status": "extracted_from_explicit_label"
-        },
-        "start_date": {
-          "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
-          "excerpt": "Conference dates 8–9 February 2027",
-          "checked_at": "2026-12-27T10:16:25+00:00",
-          "status": "extracted_from_explicit_label"
-        }
-      },
-      "automatic_completeness": 0.667
+      "pdf_source_url": null,
+      "pdf_extraction_status": null
     },
     {
       "id": "auto-d237e809a78d",
@@ -1818,140 +1976,24 @@
       "tracks": [],
       "original_discovered_title": "24.12.2026 Хабарландырулар ЯСАУИ ТҮРКОЛОГТАРЫ - 2027 ХАЛЫҚАРАЛЫҚ ҒЫЛЫМИ-ТЕОРИЯЛЫҚ КОНФЕРЕНЦИЯСЫ",
       "source_status": "requires_recheck",
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.333,
       "country": "Казахстан"
-    },
-    {
-      "id": "auto-8a826d026dae",
-      "name": "XIII. International Academic Studies Congress | ASC XIII 2027",
-      "city": "Самарканд",
-      "country": "Узбекистан",
-      "location_status": "inferred_from_source_needs_verification",
-      "start_date": null,
-      "end_date": null,
-      "deadline": "2027-04-11",
-      "topic": "Требует уточнения по CFP",
-      "description": "Автоматически обнаруженное предварительное объявление. Проверьте источник, формат публикации и дедлайн.",
-      "url": "https://asc.academicstudies.org/en/",
-      "discovery": "automatic_regional",
-      "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация конкретного сборника не проверена.",
-      "event_languages": [],
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "categories": [],
-      "sections": [],
-      "tracks": [],
-      "sections_review_status": "not_extracted",
-      "deadline_verification_status": "unknown",
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
-      "automatic_quality_status": "source_accessible_not_editor_verified",
-      "auto_field_evidence": {
-        "deadline": {
-          "source_url": "https://asc.academicstudies.org/en/",
-          "excerpt": "Abstract Submission Deadline",
-          "checked_at": "2026-12-27T10:16:25+00:00",
-          "status": "extracted_from_explicit_label"
-        }
-      },
-      "automatic_completeness": 0.5
-    },
-    {
-      "id": "auto-517f2472eadf",
-      "name": "MaCoSEP 2027 — International Conference on Management and Control in Solving Engineering Problems",
-      "city": "Баку",
-      "country": "Азербайджан",
-      "location_status": "inferred_from_source_needs_verification",
-      "start_date": null,
-      "end_date": null,
-      "deadline": null,
-      "topic": "Требует уточнения по CFP",
-      "description": "Автоматически обнаруженное предварительное объявление. Проверьте источник, формат публикации и дедлайн.",
-      "url": "https://macosep.beu.edu.az/2027",
-      "discovery": "automatic_regional",
-      "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация конкретного сборника не проверена.",
-      "event_languages": [],
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "categories": [],
-      "sections": [],
-      "tracks": [],
-      "sections_review_status": "not_extracted",
-      "deadline_verification_status": "unknown",
-      "alternate_urls": [
-        "https://macosep.beu.edu.az/2027/speakers/sedat-akleylek"
-      ],
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
-      "automatic_quality_status": "source_accessible_not_editor_verified",
-      "automatic_completeness": 0.333
-    },
-    {
-      "id": "auto-b95bfff2e823",
-      "name": "MaCoSEP 2027 International Scientific Conference to Be Held at BEU | BEU",
-      "city": "Баку",
-      "country": "Азербайджан",
-      "location_status": "inferred_from_source_needs_verification",
-      "start_date": null,
-      "end_date": null,
-      "deadline": null,
-      "topic": "Требует уточнения по CFP",
-      "description": "Автоматически обнаруженное предварительное объявление. Проверьте источник, формат публикации и дедлайн.",
-      "url": "https://www.beu.edu.az/en/media/events/bmu-da-macosep-2027-beynlxalq-elmi-konfrans-kecirilck",
-      "discovery": "automatic_regional",
-      "review_status": "pending",
-      "source_checked_at": "2026-12-27T10:15:30+00:00",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация конкретного сборника не проверена.",
-      "event_languages": [],
-      "fee_status": "unknown",
-      "fee_amount": null,
-      "fee_currency": null,
-      "publication_fee_status": "unknown",
-      "publication_fee_amount": null,
-      "publication_fee_currency": null,
-      "participation_format": "unknown",
-      "categories": [],
-      "sections": [],
-      "tracks": [],
-      "sections_review_status": "not_extracted",
-      "deadline_verification_status": "unknown",
-      "last_source_http_check_at": "2026-12-27T10:16:25+00:00",
-      "automatic_quality_status": "source_accessible_not_editor_verified",
-      "automatic_completeness": 0.333
     }
   ],
   "last_run_summary": {
     "seed_sources": 75,
-    "pages_checked_successfully": 150,
-    "pages_failed": 15,
-    "candidate_links": 32,
-    "validated_candidate_pages": 32,
-    "new_candidates_added": 12,
+    "pages_checked_successfully": 140,
+    "pages_failed": 20,
+    "candidate_links": 27,
+    "validated_candidate_pages": 26,
+    "new_candidates_added": 2,
     "total_entries": 25,
     "pdf_files_read": 2,
     "pdf_files_without_text": 0,
     "pdf_files_failed": 1,
-    "sections_enriched": 3,
+    "sections_enriched": 0,
     "sections_total": 4,
     "invalid_sections_removed": 0,
     "separate_sections": 136,

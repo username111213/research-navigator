@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T10:15:30+00:00",
+  "updated_at": "2026-12-28T12:55:22+00:00",
   "items": [
     {
       "id": "deadline-6f862b752222d3fb19",
@@ -36,6 +36,48 @@
       "date": "2027-01-14",
       "date_type": "event_end",
       "source_url": "https://www.ksu.edu.kz/en/conferences/innova-2027/"
+    },
+    {
+      "id": "deadline-a84e6ad4dd687a3855",
+      "conference_id": "auto-19fa1e83f259",
+      "date": "2027-01-07",
+      "date_type": "submission",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "deadline-1f2f20905244c0f027",
+      "conference_id": "auto-19fa1e83f259",
+      "date": "2027-02-09",
+      "date_type": "event_start",
+      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "deadline-1d8238c02fc44f5d9b",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "date": "2027-01-07",
+      "date_type": "submission",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "deadline-2ce88ff4d1537e8088",
+      "conference_id": "auto-8a3e0a5cfa9e",
+      "date": "2027-02-09",
+      "date_type": "event_start",
+      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "deadline-057aee1646cb8e1f68",
+      "conference_id": "auto-175b562d168f",
+      "date": "2027-01-07",
+      "date_type": "submission",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
+    },
+    {
+      "id": "deadline-22eaa09ea70ee8ddd5",
+      "conference_id": "auto-175b562d168f",
+      "date": "2027-02-09",
+      "date_type": "event_start",
+      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
     },
     {
       "id": "deadline-9d6b7b5cd4b862303f",
@@ -171,53 +213,11 @@
       "source_url": "https://iastem.org/events/2027-02-08/tashkent-uzbekistan"
     },
     {
-      "id": "deadline-a84e6ad4dd687a3855",
-      "conference_id": "auto-19fa1e83f259",
-      "date": "2027-01-07",
-      "date_type": "submission",
-      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
-    },
-    {
-      "id": "deadline-1f2f20905244c0f027",
-      "conference_id": "auto-19fa1e83f259",
-      "date": "2027-02-09",
-      "date_type": "event_start",
-      "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027"
-    },
-    {
-      "id": "deadline-1d8238c02fc44f5d9b",
-      "conference_id": "auto-8a3e0a5cfa9e",
-      "date": "2027-01-07",
-      "date_type": "submission",
-      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
-    },
-    {
-      "id": "deadline-2ce88ff4d1537e8088",
-      "conference_id": "auto-8a3e0a5cfa9e",
-      "date": "2027-02-09",
-      "date_type": "event_start",
-      "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027"
-    },
-    {
       "id": "deadline-60175d551c2dff49a1",
       "conference_id": "auto-42c8de6fef63",
       "date": "2027-03-01",
       "date_type": "submission",
       "source_url": "https://ysu.am/en/conference/1002"
-    },
-    {
-      "id": "deadline-057aee1646cb8e1f68",
-      "conference_id": "auto-175b562d168f",
-      "date": "2027-01-07",
-      "date_type": "submission",
-      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
-    },
-    {
-      "id": "deadline-22eaa09ea70ee8ddd5",
-      "conference_id": "auto-175b562d168f",
-      "date": "2027-02-09",
-      "date_type": "event_start",
-      "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027"
     },
     {
       "id": "deadline-b5e72f10a07d3e07eb",

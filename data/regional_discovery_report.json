@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:15:30+00:00",
+  "updated_at": "2026-12-28T12:55:22+00:00",
   "policy": "unverified new candidates; official evidence required",
   "countries": {
     "Казахстан": {
@@ -26,15 +26,15 @@
       "sources_reachable": 12,
       "pages_checked": 31,
       "candidates_found": 12,
-      "existing_scheduled": 5,
-      "candidates_checked": 9,
-      "added": 1,
+      "existing_scheduled": 6,
+      "existing_rechecked": 6,
+      "candidates_checked": 8,
       "candidates_rejected": 8,
-      "existing_rechecked": 5,
-      "deadlines_filled": 1,
       "existing_in_catalog": 6,
       "sources_unavailable": 0,
       "pages_failed": 0,
+      "added": 0,
+      "deadlines_filled": 0,
       "deadline_conflicts": 0
     },
     "Кыргызстан": {
@@ -61,13 +61,13 @@
       "pages_checked": 21,
       "sources_unavailable": 1,
       "candidates_found": 9,
-      "existing_scheduled": 0,
-      "candidates_checked": 9,
-      "added": 3,
+      "existing_scheduled": 2,
+      "existing_rechecked": 2,
+      "candidates_checked": 7,
       "candidates_rejected": 6,
+      "added": 1,
       "existing_in_catalog": 3,
       "pages_failed": 0,
-      "existing_rechecked": 0,
       "deadlines_filled": 0,
       "deadline_conflicts": 0
     },
@@ -174,9 +174,6 @@
   },
   "deadline_conflicts": [],
   "new_candidate_ids": [
-    "auto-8a826d026dae",
-    "auto-517f2472eadf",
-    "auto-b95bfff2e823",
     "auto-87156949f1c6"
   ]
 }
