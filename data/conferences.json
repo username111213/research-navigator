@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:55:22+00:00",
+  "updated_at": "2026-12-30T04:01:32.681Z",
   "conferences": [
     {
       "id": "q-university-economics-2027",
@@ -1807,7 +1807,7 @@
           "event_languages": false,
           "fee_documented": false
         },
-        "completeness": 0.0,
+        "completeness": 0,
         "requires_manual_review": true
       },
       "tracks": [],
@@ -1980,6 +1980,35 @@
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.333,
       "country": "Казахстан"
+    },
+    {
+      "name": "13th ICCDE @ Phuket",
+      "url": "https://www.iccde.org/",
+      "country": "Тайланд",
+      "city": "Пхукет",
+      "topic": "",
+      "description": "",
+      "deadline": "2027-01-10",
+      "start_date": "2027-02-17",
+      "end_date": "2027-02-19",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Индексация не подтверждена",
+      "discovery": "admin",
+      "review_status": "verified_by_admin",
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "event_languages": [
+        "Английский"
+      ],
+      "sections": [],
+      "source_checked_at": "2026-12-30T04:01:31.935Z",
+      "added_at": "2026-12-30T04:01:31.935Z",
+      "id": "13th-iccde-phuket"
     }
   ],
   "last_run_summary": {
