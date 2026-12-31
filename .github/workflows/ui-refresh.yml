@@ -1,0 +1,45 @@
+name: Apply Research Navigator UI refresh v12.8
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rn-ui-refresh
+  cancel-in-progress: false
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Patch existing UI and geography filter
+        run: python scripts/apply_ui_refresh.py
+      - name: Validate JavaScript syntax
+        run: node --check app.js && node --check admin-links.js && node --check admin-extras.js
+      - name: Validate UI links and China support
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          a=Path('app.js').read_text()
+          h=Path('index.html').read_text()
+          assert "'Китай'" in a
+          assert 'const extraCountries=' in a
+          assert 'countryDefs=[...monitoredCountries,...extraCountries]' in a
+          assert 'ui-refresh.css?v=12.8.0' in h
+          assert 'admin-links.js?v=12.8.0' in h
+          assert Path('assets/flags/cn.svg').exists()
+          print('All static checks passed')
+          PY
+      - name: Commit updated UI files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app.js index.html admin-extras.js
+          if ! git diff --cached --quiet; then
+            git commit -m "UI v12.8: dynamic country list and improved navigation"
+            git push
+          fi
