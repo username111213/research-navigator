@@ -59,7 +59,46 @@ get('picture').onchange=async e=>{imageData=null;const file=e.target.files?.[0];
 get('ocr').onclick=async()=>{if(!imageData)return message('Сначала загрузите изображение',true);const b=get('ocr'),st=get('ocrStatus');b.disabled=true;st.textContent='Загружаем распознавание…';try{if(!window.Tesseract){await new Promise((resolve,reject)=>{let script=document.createElement('script');script.src='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';script.onload=resolve;script.onerror=()=>reject(Error('Библиотека OCR недоступна'));document.head.append(script);});}st.textContent='Распознаем текст…';const result=await Tesseract.recognize(imageData,'eng+rus');get('rawText').value=result.data.text;st.textContent='Текст извлечен. Проверьте ошибки OCR.';}catch(e){st.textContent='OCR не выполнен: '+e.message;}finally{b.disabled=false;}};
 get('extract').onclick=()=>{const t=get('rawText').value.trim();if(!t)return message('Сначала вставьте или распознайте текст',true);const lines=t.split(/\n+/).map(s=>s.trim()).filter(Boolean);const names=lines.filter(s=>s.length>18&&/conference|symposium|конференц|congress/i.test(s));if(names.length&&!get('name').value)get('name').value=names[0].slice(0,240);const u=t.match(/https?:\/\/[^\s<>"']+/i);if(u&&!get('official').value)get('official').value=u[0];const topics=lines.filter(s=>/machine learning|deep learning|natural language|computer vision|data mining|cybersecurity|искусственн|машинн|лингвистик/i.test(s)).slice(0,12);if(topics.length&&!get('topic').value)get('topic').value=topics.join(', ').slice(0,600);const d=t.match(/(?:submission deadline|abstract deadline|paper deadline|дедлайн|прием статей)[^\n:]*[:\s]+(\d{1,2})[.\/ -](\d{1,2})[.\/ -](20\d\d)/i);if(d&&!get('deadline').value)get('deadline').value=d[3]+'-'+d[2].padStart(2,'0')+'-'+d[1].padStart(2,'0');message('Поля заполнены предварительно. Уточните все сведения по официальному сайту.');};
 const fields={name:'name',country:'country',city:'city',url:'official',deadline:'deadline',start_date:'start',end_date:'end',languages:'languages',topic:'topic',description:'description',sections:'sections'};
-get('publish').onsubmit=async(ev)=>{ev.preventDefault();clearMessage();const v={};for(const [key,id] of Object.entries(fields))v[key]=get(id).value.trim();v.image_data=imageData||null;v.image_url=imageData?'':remoteImageURL;v.issue_number=issueNumber;const duplicates='\nПроверили первоисточник, дедлайн, наличие дублей и право использования изображения?';if(!confirm('Опубликовать «'+v.name+'» в общедоступном каталоге?'+duplicates))return;const btn=get('publishButton');btn.disabled=true;try{const out=await api('/api/admin/publish','POST',v);message('Опубликовано: '+out.name+'. Карточка появится после обновления GitHub Pages.');issueNumber=null;HTMLFormElement.prototype.reset.call(get('publish'));imageData=null;remoteImageURL='';get('remotePreview').hidden=true;get('localPreview').hidden=true;get('picture').value='';await loadIssues();}catch(e){message('Публикация не завершена: '+e.message,true);}finally{btn.disabled=false;}};
-get('reset').onclick=()=>{HTMLFormElement.prototype.reset.call(get('publish'));issueNumber=null;imageData=null;remoteImageURL='';get('source').value='';get('rawText').value='';get('picture').value='';get('remotePreview').hidden=true;get('localPreview').hidden=true;clearMessage();};
+
+const mergePanel=get('mergePanel'), mergeRows=get('mergeRows');
+let mergeContext=null;
+const formatDiff=v=>v==null||v===''?'—':typeof v==='object'?JSON.stringify(v,null,2):String(v);
+function closeMerge(){mergeContext=null;mergePanel.hidden=true;mergeRows.replaceChildren();}
+function renderMerge(data,payload){
+ closeMerge();mergeContext={data,payload};mergePanel.hidden=false;
+ get('mergeExisting').textContent=data.name+' · ID: '+data.id;
+ get('mergeProtected').checked=false;
+ const table=document.createElement('table');table.className='mergeTable';
+ const head=document.createElement('tr');for(const txt of ['Выбрать','Поле','Сейчас','Предлагается']){const th=document.createElement('th');th.textContent=txt;head.append(th);}table.append(head);
+ for(const d of data.diffs){const tr=document.createElement('tr');const select=document.createElement('td');const checkbox=document.createElement('input');checkbox.type='checkbox';checkbox.dataset.field=d.key;checkbox.checked=d.kind==='fill'||d.kind==='append';select.append(checkbox);const c1=document.createElement('td');c1.textContent=d.label+(d.protected?' · заполнено':'');const old=document.createElement('td');old.textContent=formatDiff(d.old);const fresh=document.createElement('td');fresh.textContent=formatDiff(d.newValue);tr.append(select,c1,old,fresh);table.append(tr);}
+ mergeRows.append(table);mergePanel.scrollIntoView({behavior:'smooth',block:'center'});
+ message('Найдена существующая конференция. Просмотрите различия, отметьте поля и подтвердите обновление.');
+}
+get('mergeCancel').onclick=()=>{closeMerge();message('Изменения отменены. Данные каталога не затронуты.');};
+get('mergeApply').onclick=async()=>{
+ if(!mergeContext)return;
+ const selected=[...mergeRows.querySelectorAll('input[type=checkbox]:checked')].map(el=>el.dataset.field);
+ if(!selected.length)return message('Выберите хотя бы одно поле',true);
+ const changingProtected=mergeContext.data.diffs.some(d=>selected.includes(d.key)&&d.protected);
+ if(changingProtected&&!get('mergeProtected').checked)return message('Подтвердите замену уже заполненных полей',true);
+ if(!confirm('Обновить '+selected.length+' поле(й) существующей конференции? Ее ID и остальные сведения сохранятся.'))return;
+ const button=get('mergeApply');button.disabled=true;
+ try{const result=await api('/api/admin/merge-commit','POST',{...mergeContext.payload,revision:mergeContext.data.revision,existing_id:mergeContext.data.id,selected,confirm_verified_overwrite:changingProtected&&get('mergeProtected').checked});
+ closeMerge();message('Обновлена существующая конференция «'+result.name+'». Изменено полей: '+result.count+'. Дубликат не создан.');}
+ catch(e){message('Обновление не выполнено: '+e.message,true);}
+ finally{button.disabled=false;}
+};
+get('publish').onsubmit=async(ev)=>{
+ ev.preventDefault();clearMessage();closeMerge();const v={};for(const [key,id] of Object.entries(fields))v[key]=get(id).value.trim();
+ v.image_data=imageData||null;v.image_url=imageData?'':remoteImageURL;v.issue_number=issueNumber;
+ const btn=get('publishButton');btn.disabled=true;
+ try{const preview=await api('/api/admin/merge-preview','POST',v);
+  if(preview.exists){renderMerge(preview,v);return;}
+  if(!confirm('Совпадений нет. Создать новую конференцию «'+v.name+'»? Проверьте данные и права на изображение.'))return;
+  const out=await api('/api/admin/publish','POST',v);
+  message('Опубликована новая конференция: '+out.name+'.');issueNumber=null;HTMLFormElement.prototype.reset.call(get('publish'));imageData=null;remoteImageURL='';get('remotePreview').hidden=true;get('localPreview').hidden=true;await loadIssues();
+ }catch(e){message('Публикация не завершена: '+e.message,true);}finally{btn.disabled=false;}
+};
+get('reset').onclick=()=>{closeMerge();HTMLFormElement.prototype.reset.call(get('publish'));issueNumber=null;imageData=null;remoteImageURL='';get('source').value='';get('rawText').value='';get('picture').value='';get('remotePreview').hidden=true;get('localPreview').hidden=true;clearMessage();};
 verify();
 })();
