@@ -29,7 +29,7 @@ fetch('data/conferences.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(
 const entries=data.conferences||[];const images=new Map(entries.filter(c=>c.name&&validImg(c.image_url)).map(c=>[String(c.name).trim().toLowerCase(),c.image_url]));
 const attach=()=>{for(const card of container.children){if(card.querySelector('.rn-conference-image'))continue;const heading=card.querySelector('h2,h3,h4,.card-title');if(!heading)continue;const url=images.get(heading.textContent.trim().toLowerCase());if(!url)continue;const img=document.createElement('img');img.className='rn-conference-image';img.src=url;img.loading='lazy';img.alt='Официальное изображение или баннер конференции';card.insertBefore(img,card.firstChild);}};
 attach();new MutationObserver(attach).observe(container,{childList:true});
-const others=entries.filter(c=>c.discovery==='admin'&&c.country&&!REGIONAL.has(c.country)&&c.country!=='Россия');
+const others=[]; // All countries now appear in the ordinary catalog with the same filters.
 if(!others.length)return;extra.hidden=false;
 for(const c of others){const card=document.createElement('article');card.className='rn-extra-card';if(validImg(c.image_url)){const img=document.createElement('img');img.className='rn-conference-image';img.src=c.image_url;img.loading='lazy';img.alt='Изображение конференции';card.append(img);}card.append(make('h4',c.name),make('p',[c.country,c.city].filter(Boolean).join(' · ')),make('p','Дата: '+format(c.start_date)+' · Дедлайн: '+format(c.deadline)),make('p',c.topic||'Тематика уточняется'));
 try{const u=new URL(c.url);if(u.protocol==='https:'){const a=make('a','Официальный сайт ↗');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';card.append(a);}}catch{}list.append(card);}

@@ -25,9 +25,11 @@ function favorite(id){if(state.favs.has(id))state.favs.delete(id);else state.fav
 function sectionsOf(id){return state.sections.filter(s=>s.conference_id===id);}
 function tracksOf(c){return Array.isArray(c.tracks)?c.tracks.filter(t=>t&&t.title&&Array.isArray(t.topics)&&t.topics.length):[];}
 function cleanCity(s){return String(s||'Не указан').trim().replace(/\s+/g,' ');}
-const countryDefs=[['Казахстан','kz'],['Узбекистан','uz'],['Кыргызстан','kg'],['Азербайджан','az'],['Армения','am'],['Таджикистан','tj'],['Туркменистан','tm']];
+/* RN-v12.8 dynamic geography */
+let countryDefs=[['Казахстан','kz'],['Узбекистан','uz'],['Кыргызстан','kg'],['Азербайджан','az'],['Армения','am'],['Таджикистан','tj'],['Туркменистан','tm']];
+const monitoredCountries=countryDefs.slice();
 const cityToCountry={"алматы":"Казахстан","астана":"Казахстан","шымкент":"Казахстан","туркестан":"Казахстан","костанай":"Казахстан","павлодар":"Казахстан","караганда":"Казахстан","семей":"Казахстан","атырау":"Казахстан","тараз":"Казахстан","каскелен":"Казахстан","талдыкорган":"Казахстан","уральск":"Казахстан","петропавловск":"Казахстан","ташкент":"Узбекистан","tashkent":"Узбекистан","самарканд":"Узбекистан","samarkand":"Узбекистан","бухара":"Узбекистан","бишкек":"Кыргызстан","bishkek":"Кыргызстан","ош":"Кыргызстан","баку":"Азербайджан","baku":"Азербайджан","гянджа":"Азербайджан","ереван":"Армения","yerevan":"Армения","гюмри":"Армения","душанбе":"Таджикистан","dushanbe":"Таджикистан","худжанд":"Таджикистан","ашхабад":"Туркменистан","ashgabat":"Туркменистан","ashkhabad":"Туркменистан","москва":"Россия","moscow":"Россия","санкт петербург":"Россия","saint petersburg":"Россия"};
-const normCountry=s=>{const val=norm(s);const found=countryDefs.find(([name])=>norm(name)===val);if(found)return found[0];const alias={kazakhstan:'Казахстан',uzbekistan:'Узбекистан',kyrgyzstan:'Кыргызстан',azerbaijan:'Азербайджан',armenia:'Армения',tajikistan:'Таджикистан',turkmenistan:'Туркменистан',russia:'Россия',россия:'Россия'};return alias[val]||'';};
+const normCountry=s=>{const val=norm(s);const found=countryDefs.find(([name])=>norm(name)===val);if(found)return found[0];if(['china','китай','prc','中国','кнр'].includes(val))return 'Китай';const alias={kazakhstan:'Казахстан',uzbekistan:'Узбекистан',kyrgyzstan:'Кыргызстан',azerbaijan:'Азербайджан',armenia:'Армения',tajikistan:'Таджикистан',turkmenistan:'Туркменистан',russia:'Россия',россия:'Россия'};return alias[val]||(String(s||'').trim()&&!['не указана','unknown','n/a','null'].includes(val)?String(s).trim():'');};
 function countryOf(c){return normCountry(c.country)||cityToCountry[norm(cleanCity(c.city))]||'Не указана';}
 function selectedCountries(){return new Set([...document.querySelectorAll('.country-option input:checked')].map(x=>x.value));}
 function countryMatches(c){return selectedCountries().has(countryOf(c));}
@@ -35,6 +37,14 @@ function updateGeoSelection(){refreshCities();renderCatalog();updateCountryLabel
 function setCountriesSelection(predicate){document.querySelectorAll('.country-option input').forEach(input=>{input.checked=predicate(input.value);});updateGeoSelection();}
 function refreshCountryFilter(){
  const el=$('countryOptions'), previous=selectedCountries(), first=el.children.length===0;
+// Find countries in published records, not only in the monitored regional list.
+const found=new Set(state.conferences.map(countryOf).filter(c=>c&&c!=='Не указана'&&c!=='Россия'));
+const extraCountries=[...found].filter(c=>!monitoredCountries.some(([name])=>name===c)).sort((a,b)=>a.localeCompare(b,'ru')).map(c=>[c,c==='Китай'?'cn':'']);
+countryDefs=[...monitoredCountries,...extraCountries];
+// Also synchronize the country selector in the AI search form.
+const paper=$('paperCountry');
+if(paper){const selected=paper.value;paper.replaceChildren(new Option('Все страны',''));for(const [name] of countryDefs)paper.append(new Option(name,name));paper.value=[...paper.options].some(o=>o.value===selected)?selected:'';}
+
  el.replaceChildren();
  const toolbar=document.createElement('div');toolbar.className='country-options-toolbar';
  const selectAll=document.createElement('button');selectAll.type='button';selectAll.textContent='Выбрать все';selectAll.className='geo-small-button';
@@ -46,14 +56,17 @@ function refreshCountryFilter(){
   const n=state.conferences.filter(c=>countryOf(c)===country).length;
   const label=document.createElement('label');label.className='country-option';
   const input=document.createElement('input');input.type='checkbox';input.value=country;input.checked=first||previous.has(country);
-  const flag=document.createElement('img');flag.src=`assets/flags/${code}.svg`;flag.alt='';flag.className='country-flag';flag.width=24;flag.height=16;flag.loading='lazy';
+  let flag;
+if(code){flag=document.createElement('img');flag.src=`assets/flags/${code}.svg`;flag.alt='';flag.className='country-flag';flag.width=24;flag.height=16;flag.loading='lazy';}
+else{flag=document.createElement('span');flag.textContent='🌐';flag.className='country-flag-fallback';flag.setAttribute('aria-hidden','true');}
+
   const span=document.createElement('span');span.textContent=`${country} (${n})`;
   label.append(input,flag,span);el.append(label);
   input.addEventListener('change',updateGeoSelection);
  }
  updateCountryLabel();
 }
-function updateCountryLabel(){const selected=selectedCountries();$('countrySelected').textContent=selected.size===countryDefs.length?'Все 7 стран':selected.size?`Выбрано стран: ${selected.size}`:'Страны не выбраны';}
+function updateCountryLabel(){const selected=selectedCountries();$('countrySelected').textContent=selected.size===countryDefs.length?`Все ${countryDefs.length} стран`:selected.size?`Выбрано стран: ${selected.size}`:'Страны не выбраны';}
 function refreshCities(){const sel=$('catalogCity'), old=sel.value, grouped=new Map(), selected=selectedCountries();for(const c of state.conferences){if(!selected.has(countryOf(c)))continue;const city=cleanCity(c.city),key=norm(city);if(grouped.has(key))grouped.get(key).count++;else grouped.set(key,{city,count:1,key});}sel.replaceChildren(new Option(`Все города (${[...grouped.values()].reduce((a,x)=>a+x.count,0)})`,''));for(const x of [...grouped.values()].sort((a,b)=>a.city.localeCompare(b.city,'ru'))){sel.append(new Option(`${x.city} (${x.count})`,x.key));}sel.value=[...sel.options].some(o=>o.value===old)?old:'';}
 
 function fillCities(){refreshCountryFilter();refreshCities();}
