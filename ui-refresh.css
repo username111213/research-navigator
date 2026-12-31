@@ -1,0 +1,18 @@
+/* Research Navigator v12.8: retain navy and blue, add muted burnt orange accent. */
+:root{--rn-orange:#bf572b;--rn-orange-dark:#964020;--rn-orange-pale:#fff5ef;--rn-focus:#0b76a6}
+.rn-community-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:20px 0 18px;padding:0}
+.rn-community-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:11px 19px;border-radius:10px;font:700 14px/1.2 system-ui,-apple-system,'Segoe UI',sans-serif;text-decoration:none!important;transition:background-color .16s,box-shadow .16s,transform .16s;border:1px solid transparent}
+.rn-community-btn-primary{color:#fff!important;background:var(--rn-orange);box-shadow:0 3px 12px rgba(143,68,34,.15)}
+.rn-community-btn-primary:hover{color:#fff;background:var(--rn-orange-dark);transform:translateY(-1px)}
+.rn-community-btn-admin{color:#194965!important;background:#fff;border-color:#b9cbd6}
+.rn-community-btn-admin:hover{background:#f0f7fb;border-color:#5c98b8}
+.rn-community-btn:focus-visible{outline:3px solid var(--rn-focus);outline-offset:3px}
+.rn-action-symbol{display:inline-grid;place-items:center;width:23px;height:23px;font-size:18px;line-height:1;font-weight:700}
+/* Distinguish primary interactions without turning the whole page orange. */
+.overview .metric:nth-child(3){border-top:3px solid var(--rn-orange)}
+.card .badges .badge.warn{background:var(--rn-orange-pale);color:#874322;border-color:#f0d4c4}
+.country-flag-fallback{width:24px;display:inline-block;text-align:center;flex:none}
+.country-option:has(input:checked){background:#edf5fa}
+.country-option input{accent-color:#16759c}
+@media(max-width:600px){.rn-community-actions{display:grid;grid-template-columns:1fr;gap:9px}.rn-community-btn{width:100%;justify-content:center;min-height:48px}}
+@media(prefers-reduced-motion:reduce){.rn-community-btn{transition:none}.rn-community-btn:hover{transform:none}}
