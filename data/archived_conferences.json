@@ -1,0 +1,219 @@
+{
+  "conferences": [
+    {
+      "id": "q-university-economics-2027",
+      "name": "Актуальные проблемы науки и образования в области экономических наук — 2027",
+      "city": "Алматы",
+      "start_date": "2027-01-11",
+      "end_date": null,
+      "deadline": "2026-12-28",
+      "topic": "Экономика, бизнес, управление, финансы, цифровая трансформация, образование",
+      "description": "Международная научно-практическая конференция Q University, посвященная экономическим наукам.",
+      "url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Сведения о Scopus/WoS не подтверждены.",
+      "discovery": "manual",
+      "source_checked_at": null,
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "participation_format": "hybrid",
+      "categories": [
+        "social"
+      ],
+      "review_status": "pending",
+      "event_languages": [
+        "Русский",
+        "Казахский",
+        "Английский"
+      ],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null,
+      "sections": [
+        "Секция 1. Современные тенденции развития экономической науки и национальной экономики",
+        "Секция 2. Цифровая трансформация экономики и искусственный интеллект",
+        "Секция 3. Финансы, учет, аудит и управление устойчивым развитием бизнеса",
+        "Секция 4. Современные проблемы экономического образования и подготовки кадров"
+      ],
+      "sections_source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+      "sections_review_status": "extracted_unverified",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": true,
+          "submission_deadline": true,
+          "thematic_sections": true,
+          "event_languages": true,
+          "fee_documented": false
+        },
+        "completeness": 0.833,
+        "requires_manual_review": true
+      },
+      "tracks": [],
+      "verified_field_sources": {
+        "participation_format": {
+          "url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+          "checked_at": "2026-12-26",
+          "basis": "Формат и три рабочих языка указаны организатором",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "event_languages": {
+          "url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+          "checked_at": "2026-12-26",
+          "basis": "Формат и три рабочих языка указаны организатором",
+          "verification": "source_observed_not_editor_approved"
+        }
+      },
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "auto_field_evidence": {
+        "event_languages": {
+          "source_url": "https://q-university.edu.kz/ru/about/news/events/conference-90th-anniversary-chelekbay-2027",
+          "excerpt": "Рабочие языки конференции: казахский, русский, английский.",
+          "checked_at": "2026-12-28T12:56:20+00:00",
+          "status": "extracted_from_explicit_label"
+        }
+      },
+      "automatic_completeness": 0.833,
+      "country": "Казахстан",
+      "lifecycle_status": "archived_deadline_passed",
+      "archive_meta": {
+        "reason": "submission_deadline_passed",
+        "deadline_at_archive": "2026-12-28",
+        "archived_on": "2026-12-31",
+        "timezone": "Asia/Almaty"
+      }
+    },
+    {
+      "id": "dtesi-2027",
+      "name": "DTESI 2027 — 11th International Conference on Digital Technologies in Education, Science and Industry",
+      "city": "Алматы",
+      "start_date": "2027-02-24",
+      "end_date": "2027-02-25",
+      "deadline": "2026-11-30",
+      "topic": "Компьютерные науки, объяснимый и надежный ИИ, робототехника, обработка сигналов, инженерный менеджмент, цифровые технологии",
+      "description": "Международная конференция МУИТ (IITU), формат гибридный. Даты и крайний срок подачи следует сверять с официальной страницей.",
+      "url": "https://dtesi.iitu.edu.kz/new2027/",
+      "indexing": [],
+      "indexing_status": "unknown",
+      "indexing_note": "Индексация материалов DTESI 2027 не подтверждена этим каталогом.",
+      "discovery": "manual",
+      "source_checked_at": null,
+      "fee_status": "unknown",
+      "fee_amount": null,
+      "fee_currency": null,
+      "publication_fee_status": "unknown",
+      "publication_fee_amount": null,
+      "publication_fee_currency": null,
+      "participation_format": "hybrid",
+      "categories": [
+        "it",
+        "ai",
+        "engineering"
+      ],
+      "review_status": "pending",
+      "event_languages": [],
+      "pdf_source_url": null,
+      "pdf_extraction_status": null,
+      "sections": [],
+      "sections_review_status": "not_extracted",
+      "automatic_evidence": {
+        "signals": {
+          "official_source": true,
+          "event_date": true,
+          "submission_deadline": true,
+          "thematic_sections": false,
+          "event_languages": false,
+          "fee_documented": false
+        },
+        "completeness": 0.5,
+        "requires_manual_review": true
+      },
+      "tracks": [
+        {
+          "title": "Computational Intelligence",
+          "topics": [
+            "Machine Learning, Deep Learning",
+            "Natural Language Processing, Large Language Models"
+          ]
+        },
+        {
+          "title": "Computer Science and Communications",
+          "topics": [
+            "Operating Systems, Software Systems, and Cloud Computing",
+            "Wireless and Wired Communications"
+          ]
+        },
+        {
+          "title": "Robotics and Automation",
+          "topics": [
+            "Autonomous Robots and Intelligent Systems",
+            "Embedded and Edge AI for Robotics"
+          ]
+        },
+        {
+          "title": "Educational Technology",
+          "topics": [
+            "Learning Technologies and Digital Education",
+            "Assessment and Learning Analytics"
+          ]
+        }
+      ],
+      "verified_field_sources": {
+        "start_date": {
+          "url": "https://dtesi.iitu.edu.kz/new2027/author",
+          "checked_at": "2026-12-26",
+          "basis": "Условия для авторов и даты на сайте МУИТ",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "end_date": {
+          "url": "https://dtesi.iitu.edu.kz/new2027/author",
+          "checked_at": "2026-12-26",
+          "basis": "Условия для авторов и даты на сайте МУИТ",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "deadline": {
+          "url": "https://dtesi.iitu.edu.kz/new2027/author",
+          "checked_at": "2026-12-26",
+          "basis": "Условия для авторов и даты на сайте МУИТ",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "participation_format": {
+          "url": "https://dtesi.iitu.edu.kz/new2027/author",
+          "checked_at": "2026-12-26",
+          "basis": "Условия для авторов и даты на сайте МУИТ",
+          "verification": "source_observed_not_editor_approved"
+        },
+        "submission_languages": {
+          "url": "https://dtesi.iitu.edu.kz/new2027/author",
+          "checked_at": "2026-12-26",
+          "basis": "Язык рукописей: English only; язык заседаний не выводится из этого требования",
+          "verification": "source_observed_not_editor_approved"
+        }
+      },
+      "submission_languages": [
+        "Английский"
+      ],
+      "tracks_partial": true,
+      "tracks_source_url": "https://dtesi.iitu.edu.kz/new2027/",
+      "tracks_extraction_status": "source_excerpt_2027",
+      "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
+      "automatic_quality_status": "source_accessible_not_editor_verified",
+      "automatic_completeness": 0.667,
+      "country": "Казахстан",
+      "lifecycle_status": "archived_deadline_passed",
+      "archive_meta": {
+        "reason": "submission_deadline_passed",
+        "deadline_at_archive": "2026-11-30",
+        "archived_on": "2026-12-31",
+        "timezone": "Asia/Almaty"
+      }
+    }
+  ],
+  "updated_at": "2026-12-31T09:15:35.996231+05:00",
+  "note": "Архив публикационных дедлайнов. Не удалять: записи могут быть восстановлены."
+}
