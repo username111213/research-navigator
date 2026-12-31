@@ -7,29 +7,36 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: research-navigator-seo
+  cancel-in-progress: false
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Check out latest main
+        uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Generate conference pages and sitemap
-        run: |
-          if [ -f scripts/generate_seo.py ]; then
-            python scripts/generate_seo.py
-          else
-            echo 'SEO generator is not installed; skipping.'
-          fi
-      - name: Commit generated pages
+      - name: Generate SEO pages and sitemap
+        run: python scripts/generate_seo.py
+      - name: Generate active internal link index
+        run: python scripts/seo_page_index.py
+      - name: Patch canonical frontend links
+        run: python scripts/seo_patch_links.py
+      - name: Validate URL consistency
+        run: python scripts/seo_consistency.py
+      - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add conferences sitemap.xml 2>/dev/null || true
+          git add conferences/ sitemap.xml seo-pages.json app.js index.html
           if ! git diff --cached --quiet; then
-            git commit -m "Update SEO pages after admin publication"
-            git push
+            git commit -m "SEO: refresh canonical conference pages"
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
