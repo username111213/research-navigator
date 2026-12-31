@@ -10,9 +10,12 @@
       "topic": "Методология исследований, преподавание, ИИ в образовании, обновление учебных программ",
       "description": "Конференция Костанайского регионального университета; прием статей до 10 января 2027.",
       "url": "https://www.ksu.edu.kz/en/conferences/innova-2027/",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Заявлены электронные материалы конференции; индексация не подтверждена.",
+      "indexing": [
+        "scopus",
+        "wos"
+      ],
+      "indexing_status": "claimed",
+      "indexing_note": "Индексация заявлена организатором; индексация материалов данного выпуска независимо не подтверждена.",
       "discovery": "manual",
       "source_checked_at": null,
       "fee_status": "unknown",
@@ -94,7 +97,110 @@
         }
       },
       "automatic_completeness": 0.833,
-      "country": "Казахстан"
+      "country": "Казахстан",
+      "indexing_evidence": [
+        {
+          "database": "scopus",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/missiya-celi-strategiya-razvitiya/",
+          "excerpt": "Research publications indexed in Scopus",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/missiya-celi-strategiya-razvitiya/",
+          "excerpt": "Materials of scientific conferences Research publications indexed in Scopus Research publications indexed in Web of Science",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/missiya-celi-strategiya-razvitiya/",
+          "excerpt": "Research publications indexed in Scopus Research publications indexed in Web of Science Best University Lecturer competition",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/missiya-celi-strategiya-razvitiya/",
+          "excerpt": "Research publications indexed in Web of Science",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/istoriya-universiteta/",
+          "excerpt": "Research publications indexed in Scopus",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/istoriya-universiteta/",
+          "excerpt": "Materials of scientific conferences Research publications indexed in Scopus Research publications indexed in Web of Science",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/istoriya-universiteta/",
+          "excerpt": "Research publications indexed in Scopus Research publications indexed in Web of Science Best University Lecturer competition",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/istoriya-universiteta/",
+          "excerpt": "Research publications indexed in Web of Science",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/history/",
+          "excerpt": "Research publications indexed in Scopus",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/history/",
+          "excerpt": "Materials of scientific conferences Research publications indexed in Scopus Research publications indexed in Web of Science",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/history/",
+          "excerpt": "Research publications indexed in Scopus Research publications indexed in Web of Science Best University Lecturer competition",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.ksu.edu.kz/en/about/history/",
+          "excerpt": "Research publications indexed in Web of Science",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        }
+      ],
+      "publication_routes": {
+        "scopus": "claimed",
+        "wos": "claimed"
+      },
+      "indexing_audited_at": "2026-12-31T05:05:46+00:00"
     },
     {
       "id": "auto-19fa1e83f259",
@@ -224,7 +330,86 @@
           "status": "extracted_from_explicit_label"
         }
       },
-      "automatic_completeness": 0.667
+      "automatic_completeness": 0.667,
+      "indexing_evidence": [
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Selected papers can be considered for international journals with an ISSN, including Scopus and Web of Science indexed journals, subject to each journal's review, scope and fees. Contact the conference coordinator for journal options.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Selected papers can be considered for international journals with an ISSN, including Scopus and Web of Science indexed journals, subject to each journal's review, scope and fees. Contact the conference coordinator for journal options.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/conferences/global-conference-on-climate-adaptation-engineering-environmental-systems-and-sustainable-futures-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Will my paper be published in a Scopus-indexed journal?",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "Universal Journal of Educational Research (Scopus indexed)",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "International Journal of Management and Applied Science (IJMAS) Universal Journal of Educational Research (Scopus indexed) Scopus and Web of Science Journals",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "Universal Journal of Educational Research (Scopus indexed) Scopus and Web of Science Journals For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "Universal Journal of Educational Research (Scopus indexed) Scopus and Web of Science Journals For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        }
+      ],
+      "publication_routes": {
+        "scopus": "partner_journal",
+        "wos": "partner_journal"
+      },
+      "indexing_audited_at": "2026-12-31T05:05:46+00:00"
     },
     {
       "id": "auto-8a3e0a5cfa9e",
@@ -362,7 +547,86 @@
           "status": "extracted_from_explicit_label"
         }
       },
-      "automatic_completeness": 0.667
+      "automatic_completeness": 0.667,
+      "indexing_evidence": [
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Selected papers can be considered for international journals with an ISSN, including Scopus and Web of Science indexed journals, subject to each journal's review, scope and fees. Contact the conference coordinator for journal options.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Selected papers can be considered for international journals with an ISSN, including Scopus and Web of Science indexed journals, subject to each journal's review, scope and fees. Contact the conference coordinator for journal options.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/conferences/global-conference-on-digital-economics-business-intelligence-and-ai-financial-technologies-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Will my paper be published in a Scopus-indexed journal?",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "Universal Journal of Educational Research (Scopus indexed)",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "International Journal of Management and Applied Science (IJMAS) Universal Journal of Educational Research (Scopus indexed) Scopus and Web of Science Journals",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "Universal Journal of Educational Research (Scopus indexed) Scopus and Web of Science Journals For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "Universal Journal of Educational Research (Scopus indexed) Scopus and Web of Science Journals For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        }
+      ],
+      "publication_routes": {
+        "scopus": "partner_journal",
+        "wos": "partner_journal"
+      },
+      "indexing_audited_at": "2026-12-31T05:05:46+00:00"
     },
     {
       "id": "auto-175b562d168f",
@@ -500,7 +764,86 @@
           "status": "extracted_from_explicit_label"
         }
       },
-      "automatic_completeness": 0.667
+      "automatic_completeness": 0.667,
+      "indexing_evidence": [
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Selected papers can be considered for international journals with an ISSN, including Scopus and Web of Science indexed journals, subject to each journal's review, scope and fees. Contact the conference coordinator for journal options.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Selected papers can be considered for international journals with an ISSN, including Scopus and Web of Science indexed journals, subject to each journal's review, scope and fees. Contact the conference coordinator for journal options.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/conferences/world-conference-on-social-research-cultural-identity-and-humanities-tashkent-uzbekistan-8th-february-2027",
+          "excerpt": "Will my paper be published in a Scopus-indexed journal?",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "Universal Journal of Educational Research (Scopus indexed)",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "International Journal of Management and Applied Science (IJMAS) Universal Journal of Educational Research (Scopus indexed) Scopus and Web of Science Journals",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "Universal Journal of Educational Research (Scopus indexed) Scopus and Web of Science Journals For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "Universal Journal of Educational Research (Scopus indexed) Scopus and Web of Science Journals For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://iastem.org/journal-publication",
+          "excerpt": "For Scopus or Web of Science indexed journals, contact the conference coordinator at",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        }
+      ],
+      "publication_routes": {
+        "scopus": "partner_journal",
+        "wos": "partner_journal"
+      },
+      "indexing_audited_at": "2026-12-31T05:05:46+00:00"
     },
     {
       "id": "altynsarin-2027",
@@ -772,9 +1115,12 @@
       "topic": "Компьютерные науки, электротехника, искусственный интеллект, инженерия",
       "description": "3–4 мая 2027. Организатор предлагает публикацию материалов и приглашение отдельных расширенных статей в партнерские журналы.",
       "url": "https://www.asianccee.org/",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексируемые партнерские журналы: приглашение для отдельных расширенных статей; индексация сборника конференции не подтверждена.",
+      "indexing": [
+        "scopus",
+        "wos"
+      ],
+      "indexing_status": "claimed",
+      "indexing_note": "Индексация заявлена организатором; индексация материалов данного выпуска независимо не подтверждена.",
       "discovery": "manual",
       "source_checked_at": null,
       "fee_status": "paid",
@@ -943,7 +1289,30 @@
         }
       },
       "automatic_completeness": 0.833,
-      "country": "Казахстан"
+      "country": "Казахстан",
+      "indexing_evidence": [
+        {
+          "database": "scopus",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.asianccee.org/cfp.html",
+          "excerpt": "indexed in Web of Science, Scopus, EBSCO or the KOKSON list.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.asianccee.org/cfp.html",
+          "excerpt": "indexed in Web of Science, Scopus, EBSCO or the KOKSON list.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        }
+      ],
+      "publication_routes": {
+        "scopus": "claimed",
+        "wos": "claimed"
+      },
+      "indexing_audited_at": "2026-12-31T05:05:46+00:00"
     },
     {
       "id": "air-2027",
@@ -1040,7 +1409,22 @@
       "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.667,
-      "country": "Казахстан"
+      "country": "Казахстан",
+      "indexing_evidence": [
+        {
+          "database": "scopus",
+          "evidence_type": "submitted",
+          "source_url": "https://theioes.org/conference/AIR2027/page/call-for-papers",
+          "excerpt": "Authors of accepted and registered papers will have the opportunity to present their work at the conference. Only Presented papers will be considered for publication in the SCOPUS Indexed Springer Book Series, 'Lecture Notes in Networks and Systems (Approval Pending)'.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        }
+      ],
+      "publication_routes": {
+        "scopus": "submitted",
+        "wos": "unknown"
+      },
+      "indexing_audited_at": "2026-12-31T05:05:46+00:00"
     },
     {
       "id": "iness-2027",
@@ -1519,7 +1903,30 @@
         "requires_manual_review": true
       },
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "indexing_evidence": [
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://macosep.beu.edu.az/2027",
+          "excerpt": "4) Selected papers will be considered for publication in a separate volume of Springer’s Communications in Computer and Information Science (CCIS) series. The CCIS series is indexed in Scopus and Web of Science.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "partner_journal",
+          "source_url": "https://macosep.beu.edu.az/2027",
+          "excerpt": "4) Selected papers will be considered for publication in a separate volume of Springer’s Communications in Computer and Information Science (CCIS) series. The CCIS series is indexed in Scopus and Web of Science.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        }
+      ],
+      "publication_routes": {
+        "scopus": "partner_journal",
+        "wos": "partner_journal"
+      },
+      "indexing_audited_at": "2026-12-31T05:05:46+00:00"
     },
     {
       "id": "auto-a6fdbff85933",
@@ -1579,8 +1986,11 @@
       "topic": "Информационные системы, искусственный интеллект, обработка сигналов, интеллектуальные технологии",
       "description": "Конференция по интеллектуальным информационным системам и технологиям.",
       "url": "https://sist.astanait.edu.kz/?page_id=28",
-      "indexing": [],
-      "indexing_status": "unknown",
+      "indexing": [
+        "scopus",
+        "wos"
+      ],
+      "indexing_status": "claimed",
       "indexing_note": "Call for Papers SIST 2027 не найден в сохраненном первоисточнике; прежний URL вел на регистрацию SIST 2026.",
       "discovery": "manual",
       "source_checked_at": null,
@@ -1617,7 +2027,54 @@
       "last_source_http_check_at": "2026-12-28T12:56:20+00:00",
       "automatic_quality_status": "source_accessible_not_editor_verified",
       "automatic_completeness": 0.333,
-      "country": "Казахстан"
+      "country": "Казахстан",
+      "indexing_evidence": [
+        {
+          "database": "scopus",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://sist.astanait.edu.kz/?page_id=28",
+          "excerpt": "and not be indexed in Scopus and Web of Science",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://sist.astanait.edu.kz/?page_id=28",
+          "excerpt": "and not be indexed in Scopus and Web of Science",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://sist.astanait.edu.kz/?page_id=28",
+          "excerpt": "and not be indexed in Scopus and Web of Science /Онлайн/офлайн презентация ағылшын тілінде болуы міндетті екенін еске саламыз, әйтпесе сіздің мақалаңыз ғылыми еңбектер жинағына енгізілмейді және Scopus және Web of Science-те индекстелмейді. The links for Zoom meeting will be provided soon. Also, as soon as you receive them, please",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://sist.astanait.edu.kz/?page_id=28",
+          "excerpt": "and not be indexed in Scopus and Web of Science /Онлайн/офлайн презентация ағылшын тілінде болуы міндетті екенін еске саламыз, әйтпесе сіздің мақалаңыз ғылыми еңбектер жинағына енгізілмейді және Scopus және Web of Science-те индекстелмейді. The links for Zoom meeting will be provided soon. Also, as soon as you receive them, please",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://sist.astanait.edu.kz/?page_id=1510",
+          "excerpt": "2.4. Материалы конференции IEEE будут проиндексированы в научной базе данных Scopus и опубликованы совместно с издательством Springer по соответствующим темам.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        }
+      ],
+      "publication_routes": {
+        "scopus": "claimed",
+        "wos": "claimed"
+      },
+      "indexing_audited_at": "2026-12-31T05:05:46+00:00"
     },
     {
       "id": "auto-42c8de6fef63",
@@ -1691,9 +2148,11 @@
       "discovery": "automatic_regional",
       "review_status": "pending",
       "source_checked_at": "2026-12-28T12:55:22+00:00",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация конкретного сборника не проверена.",
+      "indexing": [
+        "wos"
+      ],
+      "indexing_status": "claimed",
+      "indexing_note": "Индексация заявлена организатором; индексация материалов данного выпуска независимо не подтверждена.",
       "event_languages": [],
       "fee_status": "unknown",
       "fee_amount": null,
@@ -1731,7 +2190,38 @@
         "requires_manual_review": true
       },
       "pdf_source_url": null,
-      "pdf_extraction_status": null
+      "pdf_extraction_status": null,
+      "indexing_evidence": [
+        {
+          "database": "wos",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://asc.academicstudies.org/en/",
+          "excerpt": "Academic Criteria and Publication Opportunities WoS The congress aims to be included in Web of Science (WoS), with the relevant procedures and applications planned accordingly.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://asc.academicstudies.org/en/",
+          "excerpt": "The congress aims to be included in Web of Science (WoS), with the relevant procedures and applications planned accordingly.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "partner_journal",
+          "source_url": "https://asc.academicstudies.org/en/",
+          "excerpt": "In addition to the full-text proceedings, publication opportunities in international books and journals indexed in Scopus, TR Dizin and other international indexing services are planned.",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        }
+      ],
+      "publication_routes": {
+        "scopus": "partner_journal",
+        "wos": "claimed"
+      },
+      "indexing_audited_at": "2026-12-31T05:05:46+00:00"
     },
     {
       "id": "auto-d237e809a78d",
@@ -1792,9 +2282,11 @@
       "deadline": "2027-01-10",
       "start_date": "2027-02-17",
       "end_date": "2027-02-19",
-      "indexing": [],
-      "indexing_status": "unknown",
-      "indexing_note": "Индексация не подтверждена",
+      "indexing": [
+        "scopus"
+      ],
+      "indexing_status": "claimed",
+      "indexing_note": "Индексация заявлена организатором; индексация материалов данного выпуска независимо не подтверждена.",
       "discovery": "admin",
       "review_status": "verified_by_admin",
       "fee_status": "unknown",
@@ -1835,7 +2327,46 @@
             }
           ]
         }
-      ]
+      ],
+      "indexing_evidence": [
+        {
+          "database": "scopus",
+          "evidence_type": "organizer_claim",
+          "source_url": "https://www.iccde.org/",
+          "excerpt": "which will be archived in the ACM Digital Library, and indexed by Ei Compendex and Scopus and submitted to be reviewed by Thomson Reuters Conference Proceedings Citation Index (ISI Web of Science).",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "submitted",
+          "source_url": "https://www.iccde.org/",
+          "excerpt": "which will be archived in the ACM Digital Library, and indexed by Ei Compendex and Scopus and submitted to be reviewed by Thomson Reuters Conference Proceedings Citation Index (ISI Web of Science).",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "scopus",
+          "evidence_type": "submitted",
+          "source_url": "https://www.iccde.org/",
+          "excerpt": "Ei Compendex and Scopus and submitted to be reviewed by Thomson Reuters Conference Proceedings Citation Index (ISI Web of Science). ICCDE 2026- ACM",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        },
+        {
+          "database": "wos",
+          "evidence_type": "submitted",
+          "source_url": "https://www.iccde.org/",
+          "excerpt": "and submitted to be reviewed by Thomson Reuters Conference Proceedings Citation Index (ISI Web of Science).",
+          "observed_at": "2026-12-31T05:05:46+00:00",
+          "verification": "organizer_statement_unverified"
+        }
+      ],
+      "publication_routes": {
+        "scopus": "claimed",
+        "wos": "submitted"
+      },
+      "indexing_audited_at": "2026-12-31T05:05:46+00:00"
     }
   ],
   "last_run_summary": {

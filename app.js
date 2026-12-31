@@ -114,11 +114,41 @@ function createCard(c){const node=document.createElement('article');node.classNa
   note.textContent='Тематики пока не извлечены из официального источника.';
   node.querySelector('.info').after(note);
  }
- node.querySelector('.star').addEventListener('click',()=>favorite(c.id));return node;}
+ node.querySelector('.star').addEventListener('click',()=>favorite(c.id));node.insertAdjacentHTML('beforeend',indexingEvidenceHTML(c));return node;}
 function showTab(tab){state.active=tab;for(const name of ['ai','catalog','calendar']){$('panel-'+name).hidden=name!==tab;const b=$('tab-'+name);b.classList.toggle('active',name===tab);b.setAttribute('aria-selected',String(name===tab));}if(tab==='catalog')renderCatalog();if(tab==='calendar')renderCalendar();}
 function fillAreas(){for(const id of ['paperArea','catalogArea']){const select=$(id);for(const [code,label] of fields){const count=state.conferences.filter(c=>areaOf(c).includes(code)).length;const option=document.createElement('option');option.value=code;option.textContent=`${label} (${count})`;select.append(option);}}}
+/* RN-v12.9 evidence status filtering */
+function indexingKind(c,db){
+ if(c.indexing_status==='confirmed' && (c.indexing||[]).includes(db))return 'confirmed';
+ const route=(c.publication_routes||{})[db];
+ if(route && route!=='unknown')return route;
+ if((c.indexing||[]).includes(db))return c.indexing_status==='confirmed'?'confirmed':'claimed';
+ return 'unknown';
+}
+function matchesIndexing(c,value){
+ if(!value)return true;
+ if(value==='scopus'||value==='wos')return ['confirmed','claimed'].includes(indexingKind(c,value));
+ const m=/^(scopus|wos)_(confirmed|claimed|historical_only|partner_journal|submitted)$/.exec(value);
+ if(m)return indexingKind(c,m[1])===m[2] || (m[2]==='confirmed' && c.indexing_status==='confirmed' && (c.indexing||[]).includes(m[1]));
+ return (c.indexing||[]).includes(value);
+}
+function indexingEvidenceHTML(c){
+ const items=(c.indexing_evidence||[]).filter(e=>e&&e.source_url&&/^https:\/\//.test(e.source_url));
+ if(!items.length)return '';
+ const labels={organizer_claim:'Заявление организатора',historical_claim:'Прошлые выпуски (заявлено)',submitted:'Подано на рассмотрение',partner_journal:'Партнерский журнал'};
+ const links=items.slice(0,5).map(e=>`<li><strong>${esc((e.database||'').toUpperCase())}:</strong> ${esc(labels[e.evidence_type]||e.evidence_type||'Источник')} — <a href="${esc(e.source_url)}" target="_blank" rel="noopener noreferrer">доказательство ↗</a><small> ${esc((e.excerpt||'').slice(0,180))}</small></li>`).join('');
+ return `<details class="rn-indexing-evidence"><summary>Публикация и индексация · источники (${items.length})</summary><ul>${links}</ul><p class="hint">Сведения с сайта организатора не подтверждают включение конкретного выпуска в Scopus или Web of Science.</p></details>`;
+}
+function fillIndexingOptions(){
+ const sel=$('catalogIndex');if(!sel||sel.dataset.rn129)return;
+ const opts=[['scopus','Scopus — заявлено или подтверждено'],['scopus_confirmed','Scopus — подтверждено'],['scopus_claimed','Scopus — заявлено'],['scopus_historical_only','Scopus — прежние выпуски'],['scopus_partner_journal','Scopus — партнерские журналы'],['wos','Web of Science — заявлено или подтверждено'],['wos_confirmed','WoS — подтверждено'],['wos_claimed','WoS — заявлено'],['wos_submitted','WoS — подано на рассмотрение'],['wos_partner_journal','WoS — партнерские журналы']];
+ const previous=sel.value;sel.replaceChildren(new Option('Любая',''));
+ for(const [value,label] of opts)sel.append(new Option(label,value));
+ sel.value=[...sel.options].some(o=>o.value===previous)?previous:'';sel.dataset.rn129='1';
+}
+
 function renderCatalog(){const query=norm($('catalogQuery').value),city=$('catalogCity').value,area=$('catalogArea').value,index=$('catalogIndex').value,upcoming=$('onlyUpcoming').checked,free=$('onlyFree').checked,sort=$('catalogSort').value;
- let results=state.conferences.filter(c=>countryMatches(c)&&(!query||norm(searchable(c)).includes(query))&&(!city||norm(cleanCity(c.city))===city)&&(!area||areaOf(c).includes(area))&&(!index||(c.indexing||[]).includes(index))&&(!upcoming||(!c.exclude_from_recommendations&&(!iso(c.start_date)||c.start_date>=today())))&&(!free||c.fee_status==='free'));
+ let results=state.conferences.filter(c=>countryMatches(c)&&(!query||norm(searchable(c)).includes(query))&&(!city||norm(cleanCity(c.city))===city)&&(!area||areaOf(c).includes(area))&&matchesIndexing(c,index)&&(!upcoming||(!c.exclude_from_recommendations&&(!iso(c.start_date)||c.start_date>=today())))&&(!free||c.fee_status==='free'));
  results.sort((a,b)=>sort==='title'?String(a.name).localeCompare(String(b.name),'ru'):compareDate(sort==='event'?a.start_date:a.deadline,sort==='event'?b.start_date:b.deadline));state.catalogFiltered=results;$('catalogCount').textContent=`Найдено: ${results.length}`;const box=$('catalogResults');box.replaceChildren();if(!results.length){box.innerHTML='<div class="empty">По выбранным условиям конференций не найдено. Попробуйте снять один из фильтров.</div>';}$('moreCatalog').hidden=results.length<=state.limit;for(const c of results.slice(0,state.limit))box.append(createCard(c));}
 function icsEscape(s){return String(s??'').replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');}
 function nextDay(date){const d=new Date(date+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+1);return d.toISOString().slice(0,10).replaceAll('-','');}
@@ -141,7 +171,7 @@ async function runAI(e){e.preventDefault();const query=[$('paperTitle').value,$(
  const ranked=await semanticRank(text,candidates,{threshold:.30,max:80});const unique=[],seen=new Set();for(const x of ranked){if(seen.has(x.c.id))continue;seen.add(x.c.id);unique.push({...x,reason:x.s?'Сходство с названием тематической секции (извлечена из Call for Papers; требуется сверка).':'Сходство с описанием конференции. Конкретная секция не найдена.'});if(unique.length===5)break;}renderAI(unique,'semantic');status.textContent=`Семантический поиск завершен: оценено ${Math.min(candidates.length,80)} записей, рекомендовано ${unique.length} конференций. Модель MiniLM; оценка ориентировочная.`;
  }else{const results=lexical(text,area);renderAI(results,'lexical');status.textContent=`Тематический поиск завершен: просмотрено ${state.conferences.length} конференций, найдено ${results.length} рекомендаций.`;}}
  catch(err){status.classList.add('warn');const results=lexical(text,area);renderAI(results,'lexical');status.textContent='Семантический поиск недоступен ('+String(err.message||err).slice(0,110)+'). Выполнен резервный тематический поиск: '+results.length+' рекомендаций.';}finally{btn.disabled=false;}}
-async function load(){try{const [cr,sr]=await Promise.all(['data/conferences.json','data/sections.json'].map(async p=>{const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw new Error(p+': HTTP '+r.status);return r.json();}));state.catalogMeta=cr;state.sectionsMeta=sr;const aliases=cr.duplicate_aliases||{};if(Object.keys(aliases).length){const migrated=new Set([...state.favs].map(id=>aliases[id]||id));state.favs=migrated;try{localStorage.setItem('rn-favorites-v11',JSON.stringify([...migrated]));}catch{}}const d=dedupeConferences(cr.conferences||[]);state.conferences=d.items.filter(c=>countryOf(c)!=='Россия');const s=cleanSections(sr.sections||[],new Map(state.conferences.map(c=>[c.id,c])));state.sections=s.items;fillAreas();fillCities();$('metricEvents').textContent=state.conferences.length;$('metricSections').textContent=state.sections.length;$('metricDeadlines').textContent=state.conferences.filter(c=>iso(c.deadline)&&c.deadline>=today()).length;$('metricSources').textContent=cr.last_run_summary?.seed_sources??'—';$('dataStatus').textContent=`Последнее обновление: ${cr.updated_at?new Date(cr.updated_at).toLocaleString('ru-RU',{timeZone:'Asia/Almaty'}):'неизвестно'} (Алматы) · Исключено дублей: ${d.removed}, недостоверных/дублированных секций: ${s.removed}.`;
+async function load(){try{const [cr,sr]=await Promise.all(['data/conferences.json','data/sections.json'].map(async p=>{const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw new Error(p+': HTTP '+r.status);return r.json();}));state.catalogMeta=cr;state.sectionsMeta=sr;const aliases=cr.duplicate_aliases||{};if(Object.keys(aliases).length){const migrated=new Set([...state.favs].map(id=>aliases[id]||id));state.favs=migrated;try{localStorage.setItem('rn-favorites-v11',JSON.stringify([...migrated]));}catch{}}const d=dedupeConferences(cr.conferences||[]);state.conferences=d.items.filter(c=>countryOf(c)!=='Россия');const s=cleanSections(sr.sections||[],new Map(state.conferences.map(c=>[c.id,c])));state.sections=s.items;fillAreas();fillCities();fillIndexingOptions();$('metricEvents').textContent=state.conferences.length;$('metricSections').textContent=state.sections.length;$('metricDeadlines').textContent=state.conferences.filter(c=>iso(c.deadline)&&c.deadline>=today()).length;$('metricSources').textContent=cr.last_run_summary?.seed_sources??'—';$('dataStatus').textContent=`Последнее обновление: ${cr.updated_at?new Date(cr.updated_at).toLocaleString('ru-RU',{timeZone:'Asia/Almaty'}):'неизвестно'} (Алматы) · Исключено дублей: ${d.removed}, недостоверных/дублированных секций: ${s.removed}.`;
  const m=cr.last_run_summary||{};$('monitorSummary').textContent=`Мониторинг: источников ${m.seed_sources??'—'}, страниц доступно ${m.pages_checked_successfully??'—'}, ошибок ${m.pages_failed??'—'}. Проверенные данные сохраняются в репозитории; эта страница их не изменяет.`;renderCatalog();renderCalendar();notifyIfAllowed();}
  catch(err){$('dataStatus').textContent='Не удалось загрузить опубликованные данные: '+err.message+'. Проверьте наличие файлов data/conferences.json и data/sections.json.';}}
 for(const b of document.querySelectorAll('[data-tab]'))b.addEventListener('click',()=>showTab(b.dataset.tab));

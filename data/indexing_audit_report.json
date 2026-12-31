@@ -1,0 +1,163 @@
+{
+  "audit_version": "12.9",
+  "audited_at": "2026-12-31T05:05:46+00:00",
+  "total_conferences": 24,
+  "checked": 24,
+  "pages_loaded": 51,
+  "errors": 0,
+  "changed_records": 10,
+  "dry_run": false,
+  "unavailable_sources": [],
+  "results": [
+    {
+      "id": "innova-2027",
+      "routes": {
+        "scopus": "claimed",
+        "wos": "claimed"
+      },
+      "evidence_count": 12
+    },
+    {
+      "id": "auto-19fa1e83f259",
+      "routes": {
+        "scopus": "partner_journal",
+        "wos": "partner_journal"
+      },
+      "evidence_count": 9
+    },
+    {
+      "id": "auto-8a3e0a5cfa9e",
+      "routes": {
+        "scopus": "partner_journal",
+        "wos": "partner_journal"
+      },
+      "evidence_count": 9
+    },
+    {
+      "id": "auto-175b562d168f",
+      "routes": {
+        "scopus": "partner_journal",
+        "wos": "partner_journal"
+      },
+      "evidence_count": 9
+    },
+    {
+      "id": "altynsarin-2027",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "decai-2027",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "kaznu-tourism-2027",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "accee-2027",
+      "routes": {
+        "scopus": "claimed",
+        "wos": "claimed"
+      },
+      "evidence_count": 2
+    },
+    {
+      "id": "air-2027",
+      "routes": {
+        "scopus": "submitted",
+        "wos": "unknown"
+      },
+      "evidence_count": 1
+    },
+    {
+      "id": "iness-2027",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "auto-22b9d053f624",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "auto-857be58538e8",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "auto-a47b079e5716",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "auto-f4eee033b20f",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "auto-4239383d9579",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "auto-58bae342b52a",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "auto-b95bfff2e823",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "auto-517f2472eadf",
+      "routes": {
+        "scopus": "partner_journal",
+        "wos": "partner_journal"
+      },
+      "evidence_count": 2
+    },
+    {
+      "id": "auto-a6fdbff85933",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "sist-2027",
+      "routes": {
+        "scopus": "claimed",
+        "wos": "claimed"
+      },
+      "evidence_count": 5
+    },
+    {
+      "id": "auto-42c8de6fef63",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "auto-8a826d026dae",
+      "routes": {
+        "scopus": "partner_journal",
+        "wos": "claimed"
+      },
+      "evidence_count": 3
+    },
+    {
+      "id": "auto-d237e809a78d",
+      "routes": {},
+      "evidence_count": 0
+    },
+    {
+      "id": "13th-iccde-phuket",
+      "routes": {
+        "scopus": "claimed",
+        "wos": "submitted"
+      },
+      "evidence_count": 4
+    }
+  ]
+}
