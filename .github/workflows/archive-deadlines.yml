@@ -1,0 +1,48 @@
+name: Archive expired submission deadlines
+
+on:
+  workflow_dispatch:
+    inputs:
+      restore_id:
+        description: 'Необязательно: ID архивной конференции для восстановления (сначала исправьте дедлайн в архиве)'
+        required: false
+        type: string
+  schedule:
+    # 00:15 Almaty UTC+5. GitHub Actions scheduled jobs may run later than planned.
+    - cron: '15 19 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rn-archive-deadlines
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Archive or restore deadlines
+        env:
+          RESTORE_ID: ${{ inputs.restore_id }}
+        run: |
+          if [ -n "$RESTORE_ID" ]; then
+            python scripts/archive_deadlines.py --restore-id "$RESTORE_ID"
+          else
+            python scripts/archive_deadlines.py
+          fi
+      - name: Commit archive changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/conferences.json data/archived_conferences.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Archive elapsed submission deadlines (reversible)'
+            git push
+          fi
