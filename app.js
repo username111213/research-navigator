@@ -118,19 +118,38 @@ function createCard(c){const node=document.createElement('article');node.classNa
 function showTab(tab){state.active=tab;for(const name of ['ai','catalog','calendar']){$('panel-'+name).hidden=name!==tab;const b=$('tab-'+name);b.classList.toggle('active',name===tab);b.setAttribute('aria-selected',String(name===tab));}if(tab==='catalog')renderCatalog();if(tab==='calendar')renderCalendar();}
 function fillAreas(){for(const id of ['paperArea','catalogArea']){const select=$(id);for(const [code,label] of fields){const count=state.conferences.filter(c=>areaOf(c).includes(code)).length;const option=document.createElement('option');option.value=code;option.textContent=`${label} (${count})`;select.append(option);}}}
 /* RN-v12.9 evidence status filtering */
+function indexingSignals(c,db){
+  // RN-v12.9.1: existing indexing evidence takes priority over inferred publication routes.
+  const asserted = Array.isArray(c.indexing) && c.indexing.includes(db);
+  const route = String((c.publication_routes||{})[db] || 'unknown');
+  const evidence = (Array.isArray(c.indexing_evidence)?c.indexing_evidence:[])
+    .filter(e => e && String(e.database||'').toLowerCase()===db);
+  const meaningful = new Set(['confirmed','claimed','historical_only','partner_journal','submitted']);
+  const fromEvidence = evidence.some(e=>meaningful.has(String(e.evidence_type||'').toLowerCase()) ||
+    ['organizer_claim','historical_claim'].includes(String(e.evidence_type||'').toLowerCase()));
+  return {asserted, route, fromEvidence};
+}
 function indexingKind(c,db){
- if(c.indexing_status==='confirmed' && (c.indexing||[]).includes(db))return 'confirmed';
- const route=(c.publication_routes||{})[db];
- if(route && route!=='unknown')return route;
- if((c.indexing||[]).includes(db))return c.indexing_status==='confirmed'?'confirmed':'claimed';
- return 'unknown';
+  const x=indexingSignals(c,db);
+  // Only explicit independent verification of the specific edition may be called confirmed.
+  if(x.asserted && c.indexing_status==='confirmed')return 'confirmed';
+  if(x.asserted)return 'claimed';
+  if(['confirmed','claimed','historical_only','partner_journal','submitted'].includes(x.route))
+    return x.route==='confirmed'?'claimed':x.route;
+  return x.fromEvidence?'claimed':'unknown';
 }
 function matchesIndexing(c,value){
- if(!value)return true;
- if(value==='scopus'||value==='wos')return ['confirmed','claimed'].includes(indexingKind(c,value));
- const m=/^(scopus|wos)_(confirmed|claimed|historical_only|partner_journal|submitted)$/.exec(value);
- if(m)return indexingKind(c,m[1])===m[2] || (m[2]==='confirmed' && c.indexing_status==='confirmed' && (c.indexing||[]).includes(m[1]));
- return (c.indexing||[]).includes(value);
+  if(!value)return true;
+  if(value==='scopus'||value==='wos'){
+    const x=indexingSignals(c,value);
+    return x.asserted || x.fromEvidence || ['confirmed','claimed','historical_only','partner_journal','submitted'].includes(x.route);
+  }
+  if(value==='scopus_confirmed'||value==='wos_confirmed'){
+    const db=value.split('_')[0];
+    return Array.isArray(c.indexing) && c.indexing.includes(db) && c.indexing_status==='confirmed';
+  }
+  // Preserve legacy/other database selections if present.
+  return Array.isArray(c.indexing) && c.indexing.includes(value);
 }
 function indexingEvidenceHTML(c){
  const items=(c.indexing_evidence||[]).filter(e=>e&&e.source_url&&/^https:\/\//.test(e.source_url));
@@ -140,13 +159,25 @@ function indexingEvidenceHTML(c){
  return `<details class="rn-indexing-evidence"><summary>Публикация и индексация · источники (${items.length})</summary><ul>${links}</ul><p class="hint">Сведения с сайта организатора не подтверждают включение конкретного выпуска в Scopus или Web of Science.</p></details>`;
 }
 function fillIndexingOptions(){
- const sel=$('catalogIndex');if(!sel||sel.dataset.rn129)return;
- const opts=[['scopus','Scopus — заявлено или подтверждено'],['scopus_confirmed','Scopus — подтверждено'],['scopus_claimed','Scopus — заявлено'],['scopus_historical_only','Scopus — прежние выпуски'],['scopus_partner_journal','Scopus — партнерские журналы'],['wos','Web of Science — заявлено или подтверждено'],['wos_confirmed','WoS — подтверждено'],['wos_claimed','WoS — заявлено'],['wos_submitted','WoS — подано на рассмотрение'],['wos_partner_journal','WoS — партнерские журналы']];
- const previous=sel.value;sel.replaceChildren(new Option('Любая',''));
- for(const [value,label] of opts)sel.append(new Option(label,value));
- sel.value=[...sel.options].some(o=>o.value===previous)?previous:'';sel.dataset.rn129='1';
+  const sel=$('catalogIndex');if(!sel)return;
+  const opts=[
+    ['', 'Любая'],
+    ['scopus','Scopus — все варианты'],
+    ['scopus_confirmed','Scopus — подтверждено'],
+    ['wos','Web of Science — все варианты'],
+    ['wos_confirmed','Web of Science — подтверждено'],
+    ['kkson','КОКНВО']
+  ];
+  const prev=sel.value;
+  sel.replaceChildren(...opts.map(([v,l])=>new Option(l,v)));
+  sel.value=opts.some(([v])=>v===prev)?prev:'';
+  sel.dataset.rn129='1';
+  let hint=document.getElementById('rn-index-filter-hint');
+  if(!hint){hint=document.createElement('small');hint.id='rn-index-filter-hint';
+    hint.style.cssText='display:block;margin-top:5px;color:#586b7c;font-size:.76rem;line-height:1.35';
+    sel.closest('label')?.append(hint);}
+  hint.textContent='«Все варианты» включает заявления организатора, прошлые выпуски и партнерские журналы; это не гарантия индексации текущего сборника.';
 }
-
 function renderCatalog(){const query=norm($('catalogQuery').value),city=$('catalogCity').value,area=$('catalogArea').value,index=$('catalogIndex').value,upcoming=$('onlyUpcoming').checked,free=$('onlyFree').checked,sort=$('catalogSort').value;
  let results=state.conferences.filter(c=>countryMatches(c)&&(!query||norm(searchable(c)).includes(query))&&(!city||norm(cleanCity(c.city))===city)&&(!area||areaOf(c).includes(area))&&matchesIndexing(c,index)&&(!upcoming||(!c.exclude_from_recommendations&&(!iso(c.start_date)||c.start_date>=today())))&&(!free||c.fee_status==='free'));
  results.sort((a,b)=>sort==='title'?String(a.name).localeCompare(String(b.name),'ru'):compareDate(sort==='event'?a.start_date:a.deadline,sort==='event'?b.start_date:b.deadline));state.catalogFiltered=results;$('catalogCount').textContent=`Найдено: ${results.length}`;const box=$('catalogResults');box.replaceChildren();if(!results.length){box.innerHTML='<div class="empty">По выбранным условиям конференций не найдено. Попробуйте снять один из фильтров.</div>';}$('moreCatalog').hidden=results.length<=state.limit;for(const c of results.slice(0,state.limit))box.append(createCard(c));}
