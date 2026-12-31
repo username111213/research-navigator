@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:01:32.681Z",
+  "updated_at": "2026-12-31T04:06:41.859Z",
   "conferences": [
     {
       "id": "q-university-economics-2027",
@@ -1986,7 +1986,7 @@
       "url": "https://www.iccde.org/",
       "country": "Тайланд",
       "city": "Пхукет",
-      "topic": "",
+      "topic": "Computing Systems and Architecture, Algorithms, Optimization and Theoretical Foundations, Data Management and Database Systems, Big Data, Distributed Systems and Cloud Computing, Artificial Intelligence and Data Mining, Intelligent Computing Systems and Applications",
       "description": "",
       "deadline": "2027-01-10",
       "start_date": "2027-02-17",
@@ -2005,10 +2005,36 @@
       "event_languages": [
         "Английский"
       ],
-      "sections": [],
+      "sections": [
+        "Track 1. Computing Systems and Architecture Track 2. Algorithms, Optimization and Theoretical Foundations Track 3. Data Management and Database Systems Track 4. Big Data, Distributed Systems and Cloud Computing Track 5. Artificial Intelligence and Da"
+      ],
       "source_checked_at": "2026-12-30T04:01:31.935Z",
       "added_at": "2026-12-30T04:01:31.935Z",
-      "id": "13th-iccde-phuket"
+      "id": "13th-iccde-phuket",
+      "updated_at": "2026-12-31T04:06:41.859Z",
+      "admin_merge_history": [
+        {
+          "at": "2026-12-31T04:06:41.859Z",
+          "by": "github-owner",
+          "source": "admin",
+          "changes": [
+            {
+              "field": "topic",
+              "old": "",
+              "new": "Computing Systems and Architecture, Algorithms, Optimization and Theoretical Foundations, Data Management and Database Systems, Big Data, Distributed Systems and Cloud Computing, Artificial Intelligence and Data Mining, Intelligent Computing Systems and Applications",
+              "mode": "fill"
+            },
+            {
+              "field": "sections",
+              "old": [],
+              "new": [
+                "Track 1. Computing Systems and Architecture Track 2. Algorithms, Optimization and Theoretical Foundations Track 3. Data Management and Database Systems Track 4. Big Data, Distributed Systems and Cloud Computing Track 5. Artificial Intelligence and Da"
+              ],
+              "mode": "fill"
+            }
+          ]
+        }
+      ]
     }
   ],
   "last_run_summary": {
