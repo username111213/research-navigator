@@ -1,13 +1,24 @@
 {
   "audit_version": "12.9",
-  "audited_at": "2026-12-31T05:05:46+00:00",
+  "audited_at": "2027-01-01T11:41:08+00:00",
   "total_conferences": 24,
   "checked": 24,
-  "pages_loaded": 51,
-  "errors": 0,
+  "pages_loaded": 49,
+  "errors": 2,
   "changed_records": 10,
   "dry_run": false,
-  "unavailable_sources": [],
+  "unavailable_sources": [
+    {
+      "id": "auto-58bae342b52a",
+      "source": "https://ysu.am/en/conference/1081",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ysu.am', port=443): Max retries exceeded with url: /en/conference/1081"
+    },
+    {
+      "id": "auto-42c8de6fef63",
+      "source": "https://ysu.am/en/conference/1002",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ysu.am', port=443): Max retries exceeded with url: /en/conference/1002"
+    }
+  ],
   "results": [
     {
       "id": "innova-2027",
