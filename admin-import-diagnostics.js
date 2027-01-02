@@ -1,51 +1,120 @@
-/* Research Navigator v12.14: diagnostic UI for owner-only admin preview.
- * Public metadata only; never displays or stores OAuth authorization headers. */
+/* Research Navigator import diagnostics v12.14.1: diagnostic panel is visible immediately.
+ * Does not log request bodies, bearer tokens, cookies, or OAuth data. */
 (() => {
   'use strict';
-  const originalFetch = window.fetch.bind(window);
-  let latest = null;
-  const statusText = (x, found) => found ? 'Найдено' : 'Не найдено';
-  function draw(data) {
-    latest=data;
-    let panel=document.getElementById('rn-import-diagnostics');
-    if(!panel){
-      panel=document.createElement('section'); panel.id='rn-import-diagnostics';panel.className='card';
-      panel.style.marginTop='16px';
-      const form=document.getElementById('publish');
-      if(form)form.closest('.card')?.before(panel);
-      else document.querySelector('main')?.append(panel);
-    }
-    panel.replaceChildren();
-    const title=document.createElement('h2');title.textContent='Отчет об импорте';panel.append(title);
-    const p=document.createElement('p');p.className='muted';p.textContent='Версия парсера: '+(data.metadata_version||'неизвестна')+'. Эти сведения показывают, что фактически вернул Worker, а не только что оказалось в форме.';panel.append(p);
-    const table=document.createElement('table');table.style.width='100%';table.style.borderCollapse='collapse';
-    const rows=[
-      ['Дата подачи',data.deadline||'—',!!data.deadline],
-      ['Начало / окончание',[data.start_date,data.end_date].filter(Boolean).join(' — ')||'—',!!(data.start_date&&data.end_date)],
-      ['Тематики',String(data.sections?.length||0)+' тем, '+String(data.section_groups?.length||0)+' направлений',!!data.sections?.length],
-      ['Язык проведения',(data.event_languages||data.languages||[]).join(', ')||'Не подтвержден',!!(data.event_languages||data.languages||[]).length],
-      ['Язык принимаемых статей',(data.submission_languages||[]).join(', ')||'Не указан',!!data.submission_languages?.length],
-      ['CFP',data.cfp_url||'Не обнаружен',!!data.cfp_found]
-    ];
-    for(const [label,val,found] of rows){const tr=document.createElement('tr');for(const value of [label,val, statusText(val,found)]){const td=document.createElement('td');td.style.padding='8px';td.style.borderBottom='1px solid #dce4eb';td.textContent=value;tr.append(td);}table.append(tr)}
-    panel.append(table);
-    const details=document.createElement('details');details.style.marginTop='12px';const summary=document.createElement('summary');summary.textContent='Прочитанные страницы и ошибки';details.append(summary);
-    const ul=document.createElement('ul');
-    for(const url of data.pages_checked||[]){const li=document.createElement('li');li.textContent='OK: '+url;ul.append(li)}
-    for(const err of data.fetch_failures||[]){const li=document.createElement('li');li.textContent='Ошибка: '+err.url+' — '+err.error;ul.append(li)}
-    if(!ul.children.length){const li=document.createElement('li');li.textContent='Worker не вернул перечень страниц. Нужна версия v12.14.';ul.append(li)}
-    details.append(ul);panel.append(details);
-    const btn=document.createElement('button');btn.type='button';btn.style.marginTop='12px';btn.textContent='Скопировать отчет без секретных ключей';btn.onclick=()=>{
-      const sanitized={metadata_version:data.metadata_version||null,pages_checked:data.pages_checked||[],fetch_failures:data.fetch_failures||[],cfp_found:data.cfp_found||false,deadline:data.deadline||null,start_date:data.start_date||null,end_date:data.end_date||null,topics:data.topics||[],section_total:data.section_total||0,field_diagnostics:data.field_diagnostics||{},event_languages:data.event_languages||[],submission_languages:data.submission_languages||[]};
-      navigator.clipboard.writeText(JSON.stringify(sanitized,null,2)).then(()=>btn.textContent='Отчет скопирован').catch(()=>btn.textContent='Копирование недоступно');
-    };panel.append(btn);
+  const VERSION = '12.14.1';
+  const API_PATH = '/api/admin/preview';
+  const state = {requestCount: 0, lastData: null, lastError: null};
+  const escapeText = v => String(v === undefined || v === null ? '' : v);
+  function panel() {
+    let el = document.getElementById('rn-import-diagnostics');
+    if (el) return el;
+    const form = document.getElementById('publish');
+    if (!form) return null;
+    el = document.createElement('section');
+    el.id = 'rn-import-diagnostics';
+    el.className = 'card';
+    el.style.marginTop = '16px';
+    el.setAttribute('aria-live', 'polite');
+    form.closest('.card')?.before(el);
+    return el;
   }
-  window.fetch=async (...args)=>{
-    const response=await originalFetch(...args);
-    const url=String(args[0] instanceof Request?args[0].url:args[0]||'');
-    if(url.includes('/api/admin/preview')&&response.ok){
-      response.clone().json().then(draw).catch(()=>{});
+  function line(parent, tag, content) {
+    const node = document.createElement(tag);
+    node.textContent = content;
+    parent.append(node);
+    return node;
+  }
+  function draw() {
+    const root = panel();
+    if (!root) return;
+    root.replaceChildren();
+    line(root, 'h2', 'Отчет об импорте · диагностика v' + VERSION);
+    if (!state.requestCount) {
+      line(root, 'p', 'Диагностика подключена. Нажмите «Получить сведения с сайта», чтобы увидеть ответ Worker.');
+      return;
     }
-    return response;
+    if (state.lastError) {
+      line(root, 'p', 'Запрос №' + state.requestCount + ': ' + state.lastError);
+      return;
+    }
+    const d = state.lastData;
+    if (!d) { line(root, 'p', 'Запрос выполняется…'); return; }
+    line(root, 'p', 'Запрос №' + state.requestCount + '. Версия Worker: ' + escapeText(d.metadata_version || 'не указана'));
+    const rows = [
+      ['Название', d.title], ['Страна', d.country], ['Город', d.city],
+      ['Дедлайн', d.deadline], ['Начало', d.start_date], ['Окончание', d.end_date],
+      ['Тематики', Array.isArray(d.sections) ? d.sections.length + ' пунктов' : escapeText(d.sections)],
+      ['Направления', Array.isArray(d.section_groups) ? d.section_groups.length + ' групп' : (Array.isArray(d.topics) ? d.topics.length + ' терминов' : '—')],
+      ['Языки проведения', (d.event_languages || d.languages || []).join?.(', ') || 'Не подтверждены'],
+      ['Языки статей', (d.submission_languages || []).join?.(', ') || 'Не указаны'],
+      ['Call for Papers', d.cfp_url || 'не обнаружен']
+    ];
+    const table = document.createElement('table');
+    table.style.cssText = 'width:100%;border-collapse:collapse;font-size:14px';
+    for (const [label, value] of rows) {
+      const tr = document.createElement('tr');
+      for (const item of [label, escapeText(value || '—')]) {
+        const cell = document.createElement('td');
+        cell.style.cssText = 'padding:7px 8px;border-bottom:1px solid #dce4eb;overflow-wrap:anywhere';
+        cell.textContent = item;
+        tr.append(cell);
+      }
+      table.append(tr);
+    }
+    root.append(table);
+    const details = document.createElement('details');
+    const summary = document.createElement('summary');
+    summary.textContent = 'Прочитанные страницы, ошибки и проверка ответа';
+    details.append(summary);
+    const ul = document.createElement('ul');
+    for (const url of d.pages_checked || []) line(ul, 'li', 'Прочитана: ' + url);
+    for (const item of d.fetch_failures || []) line(ul, 'li', 'Ошибка: ' + escapeText(item.url) + ' — ' + escapeText(item.error));
+    if (!ul.children.length) line(ul, 'li', 'Worker не передал перечень прочитанных страниц.');
+    details.append(ul);
+    root.append(details);
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = 'Скопировать безопасный диагностический отчет';
+    button.style.marginTop = '12px';
+    button.onclick = async () => {
+      const safe = {
+        diagnostic_version: VERSION, metadata_version: d.metadata_version || null,
+        deadline: d.deadline || null, start_date: d.start_date || null, end_date: d.end_date || null,
+        sections_count: Array.isArray(d.sections) ? d.sections.length : 0,
+        topics_count: Array.isArray(d.topics) ? d.topics.length : 0,
+        cfp_found: Boolean(d.cfp_found), cfp_url: d.cfp_url || null,
+        pages_checked: d.pages_checked || [], fetch_failures: d.fetch_failures || [],
+        field_diagnostics: d.field_diagnostics || {}
+      };
+      try { await navigator.clipboard.writeText(JSON.stringify(safe, null, 2)); button.textContent = 'Отчет скопирован'; }
+      catch { button.textContent = 'Не удалось скопировать'; }
+    };
+    root.append(button);
+  }
+  // Install intercept immediately, before admin.js and admin-preview-v12.10.js.
+  const originalFetch = window.fetch.bind(window);
+  window.fetch = async function(...args) {
+    const raw = args[0];
+    const url = typeof raw === 'string' ? raw : (raw && raw.url) || '';
+    const isPreview = url.includes(API_PATH);
+    if (isPreview) { state.requestCount++; state.lastData = null; state.lastError = null; draw(); }
+    try {
+      const response = await originalFetch(...args);
+      if (isPreview) {
+        try {
+          const d = await response.clone().json();
+          if (response.ok) { state.lastData = d; }
+          else { state.lastError = 'HTTP ' + response.status + ': ' + escapeText(d.error || 'Ошибка Worker'); }
+        } catch (err) { state.lastError = 'Worker вернул не-JSON ответ: ' + err.message; }
+        draw();
+      }
+      return response;
+    } catch (err) {
+      if (isPreview) { state.lastError = 'Сетевая ошибка: ' + err.message; draw(); }
+      throw err;
+    }
   };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', draw, {once:true});
+  else draw();
 })();
