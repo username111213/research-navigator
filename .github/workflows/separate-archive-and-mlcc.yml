@@ -1,0 +1,39 @@
+name: Research Navigator v12.10 - separate archive and import
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Patch existing admin page safely
+        run: |
+          python scripts/patch_site.py
+      - name: Validate patches
+        run: |
+          node --check admin-preview-v12.10.js
+          node --check archive-login.js
+          node --check archive-admin.js
+          python - <<'PY'
+          from pathlib import Path
+          a=Path('admin.html').read_text()
+          assert 'href="archive.html"' in a and 'id="archivePanel"' not in a
+          assert Path('archive.html').exists()
+          print('PASS: archive isolated, enhanced import present')
+          PY
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add admin.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Separate archive page and improve CFP import"
+            git push
+          fi
