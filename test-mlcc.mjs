@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+const source=fs.readFileSync(new URL('./scripts/getMetadata.js',import.meta.url),'utf8');
+const HOME=`<html><head><title>MLCC 2027</title></head><body><h1>Welcome to MLCC 2027!</h1><p>2027 International Conference on Machine Learning and Cognitive Computing (MLCC), held in Chongqing (China), from April 24-26, 2027.</p><h2>Publication</h2><p>Accepted papers will be submitted to IEEE Xplore, submitted for Ei Compendex and Scopus.</p><h2>Important Dates</h2><p>Deadline of paper submission:</p><p>December 30, 2026</p><p>Notification of acceptance:</p><p>January 20, 2027</p><a href="/cfp.html">Call for Papers</a></body></html>`;
+const CFP=`<h2>Call for General Papers</h2><p>(Fundamental Theories)</p><ul><li>Data Mining and Big Data Analysis</li><li>Trustworthy Computing and Explainable AI</li></ul><p>(Perception and Cognition)</p><ul><li>Natural Language Processing and Speech Recognition</li></ul><p>(Application Systems)</p><ul><li>Anomaly Detection and Fault Diagnosis</li></ul><h2>Submission</h2>`;
+const ctx={URL,Date,Intl,AbortSignal,console,fetch:async url=>({ok:true,status:200,headers:new Headers({'content-type':'text/html'}),text:async()=>String(url).includes('cfp.html')?CFP:HOME}),safeURL:u=>u.startsWith('https://')?u:null};
+vm.createContext(ctx);vm.runInContext(source,ctx);
+const d=await vm.runInContext(`getMetadata('https://www.mlcc.net/')`,ctx);
+for(const [k,v] of Object.entries({country:'Китай',city:'Чунцин',start_date:'2027-04-24',end_date:'2027-04-26',deadline:'2026-12-30',cfp_found:true,section_total:4,deadline_expired:true}))if(d[k]!==v)throw new Error(`${k}: ${JSON.stringify(d[k])} not ${JSON.stringify(v)}`);
+if(d.indexing_claims[0]?.status!=='claimed')throw Error('Incorrect indexing evidence');
+console.log('PASS: MLCC metadata, 4 CFP topics, expired paper deadline, Scopus claim');
