@@ -2,7 +2,7 @@
  * Does not log request bodies, bearer tokens, cookies, or OAuth data. */
 (() => {
   'use strict';
-  const VERSION = '12.14.1';
+  const VERSION = '12.15';
   const API_PATH = '/api/admin/preview';
   const state = {requestCount: 0, lastData: null, lastError: null};
   const escapeText = v => String(v === undefined || v === null ? '' : v);
@@ -48,7 +48,9 @@
       ['Направления', Array.isArray(d.section_groups) ? d.section_groups.length + ' групп' : (Array.isArray(d.topics) ? d.topics.length + ' терминов' : '—')],
       ['Языки проведения', (d.event_languages || d.languages || []).join?.(', ') || 'Не подтверждены'],
       ['Языки статей', (d.submission_languages || []).join?.(', ') || 'Не указаны'],
-      ['Call for Papers', d.cfp_url || 'не обнаружен']
+      ['Call for Papers', d.cfp_url || 'не обнаружен'],
+      ['HTML / динамическое содержимое', Array.isArray(d.page_diagnostics) ? d.page_diagnostics.map(p=>`${p.url}: HTML ${p.html_bytes} символов, видимый текст ${p.visible_characters}, встроенные данные ${p.embedded_characters}`).join('; ') : 'Нет данных'],
+      ['Точность проверки', d.cfp_found && !(d.sections||[]).length && !d.deadline ? 'CFP открыта, но пригодные для извлечения сведения не найдены. Возможно, контент загружается JavaScript.' : 'Полноту и источники следует проверить вручную']
     ];
     const table = document.createElement('table');
     table.style.cssText = 'width:100%;border-collapse:collapse;font-size:14px';
@@ -85,7 +87,7 @@
         topics_count: Array.isArray(d.topics) ? d.topics.length : 0,
         cfp_found: Boolean(d.cfp_found), cfp_url: d.cfp_url || null,
         pages_checked: d.pages_checked || [], fetch_failures: d.fetch_failures || [],
-        field_diagnostics: d.field_diagnostics || {}
+        field_diagnostics: d.field_diagnostics || {}, page_diagnostics: d.page_diagnostics || []
       };
       try { await navigator.clipboard.writeText(JSON.stringify(safe, null, 2)); button.textContent = 'Отчет скопирован'; }
       catch { button.textContent = 'Не удалось скопировать'; }
